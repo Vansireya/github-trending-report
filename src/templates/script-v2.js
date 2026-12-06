@@ -236,16 +236,21 @@ function updateDiscoveries() {
 }
 
 function getAvailableDates() { const node = document.getElementById('availableDatesData'); if (!node) return []; try { return JSON.parse(node.textContent); } catch (error) { return []; } }
+let availableDatesPromise;
 async function getCurrentAvailableDates() {
   const fallback = getAvailableDates(); const base = document.body.dataset.reportBasePath || ''; const path = base ? 'data/history_dates.json' : '../data/history_dates.json';
-  try { const response = await fetch(path, { cache: 'no-store' }); if (!response.ok) return fallback; const dates = await response.json(); return Array.isArray(dates) ? dates.filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)) : fallback; } catch (error) { return fallback; }
+  if (!availableDatesPromise) availableDatesPromise = fetch(path, { cache: 'no-store' }).then(function(response) { return response.ok ? response.json() : fallback; }).then(function(dates) { return Array.isArray(dates) ? dates.filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)) : fallback; }).catch(function() { return fallback; });
+  return availableDatesPromise;
 }
 function initializeRandomHistory() {
   const button = document.getElementById('randomHistoryButton'); const label = document.getElementById('randomHistoryDate'); if (!button || !label) return;
+  getCurrentAvailableDates();
   button.addEventListener('click', async function() {
-    button.disabled = true; const dates = (await getCurrentAvailableDates()).filter(date => date !== document.body.dataset.reportDate && date !== sessionStorage.getItem('github-radar-last-random-date')); button.disabled = false; if (!dates.length) return;
-    const target = dates[Math.floor(Math.random() * dates.length)]; button.classList.add('is-shuffling'); label.textContent = target;
-    window.setTimeout(function() { sessionStorage.setItem('github-radar-last-random-date', target); const base = document.body.dataset.reportBasePath || ''; window.location.href = `${base}daily_${target}.html`; }, 420);
+    if (button.disabled) return; button.disabled = true; button.classList.add('is-shuffling'); label.textContent = '正在抽一天…';
+    const dates = (await getCurrentAvailableDates()).filter(date => date !== document.body.dataset.reportDate && date !== sessionStorage.getItem('github-radar-last-random-date'));
+    if (!dates.length) { button.disabled = false; button.classList.remove('is-shuffling'); label.textContent = '暂时没有其他日期'; return; }
+    const target = dates[Math.floor(Math.random() * dates.length)]; label.textContent = `抽到 ${target}`;
+    window.setTimeout(function() { sessionStorage.setItem('github-radar-last-random-date', target); const base = document.body.dataset.reportBasePath || ''; window.location.href = `${base}daily_${target}.html`; }, 560);
   });
 }
 
