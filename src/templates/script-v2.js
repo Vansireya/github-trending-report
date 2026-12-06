@@ -1,8 +1,4 @@
-const state = {
-  libraryTab: 'favorites',
-  library: { favorites: {}, later: {} }
-};
-
+const state = { library: { favorites: {}, later: {} }, activeCard: null, selectedFavorite: null };
 const LIBRARY_STORAGE_KEY = 'github-radar-library-v1';
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -16,51 +12,69 @@ document.addEventListener('DOMContentLoaded', function() {
 
 function initializeTheme() {
   const root = document.documentElement;
-  const themeToggle = document.getElementById('themeToggle');
-  const themeMenu = document.getElementById('themeMenu');
-  const themeOptions = Array.from(document.querySelectorAll('[data-theme-choice]'));
-  if (!themeToggle || !themeMenu || themeOptions.length === 0) return;
-
-  const applyTheme = function(theme) {
+  const toggle = document.getElementById('themeToggle');
+  const menu = document.getElementById('themeMenu');
+  const options = Array.from(document.querySelectorAll('[data-theme-choice]'));
+  if (!toggle || !menu) return;
+  const apply = function(theme) {
     root.dataset.theme = theme;
-    localStorage.setItem('github-radar-theme', theme);
-    themeOptions.forEach(function(option) {
-      option.setAttribute('aria-checked', String(option.dataset.themeChoice === theme));
-    });
+    try { localStorage.setItem('github-radar-theme', theme); } catch (error) {}
+    options.forEach(option => option.setAttribute('aria-checked', String(option.dataset.themeChoice === theme)));
   };
-
-  const closeThemeMenu = function() {
-    themeMenu.hidden = true;
-    themeToggle.setAttribute('aria-expanded', 'false');
-  };
-
-  applyTheme(root.dataset.theme || 'cherry');
-
-  themeToggle.addEventListener('click', function() {
-    const willOpen = themeMenu.hidden;
-    themeMenu.hidden = !willOpen;
-    themeToggle.setAttribute('aria-expanded', String(willOpen));
-    if (willOpen) themeOptions.find(option => option.getAttribute('aria-checked') === 'true')?.focus();
+  apply(root.dataset.theme || 'cream');
+  toggle.addEventListener('click', function(event) {
+    event.stopPropagation();
+    menu.hidden = !menu.hidden;
+    toggle.setAttribute('aria-expanded', String(!menu.hidden));
   });
+  options.forEach(option => option.addEventListener('click', function() { apply(option.dataset.themeChoice); menu.hidden = true; }));
+  document.addEventListener('click', event => { if (!event.target.closest('.theme-picker')) menu.hidden = true; });
+}
 
-  themeOptions.forEach(function(option) {
-    option.addEventListener('click', function() {
-      applyTheme(option.dataset.themeChoice);
-      closeThemeMenu();
-      themeToggle.focus();
+function initializeProjectCards() {
+  const overlay = document.getElementById('readingOverlay');
+  const close = document.getElementById('readingClose');
+  document.querySelectorAll('.project-card').forEach(function(card, index) {
+    card.style.setProperty('--card-index', index);
+    card.addEventListener('click', function(event) {
+      if (event.target.closest('a, button')) return;
+      openReading(card);
+    });
+    card.addEventListener('keydown', function(event) {
+      if ((event.key === 'Enter' || event.key === ' ') && !event.target.closest('a, button')) {
+        event.preventDefault();
+        openReading(card);
+      }
     });
   });
-
-  document.addEventListener('click', function(event) {
-    if (!event.target.closest('.theme-picker')) closeThemeMenu();
-  });
-
+  close?.addEventListener('click', closeReading);
+  overlay?.addEventListener('click', event => { if (event.target === overlay) closeReading(); });
   document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape' && !themeMenu.hidden) {
-      closeThemeMenu();
-      themeToggle.focus();
-    }
+    if (event.key !== 'Escape') return;
+    if (!document.getElementById('libraryOverlay')?.hidden) closeLibrary();
+    else if (!overlay?.hidden) closeReading();
   });
+}
+
+function openReading(card) {
+  const template = card.querySelector('.project-detail-template');
+  if (!template) return;
+  state.activeCard = card;
+  const content = document.getElementById('readingContent');
+  content.replaceChildren(template.content.cloneNode(true));
+  content.querySelector('.detail-project-name')?.setAttribute('id', 'readingTitle');
+  const overlay = document.getElementById('readingOverlay');
+  overlay.hidden = false;
+  document.body.classList.add('overlay-open');
+  syncReadingFavorite();
+  document.getElementById('readingClose').focus();
+}
+
+function closeReading() {
+  document.getElementById('readingOverlay').hidden = true;
+  document.body.classList.remove('overlay-open');
+  state.activeCard?.focus();
+  state.activeCard = null;
 }
 
 function initializeAppearanceTags() {
@@ -68,357 +82,178 @@ function initializeAppearanceTags() {
   const appearances = typeof rankingData === 'undefined' ? {} : (rankingData.appearances || {});
   document.querySelectorAll('.project-card').forEach(function(card) {
     const projectDates = appearances[card.dataset.projectName];
-    if (!Array.isArray(projectDates) || !reportDate) return;
-    const dates = projectDates.filter(function(date) { return date <= reportDate; }).sort().reverse();
-    if (!dates.includes(reportDate)) return;
-
-    let label = '再次上榜';
-    if (dates.length === 1) {
-      label = '今日新上榜';
-    } else {
-      let streak = 1;
-      for (let index = 1; index < dates.length; index++) {
-        const later = Date.parse(`${dates[index - 1]}T00:00:00Z`);
-        const earlier = Date.parse(`${dates[index]}T00:00:00Z`);
-        if (Math.round((later - earlier) / 86400000) !== 1) break;
-        streak += 1;
-      }
-      if (streak > 1) label = `连续出现 ${streak} 天`;
-    }
-
+    if (!Array.isArray(projectDates) || !projectDates.includes(reportDate)) return;
+    const dates = projectDates.filter(date => date <= reportDate).sort().reverse();
     const tag = card.querySelector('.appearance-tag');
-    if (tag) {
-      tag.textContent = label;
-      tag.hidden = false;
-    }
+    if (!tag) return;
+    tag.textContent = dates.length === 1 ? '今天首次出现' : `近 30 天第 ${dates.length} 次出现`;
+    tag.hidden = false;
   });
 }
 
 function initializeLibrary() {
   state.library = readLibrary();
-  document.querySelectorAll('.project-card').forEach(function(card) {
-    bindLibraryAction(card, 'favorites', '.favorite-action');
+  document.querySelectorAll('.project-card').forEach(card => bindFavorite(card));
+  document.getElementById('readingFavorite')?.addEventListener('click', function() {
+    if (!state.activeCard) return;
+    toggleFavorite(state.activeCard);
   });
-
-  const overlay = document.getElementById('libraryOverlay');
-  const openButton = document.getElementById('libraryOpen');
-  const closeButton = document.getElementById('libraryClose');
-  if (!overlay || !openButton || !closeButton) return;
-
-  openButton.addEventListener('click', openLibrary);
-  closeButton.addEventListener('click', closeLibrary);
-  overlay.addEventListener('click', function(event) {
-    if (event.target === overlay) closeLibrary();
-  });
-  document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape' && !overlay.hidden) closeLibrary();
-  });
-  document.querySelectorAll('[data-library-tab]').forEach(function(button) {
-    button.addEventListener('click', function() {
-      state.libraryTab = button.dataset.libraryTab;
-      renderLibrary();
-    });
-  });
-  document.getElementById('libraryExport').addEventListener('click', exportLibrary);
+  document.getElementById('libraryOpen')?.addEventListener('click', openLibrary);
+  document.getElementById('libraryClose')?.addEventListener('click', closeLibrary);
+  document.getElementById('libraryOverlay')?.addEventListener('click', event => { if (event.target.id === 'libraryOverlay') closeLibrary(); });
+  document.getElementById('libraryExport')?.addEventListener('click', exportLibrary);
   refreshLibraryUI();
 }
 
 function readLibrary() {
   try {
     const saved = JSON.parse(localStorage.getItem(LIBRARY_STORAGE_KEY));
-    return {
-      favorites: saved && saved.favorites && typeof saved.favorites === 'object' ? saved.favorites : {},
-      later: saved && saved.later && typeof saved.later === 'object' ? saved.later : {}
-    };
-  } catch (error) {
-    return { favorites: {}, later: {} };
-  }
+    return { favorites: saved?.favorites && typeof saved.favorites === 'object' ? saved.favorites : {}, later: saved?.later || {} };
+  } catch (error) { return { favorites: {}, later: {} }; }
 }
 
-function bindLibraryAction(card, collection, selector) {
-  const button = card.querySelector(selector);
-  if (!button) return;
-  button.addEventListener('click', function() {
-    const key = projectKey(card);
-    if (state.library[collection][key]) delete state.library[collection][key];
-    else state.library[collection][key] = projectRecord(card);
-    localStorage.setItem(LIBRARY_STORAGE_KEY, JSON.stringify(state.library));
-    refreshLibraryUI();
+function bindFavorite(card) {
+  card.querySelector('.favorite-action')?.addEventListener('click', function(event) {
+    event.stopPropagation();
+    toggleFavorite(card);
   });
 }
 
-function projectKey(card) {
-  return card.dataset.projectUrl && card.dataset.projectUrl !== '#' ? card.dataset.projectUrl : card.dataset.projectName;
+function toggleFavorite(card) {
+  const key = projectKey(card);
+  if (state.library.favorites[key]) delete state.library.favorites[key];
+  else state.library.favorites[key] = projectRecord(card);
+  localStorage.setItem(LIBRARY_STORAGE_KEY, JSON.stringify(state.library));
+  refreshLibraryUI();
 }
 
+function projectKey(card) { return card.dataset.projectUrl && card.dataset.projectUrl !== '#' ? card.dataset.projectUrl : card.dataset.projectName; }
 function projectRecord(card) {
-  return {
-    name: card.dataset.projectName || '未知项目',
-    url: card.dataset.projectUrl || '#',
-    summary: card.dataset.projectSummary || '',
-    stars: card.dataset.projectStars || '0',
-    language: card.dataset.language || 'Other',
-    date: document.body.dataset.reportDate || '',
-    savedAt: new Date().toISOString()
-  };
+  const template = card.querySelector('.project-detail-template');
+  return { name: card.dataset.projectName || '未知项目', url: card.dataset.projectUrl || '#', summary: card.dataset.projectSummary || '', stars: card.dataset.projectStars || '0', language: card.dataset.language || '', date: document.body.dataset.reportDate || '', savedAt: new Date().toISOString(), detailHTML: template ? template.innerHTML : '' };
 }
 
 function refreshLibraryUI() {
   document.querySelectorAll('.project-card').forEach(function(card) {
-    const key = projectKey(card);
-    setActionState(card.querySelector('.favorite-action'), Boolean(state.library.favorites[key]));
-    setActionState(card.querySelector('.later-action'), Boolean(state.library.later[key]));
+    const active = Boolean(state.library.favorites[projectKey(card)]);
+    const button = card.querySelector('.favorite-action');
+    button?.classList.toggle('active', active);
+    button?.setAttribute('aria-pressed', String(active));
   });
-  document.getElementById('libraryCount').textContent = Object.keys(state.library.favorites).length;
-  document.getElementById('favoriteTabCount').textContent = Object.keys(state.library.favorites).length;
-  renderLibrary();
+  const entries = favoriteEntries();
+  document.getElementById('libraryCount').textContent = entries.length;
+  document.getElementById('favoriteTabCount').textContent = entries.length;
+  renderPocket(entries);
+  renderLibrary(entries);
+  syncReadingFavorite();
 }
 
-function setActionState(button, isActive) {
-  if (!button) return;
-  button.classList.toggle('active', isActive);
-  button.setAttribute('aria-pressed', String(isActive));
+function favoriteEntries() { return Object.entries(state.library.favorites).sort((a, b) => (b[1].savedAt || '').localeCompare(a[1].savedAt || '')); }
+
+function renderPocket(entries) {
+  const preview = document.getElementById('favoritePreview');
+  if (!preview) return;
+  preview.replaceChildren();
+  const samples = entries.slice(0, 3);
+  preview.classList.toggle('is-empty', samples.length === 0);
+  if (samples.length === 0) samples.push(['', { name: '还没有收藏', summary: '点一下项目旁边的爱心' }]);
+  samples.forEach(function([key, item]) {
+    const slip = document.createElement('span');
+    slip.className = 'pocket-slip';
+    const name = document.createElement('strong');
+    name.textContent = shortName(item.name);
+    const summary = document.createElement('small');
+    summary.textContent = item.summary || '';
+    slip.append(name, summary);
+    preview.appendChild(slip);
+  });
+}
+
+function shortName(name) { return String(name || '').split('/').pop(); }
+
+function syncReadingFavorite() {
+  const button = document.getElementById('readingFavorite');
+  if (!button || !state.activeCard) return;
+  const active = Boolean(state.library.favorites[projectKey(state.activeCard)]);
+  button.textContent = active ? '♥' : '♡';
+  button.classList.toggle('active', active);
 }
 
 function openLibrary() {
+  const entries = favoriteEntries();
   document.getElementById('libraryOverlay').hidden = false;
-  document.body.classList.add('drawer-open');
-  renderLibrary();
+  document.body.classList.add('overlay-open');
+  if (!state.selectedFavorite || !state.library.favorites[state.selectedFavorite]) state.selectedFavorite = entries[0]?.[0] || null;
+  renderLibrary(entries);
   document.getElementById('libraryClose').focus();
 }
+function closeLibrary() { document.getElementById('libraryOverlay').hidden = true; document.body.classList.remove('overlay-open'); document.getElementById('libraryOpen')?.focus(); }
 
-function closeLibrary() {
-  document.getElementById('libraryOverlay').hidden = true;
-  document.body.classList.remove('drawer-open');
-  document.getElementById('libraryOpen').focus();
-}
-
-function renderLibrary() {
+function renderLibrary(entries = favoriteEntries()) {
   const list = document.getElementById('libraryList');
   if (!list) return;
-  document.querySelectorAll('[data-library-tab]').forEach(function(button) {
-    button.setAttribute('aria-selected', String(button.dataset.libraryTab === state.libraryTab));
-  });
   list.replaceChildren();
-  const entries = Object.entries(state.library[state.libraryTab]).sort(function(a, b) {
-    return (b[1].savedAt || '').localeCompare(a[1].savedAt || '');
-  });
   if (entries.length === 0) {
-    const empty = document.createElement('div');
-    empty.className = 'library-empty';
-    const icon = document.createElement('span');
-    icon.textContent = '♡';
-    const title = document.createElement('strong');
-    title.textContent = '这里还没有项目';
-    const note = document.createElement('p');
-    note.textContent = '在日报卡片上点一下图标，就会收进来。';
-    empty.append(icon, title, note);
-    list.appendChild(empty);
-    return;
+    const empty = document.createElement('div'); empty.className = 'library-empty'; empty.textContent = '口袋还是空的，去收一张喜欢的项目纸条吧。'; list.appendChild(empty); renderLibraryDetail(null); return;
   }
   entries.forEach(function([key, item]) {
-    const article = document.createElement('article');
-    article.className = 'library-item';
-    const link = document.createElement('a');
-    link.href = /^https?:\/\//i.test(item.url || '') ? item.url : '#';
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.textContent = item.name || '未知项目';
-    const summary = document.createElement('p');
-    summary.textContent = item.summary || '暂无摘要';
-    const meta = document.createElement('span');
-    meta.textContent = `${item.language || 'Other'} · ★ ${item.stars || '0'}${item.date ? ` · ${item.date}` : ''}`;
-    const remove = document.createElement('button');
-    remove.type = 'button';
-    remove.textContent = '移除';
-    remove.addEventListener('click', function() {
-      delete state.library[state.libraryTab][key];
-      localStorage.setItem(LIBRARY_STORAGE_KEY, JSON.stringify(state.library));
-      refreshLibraryUI();
-    });
-    article.append(link, summary, meta, remove);
-    list.appendChild(article);
+    const article = document.createElement('article'); article.className = `library-item${key === state.selectedFavorite ? ' is-selected' : ''}`; article.tabIndex = 0;
+    const link = document.createElement('a'); link.href = item.url || '#'; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = item.name;
+    const summary = document.createElement('p'); summary.textContent = item.summary || '暂无说明';
+    const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = '♡'; remove.setAttribute('aria-label', `移除 ${item.name}`);
+    remove.addEventListener('click', function(event) { event.stopPropagation(); delete state.library.favorites[key]; localStorage.setItem(LIBRARY_STORAGE_KEY, JSON.stringify(state.library)); state.selectedFavorite = favoriteEntries()[0]?.[0] || null; refreshLibraryUI(); });
+    article.addEventListener('click', function(event) { if (event.target.closest('a,button')) return; state.selectedFavorite = key; renderLibrary(); });
+    article.append(link, summary, remove); list.appendChild(article);
   });
+  renderLibraryDetail(state.selectedFavorite ? state.library.favorites[state.selectedFavorite] : entries[0][1]);
+}
+
+function renderLibraryDetail(item) {
+  const panel = document.getElementById('libraryDetail'); if (!panel) return; panel.replaceChildren();
+  if (!item) { const p = document.createElement('p'); p.textContent = '从左边选一张收藏纸条看看。'; panel.appendChild(p); return; }
+  const title = document.createElement('h3'); title.textContent = item.name;
+  const summary = document.createElement('p'); summary.textContent = item.summary || '暂无说明';
+  const meta = document.createElement('p'); meta.className = 'library-preview-meta'; meta.textContent = `★ ${item.stars || '0'}${item.language ? ` · ${item.language}` : ''}${item.date ? ` · 收藏于 ${item.date}` : ''}`;
+  const actions = document.createElement('div'); actions.className = 'library-preview-actions';
+  const read = document.createElement('button'); read.type = 'button'; read.textContent = '展开阅读'; read.addEventListener('click', function() { const card = Array.from(document.querySelectorAll('.project-card')).find(card => card.dataset.projectUrl === item.url); if (card) { closeLibrary(); openReading(card); } });
+  const github = document.createElement('a'); github.href = item.url || '#'; github.target = '_blank'; github.rel = 'noopener noreferrer'; github.textContent = 'GitHub ↗';
+  actions.append(read, github); panel.append(title, summary, meta, actions);
 }
 
 function exportLibrary() {
-  const items = Object.values(state.library[state.libraryTab]);
-  if (items.length === 0) return;
-  const title = state.libraryTab === 'favorites' ? 'GitHub Radar 收藏' : 'GitHub Radar 稍后看';
-  const lines = [`# ${title}`, ''];
-  items.forEach(function(item) {
-    lines.push(`## [${item.name}](${item.url})`, '', item.summary || '', '', `- ${item.language || 'Other'} · ★ ${item.stars || '0'}${item.date ? ` · 收录于 ${item.date}` : ''}`, '');
-  });
-  const url = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' }));
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = `github-radar-${state.libraryTab}.md`;
-  link.click();
-  URL.revokeObjectURL(url);
-}
-
-function initializeProjectCards() {
-  const cards = document.querySelectorAll('.project-card');
-  cards.forEach(function(card, index) {
-    card.style.setProperty('--card-index', index);
-    const toggle = card.querySelector('.detail-toggle');
-    const details = card.querySelector('.project-details');
-    if (!toggle || !details) return;
-
-    toggle.addEventListener('click', function() {
-      const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!isExpanded));
-      toggle.setAttribute('aria-label', `${isExpanded ? '展开' : '收起'} ${card.dataset.projectName || '项目'} 的项目解读`);
-      details.hidden = isExpanded;
-    });
-  });
+  const items = favoriteEntries().map(entry => entry[1]); if (items.length === 0) return;
+  const lines = ['# GitHub Radar 收藏', '']; items.forEach(item => lines.push(`## [${item.name}](${item.url})`, '', item.summary || '', '', `- ${item.language || 'Other'} · ★ ${item.stars || '0'}${item.date ? ` · 收藏于 ${item.date}` : ''}`, ''));
+  const url = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' })); const link = document.createElement('a'); link.href = url; link.download = 'github-radar-favorites.md'; link.click(); URL.revokeObjectURL(url);
 }
 
 function updateDiscoveries() {
-  const rankingList = document.getElementById('discoveryList');
-  if (!rankingList) return;
-  const visibleProjects = new Set(
-    Array.from(document.querySelectorAll('.project-card')).map(function(card) { return card.dataset.projectName; })
-  );
-  const rankings = typeof rankingData === 'undefined'
-    ? []
-    : (rankingData.discoveries || []).filter(function(item) { return !visibleProjects.has(item.name); }).slice(0, 4);
-  rankingList.replaceChildren();
-
-  if (rankings.length === 0) {
-    const emptyItem = document.createElement('li');
-    emptyItem.className = 'ranking-empty';
-    emptyItem.textContent = '今天暂时没有新发现';
-    rankingList.appendChild(emptyItem);
-    return;
-  }
-
-  rankings.forEach(function(item) {
-    const listItem = document.createElement('li');
-    const project = document.createElement('div');
-    project.className = 'ranking-project';
-    const nameLink = document.createElement('a');
-    nameLink.className = 'ranking-name';
-    nameLink.textContent = item.name || '未知项目';
-    nameLink.href = /^https?:\/\//i.test(item.url || '') ? item.url : '#';
-    nameLink.target = '_blank';
-    nameLink.rel = 'noopener noreferrer';
-
-    const description = document.createElement('p');
-    description.className = 'ranking-desc';
-    description.textContent = (item.chineseDesc || item.description || '暂无简介').replace(/^📝\s*/, '');
-
-    const count = document.createElement('span');
-    count.className = 'ranking-count';
-    count.textContent = item.badge || '值得一看';
-    project.append(nameLink, description);
-    listItem.append(project, count);
-    rankingList.appendChild(listItem);
-  });
+  const list = document.getElementById('discoveryList'); if (!list) return;
+  const visible = new Set(Array.from(document.querySelectorAll('.project-card')).map(card => card.dataset.projectName));
+  const items = typeof rankingData === 'undefined' ? [] : (rankingData.discoveries || []).filter(item => !visible.has(item.name)).slice(0, 3);
+  list.replaceChildren();
+  if (!items.length) { const li = document.createElement('li'); li.textContent = '今天没有额外发现'; list.appendChild(li); return; }
+  items.forEach(function(item) { const li = document.createElement('li'); const wrap = document.createElement('div'); wrap.className = 'ranking-project'; const a = document.createElement('a'); a.className = 'ranking-name'; a.href = item.url || '#'; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = item.name; const desc = document.createElement('p'); desc.className = 'ranking-desc'; desc.textContent = item.chineseDesc || item.description || ''; wrap.append(a, desc); li.appendChild(wrap); list.appendChild(li); });
 }
 
-function getAvailableDates() {
-  const container = document.getElementById('availableDatesData');
-  if (!container) return [];
-  try {
-    return JSON.parse(container.textContent);
-  } catch (error) {
-    return [];
-  }
-}
-
+function getAvailableDates() { const node = document.getElementById('availableDatesData'); if (!node) return []; try { return JSON.parse(node.textContent); } catch (error) { return []; } }
 async function getCurrentAvailableDates() {
-  const fallbackDates = getAvailableDates();
-  const reportBasePath = document.body.dataset.reportBasePath || '';
-  const manifestPath = reportBasePath ? 'data/history_dates.json' : '../data/history_dates.json';
-
-  try {
-    const response = await fetch(manifestPath, { cache: 'no-store' });
-    if (!response.ok) return fallbackDates;
-    const dates = await response.json();
-    if (!Array.isArray(dates)) return fallbackDates;
-    return dates.filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date));
-  } catch (error) {
-    return fallbackDates;
-  }
+  const fallback = getAvailableDates(); const base = document.body.dataset.reportBasePath || ''; const path = base ? 'data/history_dates.json' : '../data/history_dates.json';
+  try { const response = await fetch(path, { cache: 'no-store' }); if (!response.ok) return fallback; const dates = await response.json(); return Array.isArray(dates) ? dates.filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)) : fallback; } catch (error) { return fallback; }
 }
-
 function initializeRandomHistory() {
-  const button = document.getElementById('randomHistoryButton');
-  const dateLabel = document.getElementById('randomHistoryDate');
-  if (!button || !dateLabel) return;
-
+  const button = document.getElementById('randomHistoryButton'); const label = document.getElementById('randomHistoryDate'); if (!button || !label) return;
   button.addEventListener('click', async function() {
-    button.disabled = true;
-    const availableDates = await getCurrentAvailableDates();
-    const currentDate = document.body.dataset.reportDate;
-    const lastDate = sessionStorage.getItem('github-radar-last-random-date');
-    let dates = availableDates.filter(function(date) {
-      return date !== currentDate && date !== lastDate;
-    });
-    if (dates.length === 0) dates = availableDates.filter(date => date !== currentDate);
-    if (dates.length === 0) {
-      button.disabled = false;
-      return;
-    }
-
-    const targetDate = dates[Math.floor(Math.random() * dates.length)];
-    const navigate = function() {
-      sessionStorage.setItem('github-radar-last-random-date', targetDate);
-      const reportBasePath = document.body.dataset.reportBasePath || '';
-      window.location.href = `${reportBasePath}daily_${targetDate}.html`;
-    };
-
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      navigate();
-      return;
-    }
-
-    button.classList.add('is-shuffling');
-    let ticks = 0;
-    const timer = window.setInterval(function() {
-      dateLabel.textContent = dates[Math.floor(Math.random() * dates.length)];
-      ticks += 1;
-      if (ticks < 6) return;
-      window.clearInterval(timer);
-      dateLabel.textContent = targetDate;
-      window.setTimeout(navigate, 180);
-    }, 65);
+    button.disabled = true; const dates = (await getCurrentAvailableDates()).filter(date => date !== document.body.dataset.reportDate && date !== sessionStorage.getItem('github-radar-last-random-date')); button.disabled = false; if (!dates.length) return;
+    const target = dates[Math.floor(Math.random() * dates.length)]; button.classList.add('is-shuffling'); label.textContent = target;
+    window.setTimeout(function() { sessionStorage.setItem('github-radar-last-random-date', target); const base = document.body.dataset.reportBasePath || ''; window.location.href = `${base}daily_${target}.html`; }, 420);
   });
 }
 
 function updateMonthOptions() {
-  const yearSelect = document.getElementById('yearSelect');
-  const monthSelect = document.getElementById('monthSelect');
-  const daySelect = document.getElementById('daySelect');
-  const previousMonth = monthSelect.value;
-  const months = [...new Set(getAvailableDates()
-    .filter(date => date.startsWith(yearSelect.value))
-    .map(date => date.substring(5, 7)))].sort().reverse();
-
-  monthSelect.replaceChildren(new Option('月', ''));
-  daySelect.replaceChildren(new Option('日', ''));
-  months.forEach(month => monthSelect.add(new Option(String(Number(month)), month)));
-  if (months.includes(previousMonth)) {
-    monthSelect.value = previousMonth;
-    updateDayOptions();
-  }
+  const year = document.getElementById('yearSelect'), month = document.getElementById('monthSelect'), day = document.getElementById('daySelect'); if (!year || !month || !day) return;
+  const months = [...new Set(getAvailableDates().filter(date => date.startsWith(year.value)).map(date => date.slice(5,7)))].sort().reverse(); month.replaceChildren(new Option('月','')); day.replaceChildren(new Option('日','')); months.forEach(value => month.add(new Option(String(Number(value)), value)));
 }
-
 function updateDayOptions() {
-  const year = document.getElementById('yearSelect').value;
-  const month = document.getElementById('monthSelect').value;
-  const daySelect = document.getElementById('daySelect');
-  daySelect.replaceChildren(new Option('日', ''));
-  getAvailableDates()
-    .filter(date => date.startsWith(`${year}-${month}`))
-    .sort().reverse()
-    .forEach(date => daySelect.add(new Option(String(Number(date.substring(8, 10))), date)));
+  const year = document.getElementById('yearSelect')?.value, month = document.getElementById('monthSelect')?.value, day = document.getElementById('daySelect'); if (!day) return; day.replaceChildren(new Option('日','')); getAvailableDates().filter(date => date.startsWith(`${year}-${month}`)).sort().reverse().forEach(date => day.add(new Option(String(Number(date.slice(8))), date)));
 }
-
-function goToHistoryReport() {
-  const selectedDate = document.getElementById('daySelect').value;
-  if (!selectedDate) return;
-  const reportBasePath = document.body.dataset.reportBasePath || '';
-  window.location.href = `${reportBasePath}daily_${selectedDate}.html`;
-}
+function goToHistoryReport() { const date = document.getElementById('daySelect')?.value; if (date) window.location.href = `${document.body.dataset.reportBasePath || ''}daily_${date}.html`; }

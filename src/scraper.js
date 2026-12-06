@@ -1,11 +1,14 @@
 /**
  * GitHub Trending 爬虫脚本
- * 功能：抓取 GitHub Trending 前 10 名项目
+ * 功能：抓取 GitHub Trending 候选项目并精选每日 9 个
  */
 const axios = require('axios');
 const cheerio = require('cheerio');
 const fs = require('fs');
 const path = require('path');
+
+const CANDIDATE_LIMIT = 25;
+const DAILY_LIMIT = 9;
 
 const githubHeaders = {
   'User-Agent': 'github-trending-report',
@@ -73,6 +76,71 @@ async function enrichRepositories(repositories) {
   return enriched;
 }
 
+function projectFamily(repo) {
+  const text = `${repo.name || ''} ${repo.description || ''} ${(repo.topics || []).join(' ')}`.toLowerCase();
+  if (/agent|llm|model|inference|generative|ai\b/.test(text)) return 'ai';
+  if (/security|secret|auth|vulnerability|crypto/.test(text)) return 'security';
+  if (/learn|course|book|tutorial|awesome/.test(text)) return 'learning';
+  if (/database|server|cloud|infra|kubernetes|container/.test(text)) return 'infrastructure';
+  if (/ui|frontend|react|vue|svelte|css/.test(text)) return 'frontend';
+  return 'other';
+}
+
+function loadRecentAppearances(days = 7) {
+  const dataDir = path.join(__dirname, '../data');
+  if (!fs.existsSync(dataDir)) return new Map();
+  const files = fs.readdirSync(dataDir).filter(file => /^trending_\d{4}-\d{2}-\d{2}\.json$/.test(file)).sort().reverse().slice(0, days);
+  const appearances = new Map();
+  files.forEach(function(file, dayIndex) {
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(dataDir, file), 'utf8'));
+      data.forEach(repo => {
+        const key = String(repo.name || '').toLowerCase();
+        const record = appearances.get(key) || { count: 0, recent: false };
+        record.count += 1;
+        if (dayIndex < 3) record.recent = true;
+        appearances.set(key, record);
+      });
+    } catch (error) {
+      console.warn(`跳过无法读取的历史数据 ${file}:`, error.message);
+    }
+  });
+  return appearances;
+}
+
+function selectDailyRepositories(candidates, appearances = loadRecentAppearances()) {
+  const scored = candidates.map(function(repo, index) {
+    const history = appearances.get(String(repo.name || '').toLowerCase()) || { count: 0, recent: false };
+    return { ...repo, originalRank: repo.rank || index + 1, family: projectFamily(repo), repeatCount: history.count, selectionScore: 100 - index * 3 - history.count * 12 - (history.recent ? 22 : 0) };
+  }).sort((a, b) => b.selectionScore - a.selectionScore);
+
+  const selected = [];
+  const familyCounts = new Map();
+  const take = function(repo) {
+    selected.push(repo);
+    familyCounts.set(repo.family, (familyCounts.get(repo.family) || 0) + 1);
+  };
+  scored.filter(repo => repo.repeatCount === 0).forEach(function(repo) {
+    if (selected.length >= DAILY_LIMIT) return;
+    if ((familyCounts.get(repo.family) || 0) >= 2 && repo.family !== 'other') return;
+    take(repo);
+  });
+  scored.filter(repo => repo.repeatCount > 0).forEach(function(repo) {
+    if (selected.length >= DAILY_LIMIT) return;
+    if (selected.filter(item => item.repeatCount > 0).length >= 2) return;
+    if ((familyCounts.get(repo.family) || 0) >= 2 && repo.family !== 'other') return;
+    take(repo);
+  });
+  scored.forEach(function(repo) {
+    if (selected.length >= DAILY_LIMIT || selected.some(item => item.name === repo.name)) return;
+    take(repo);
+  });
+  return selected.map(function(repo, index) {
+    const { family, repeatCount, selectionScore, ...result } = repo;
+    return { ...result, rank: index + 1 };
+  });
+}
+
 /**
  * 获取 GitHub Trending 项目数据
  * @returns {Promise<Array>} 包含前 10 个 Trending 项目信息的数组
@@ -103,8 +171,7 @@ async function fetchTrending() {
     
     // 选择 GitHub 上的仓库列表项
     $('.Box article.Box-row').each((index, element) => {
-      // 只处理前 10 个项目
-      if (index >= 10) return false; // 跳出循环
+      if (index >= CANDIDATE_LIMIT) return false;
       
       // 提取项目名称
       const nameElement = $(element).find('h2.h3 a');
@@ -154,9 +221,11 @@ async function fetchTrending() {
       throw new Error('未从 GitHub Trending 页面解析到任何项目，页面结构可能已变化');
     }
     
-    console.log(`成功提取 ${repositories.length} 个仓库信息`);
+    console.log(`成功提取 ${repositories.length} 个候选仓库`);
+    const selected = selectDailyRepositories(repositories);
+    console.log(`已根据新鲜度与方向多样性精选 ${selected.length} 个项目`);
     console.log('正在补全仓库资料与 README 摘要...');
-    return enrichRepositories(repositories);
+    return enrichRepositories(selected);
   } catch (error) {
     console.error('获取 Trending 数据时发生错误:', error.message);
     throw error;
@@ -187,7 +256,7 @@ function saveDataToFile(data, filename) {
  */
 async function main() {
   try {
-    console.log('开始抓取 GitHub Trending 前 10 名项目...');
+    console.log(`开始抓取 GitHub Trending 前 ${CANDIDATE_LIMIT} 名候选项目...`);
     
     // 获取 Trending 数据
     const trendingRepos = await fetchTrending();
@@ -222,5 +291,7 @@ module.exports = {
   saveDataToFile,
   extractReadmeExcerpt,
   enrichRepository,
-  enrichRepositories
+  enrichRepositories,
+  selectDailyRepositories,
+  projectFamily
 };

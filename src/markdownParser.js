@@ -217,24 +217,32 @@ function generateProjectCard(projectData) {
   const repository = projectData.repository || {};
   const name = escapeHTML(projectData.name || '未知项目');
   const summary = escapeHTML(decodeHTMLEntities(projectData.summary || '暂无'));
-  const details = escapeHTML(decodeHTMLEntities(projectData.details || '暂无'));
+  const details = escapeHTML(decodeHTMLEntities(repository.explanation || projectData.details || '暂无'));
+  const example = escapeHTML(decodeHTMLEntities(repository.example || ''));
+  const why = escapeHTML(decodeHTMLEntities(repository.why || ''));
+  const caveat = escapeHTML(decodeHTMLEntities(repository.caveat || ''));
   const rawUrl = repository.url || projectData.url || '';
   const url = /^https?:\/\//i.test(rawUrl) ? escapeHTML(rawUrl) : '#';
   const stars = escapeHTML(repository.stars || projectData.stars || '0');
   const rank = Number(repository.rank) || 0;
   const rawLanguage = String(repository.language || '').trim();
   const language = /^(?:unknown|other)?$/i.test(rawLanguage) ? '' : escapeHTML(rawLanguage);
-  const hasDetails = Boolean(projectData.details) && !/^(?:暂无|信息不足|仅凭榜单信息)/.test(decodeHTMLEntities(projectData.details));
+  const hasDetails = Boolean(details) && !/^(?:暂无|信息不足|仅凭榜单信息)/.test(decodeHTMLEntities(details));
   const cardId = `project-${String(projectData.name || 'unknown').replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`;
   const layoutClass = rank === 1
     ? ' project-card--rank-1'
     : rank > 1 && rank <= 3
       ? ' project-card--featured'
       : ' project-card--compact';
-  const isExpanded = rank > 0 && rank <= 3;
+  const detailSections = [
+    ['这是做什么的？', details, 'sage'],
+    ['举个例子', example, 'blue'],
+    ['为什么值得看？', why, 'butter'],
+    ['使用前需要知道', caveat, 'pink']
+  ].filter(section => section[1]);
 
   return `
-<article class="project-card${layoutClass}" data-project-name="${name}" data-project-url="${url}" data-project-summary="${summary}" data-project-stars="${stars}" data-language="${language}">
+<article class="project-card${layoutClass}" tabindex="0" role="button" aria-label="展开阅读 ${name}" data-project-name="${name}" data-project-url="${url}" data-project-summary="${summary}" data-project-stars="${stars}" data-language="${language}">
   <div class="project-card-header">
     <div class="rank-badge">${rank || 'NEW'}</div>
     <div class="project-identity">
@@ -252,12 +260,16 @@ function generateProjectCard(projectData) {
     </div>
   </div>
   <p class="project-summary">${summary}</p>
-  ${hasDetails ? `<button class="detail-toggle" type="button" aria-label="${isExpanded ? '收起' : '展开'} ${name} 的项目解读" aria-expanded="${isExpanded}" aria-controls="${cardId}">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="${cardId}"${isExpanded ? '' : ' hidden'}>
-    <p>${details}</p>
-  </div>` : ''}
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="${cardId}">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">${String(rank || 0).padStart(2, '0')}</span>
+        <div><a class="detail-project-name" href="${url}" target="_blank" rel="noopener noreferrer">${name}</a><p>${summary}</p></div>
+      </div>
+      ${hasDetails ? detailSections.map(section => `<section class="detail-section detail-section--${section[2]}"><h3>${section[0]}</h3><p>${section[1]}</p></section>`).join('') : '<p class="detail-empty">目前公开资料不多，先保留观察。</p>'}
+      <div class="detail-sheet-footer"><span>★ ${stars}${language ? ` · ${language}` : ''}</span><a href="${url}" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
 </article>`;
 }
 

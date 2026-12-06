@@ -14,6 +14,7 @@ const config = require('./config');
 const markdownParser = require('./markdownParser');
 const dataProcessor = require('./dataProcessor');
 const summarize = require('./summarize');
+const { getReportScore } = require('./html_generator');
 
 /**
  * 读取模板文件
@@ -48,7 +49,16 @@ function generateSingleHTML(markdownFilePath, dateStr) {
   // 读取并解析 Markdown
   const markdownContent = fs.readFileSync(markdownFilePath, 'utf8');
   const repositoryDataPath = path.join(config.directories.data, `trending_${dateStr}.json`);
-  const repositories = dataProcessor.safeReadJSON(repositoryDataPath, []);
+  const rawRepositories = dataProcessor.safeReadJSON(repositoryDataPath, []);
+  const reportDataPath = path.join(config.directories.reports, `daily_${dateStr}.json`);
+  const report = dataProcessor.safeReadJSON(reportDataPath, {});
+  const analysisByName = new Map(
+    (Array.isArray(report.projects) ? report.projects : []).map(project => [String(project.name || '').toLowerCase(), project])
+  );
+  const repositories = rawRepositories.map(repository => ({
+    ...repository,
+    ...(analysisByName.get(String(repository.name || '').toLowerCase()) || {})
+  }));
   const htmlContent = markdownParser.convertMarkdownToHTML(markdownContent, repositories);
   const reportLead = markdownParser.extractReportLead(htmlContent);
 
@@ -74,7 +84,8 @@ function generateSingleHTML(markdownFilePath, dateStr) {
   let resultHTML = baseTemplate;
   resultHTML = resultHTML.replace('{{TITLE}}', `${config.page.titlePrefix} - ${dateCN}`);
   resultHTML = resultHTML.replace('{{DATE_CN}}', dateCN);
-  resultHTML = resultHTML.replace('{{REPORT_DATE}}', dateStr);
+  resultHTML = resultHTML.replaceAll('{{REPORT_DATE}}', dateStr);
+  resultHTML = resultHTML.replace('{{REPORT_SCORE}}', String(getReportScore(dateStr, repositories)));
   resultHTML = resultHTML.replace('{{TODAY_LINK}}', '<a class="today-link" href="../index.html">← 返回今日</a>');
   resultHTML = resultHTML.replace('{{REPORT_HEADLINE}}', () => reportLead.title);
   resultHTML = resultHTML.replace('{{REPORT_OPENING}}', () => reportLead.opening);

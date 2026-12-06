@@ -65,22 +65,28 @@ async function generateDailyReport(openai, trendingData) {
 {
   "title": "直接写今天最明显的开源主题，不超过32字，不加栏目式前缀",
   "opening": "2至3句概括今天发生了什么，并点出最值得注意的1至2个项目；有明确判断和节奏，不写寒暄或串场",
+  "score": 78,
   "projects": [{
     "name": "必须与输入仓库全名完全一致",
-    "summary": "一句有画面感的中文说明：它是什么、最特别的点是什么，20至50字",
-    "problem": "用2至3句讲清具体使用场景、做法或局限，不超过150字"
+    "summary": "不用术语也能看懂的一句话：先说明它是什么，再说能做什么，25至55字",
+    "explanation": "用2至3句通俗说明它的用途和工作方式，不超过140字",
+    "example": "给一个普通人容易想象的具体使用场景，不超过100字",
+    "why": "说明今天为什么值得了解，必须基于输入事实，不超过90字",
+    "caveat": "说明它是成品、开发工具还是实验项目，以及最重要的限制，不超过90字"
   }],
   "closing": "不超过80字的今日个人判断"
 }
 
 事实约束：
 1. 只能使用输入中的仓库名称、简介、README 摘要、主题、语言、Star 和排名，不得虚构作者背景、性能、功能或采用情况。
-2. 优先从 README 摘要提取具体功能。确实信息不足时，summary 写“资料不足，先保留观察”，problem 留空；不要把缺失信息扩写成两段废话。
+2. 优先从 README 摘要提取具体功能。确实信息不足时，summary 写“资料不足，先保留观察”，其余说明字段留空；不要把缺失信息扩写成废话。
 3. 不寒暄，不写“大家好”“各位打工人”“欢迎收看”“话不多说”“开整”“上菜”等串场话术。
 4. 标题直接写主题本身，不以“今日”“GitHub 狠活”“GitHub 热榜”“GitHub 日报”等栏目名开头，并禁止使用“狠活”“炸裂”“颠覆”等营销词。
 5. 句式要有变化，少用“用于……”“围绕……构建”“一个近期受到关注的……”这类产品目录腔。可以偶尔使用贴切的比喻或轻微幽默，但每个项目最多一次，不硬玩梗。
 6. 写出编辑判断：具体指出真正值得看的设计、意外之处或现实限制；不要只复述仓库简介。
-7. projects 必须覆盖输入中的所有项目，顺序与输入一致，不增不减。`;
+7. projects 必须覆盖输入中的所有项目，顺序与输入一致，不增不减。
+8. score 是40至95的整数，综合创新性、实用性、成熟度、信息价值与项目多样性；普通一天应在60至74，只有出现多个真正重要的新项目时才超过85。
+9. 面向不熟悉专业术语的个人读者。必须使用术语时，紧接着用日常语言解释；不要假设读者了解框架、协议或模型名称。`;
 
   const userPrompt = `请分析以下 GitHub Trending 数据并生成结构化中文日报：
 
@@ -94,7 +100,7 @@ ${JSON.stringify(trendingData, null, 2)}`;
         { role: "user", content: userPrompt }
       ],
       temperature: 0.35,
-      max_tokens: 4000
+      max_tokens: 8000
     });
 
     const choice = response.choices && response.choices[0];
@@ -153,13 +159,18 @@ function validateAndNormalizeReport(report, trendingData) {
     return {
       ...repo,
       summary: String(analysis.summary || fallbackSummary),
-      problem: String(analysis.problem || '')
+      problem: String(analysis.explanation || analysis.problem || ''),
+      explanation: String(analysis.explanation || analysis.problem || ''),
+      example: String(analysis.example || ''),
+      why: String(analysis.why || ''),
+      caveat: String(analysis.caveat || '')
     };
   });
 
   return {
     title: normalizeReportTitle(report.title || '开源项目趋势更新'),
     opening: normalizeReportOpening(report.opening || '今天值得关注的开源项目集中在以下方向。'),
+    score: Math.max(40, Math.min(95, Math.round(Number(report.score) || 68))),
     projects,
     closing: String(report.closing || '以上判断基于当前公开榜单信息。')
   };
@@ -188,6 +199,8 @@ function reportToMarkdown(report) {
 **一句话概括**：${project.summary}
 
 **详细介绍**：${project.problem}
+
+${project.example ? `**举个例子**：${project.example}\n` : ''}${project.why ? `\n**为什么值得看**：${project.why}\n` : ''}${project.caveat ? `\n**使用前需要知道**：${project.caveat}\n` : ''}
 
 **项目网址**：${project.url}
 

@@ -92,11 +92,12 @@ test('shows the authoritative scraped star count beside the project name', () =>
   assert.match(html, /class="rank-badge">2<\/div>/);
   assert.match(html, /TypeScript/);
   assert.match(html, /class="star-pill"[^>]*>★ 9,999/);
-  assert.match(html, /aria-expanded="true"/);
+  assert.match(html, /role="button"[^>]*aria-label="展开阅读 owner\/repo"/);
   assert.match(html, /project-card--featured/);
   assert.match(html, /class="[^"]*favorite-action/);
   assert.doesNotMatch(html, /later-action|repo-link|展开项目解读|收起项目解读/);
-  assert.match(html, /class="detail-toggle-label">它解决什么/);
+  assert.match(html, /class="project-detail-template"/);
+  assert.match(html, /<h3>这是做什么的？<\/h3>/);
   assert.match(html, /data-project-stars="9,999"/);
   assert.match(html, /id="project-owner-repo">/);
   assert.doesNotMatch(html, /本期增长|Fork|编辑评分/);
@@ -139,7 +140,7 @@ test('gives the first project a distinct editorial layout', () => {
   });
 
   assert.match(html, /project-card--rank-1/);
-  assert.match(html, /aria-expanded="true"/);
+  assert.match(html, /class="project-detail-template"/);
 });
 
 test('matches legacy short project names to scraped repository facts', () => {

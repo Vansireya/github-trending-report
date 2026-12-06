@@ -102,7 +102,8 @@ function generateHTMLTemplate(htmlContent, dateStr, isIndex = false, repositorie
 
   // 替换日期显示
   resultHTML = resultHTML.replace('{{DATE_CN}}', dateCN);
-  resultHTML = resultHTML.replace('{{REPORT_DATE}}', dateStr);
+  resultHTML = resultHTML.replaceAll('{{REPORT_DATE}}', dateStr);
+  resultHTML = resultHTML.replace('{{REPORT_SCORE}}', String(getReportScore(dateStr, repositories)));
   resultHTML = resultHTML.replace('{{TODAY_LINK}}', isIndex ? '' : '<a class="today-link" href="../index.html">← 返回今日</a>');
   resultHTML = resultHTML.replace('{{REPORT_HEADLINE}}', () => reportLead.title);
   resultHTML = resultHTML.replace('{{REPORT_OPENING}}', () => reportLead.opening);
@@ -137,7 +138,28 @@ function generateHTMLTemplate(htmlContent, dateStr, isIndex = false, repositorie
 
 function readRepositoryData(dateStr) {
   const dataPath = path.join(config.directories.data, `trending_${dateStr}.json`);
-  return dataProcessor.safeReadJSON(dataPath, []);
+  const repositories = dataProcessor.safeReadJSON(dataPath, []);
+  const reportPath = path.join(config.directories.reports, `daily_${dateStr}.json`);
+  const report = dataProcessor.safeReadJSON(reportPath, {});
+  const analysisByName = new Map(
+    (Array.isArray(report.projects) ? report.projects : []).map(project => [String(project.name || '').toLowerCase(), project])
+  );
+  return repositories.map(repository => ({
+    ...repository,
+    ...(analysisByName.get(String(repository.name || '').toLowerCase()) || {})
+  }));
+}
+
+function getReportScore(dateStr, repositories = []) {
+  const reportPath = path.join(config.directories.reports, `daily_${dateStr}.json`);
+  const report = dataProcessor.safeReadJSON(reportPath, {});
+  const explicitScore = Math.round(Number(report.score));
+  if (explicitScore >= 40 && explicitScore <= 95) return explicitScore;
+
+  const languages = new Set(repositories.map(item => item.language).filter(Boolean));
+  const detailed = repositories.filter(item => item.readmeExcerpt && item.summary).length;
+  const usable = repositories.filter(item => !/资料不足|no description/i.test(`${item.summary || ''} ${item.description || ''}`)).length;
+  return Math.max(48, Math.min(88, 55 + languages.size * 2 + Math.min(10, detailed) + Math.round(usable / 2)));
 }
 
 /**
@@ -337,5 +359,6 @@ module.exports = {
   readRepositoryData,
   saveHTMLFile,
   saveHistoryDatesFile,
+  getReportScore,
   main
 };
