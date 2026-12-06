@@ -21,11 +21,11 @@
     }
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d94a78'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='23' font-weight='700' fill='white'%3EGR%3C/text%3E%3C/svg%3E">
-  <title>GitHub 简报 - 2026年12月5日星期六</title>
+  <title>GitHub 简报 - 2026年12月6日星期日</title>
   <script src="data/ranking_data.js"></script>
-  <link rel="stylesheet" href="src/templates/style-v2.css?v=30b31aac">
+  <link rel="stylesheet" href="src/templates/style-v2.css?v=bcdb31d3">
 </head>
-<body data-report-base-path="reports/" data-report-date="2026-12-05">
+<body data-report-base-path="reports/" data-report-date="2026-12-06">
   <div class="page-glow page-glow--one"></div>
   <div class="page-glow page-glow--two"></div>
 
@@ -58,198 +58,23 @@
     <section class="hero">
       <div class="hero-copy">
         <div class="hero-meta">
-          <time class="hero-date" datetime="{{REPORT_DATE}}">2026年12月5日星期六</time>
+          <time class="hero-date" datetime="{{REPORT_DATE}}">2026年12月6日星期日</time>
 
         </div>
-        <h1>AI 代理工具链全面开花</h1>
-        <p>今天榜单几乎被 AI 代理相关项目占据，从技能库、生成式 UI 到红队代理和浏览器调试，工具链正在快速细分。最值得看的是 mattpocock/skills 和 thesysdev/openui：前者用可组合的小技能对抗重型流程框架，后者试图用紧凑语言降低模型生成 UI 的 token 成本。</p>
+        <h1>本地模型与安全基建同台，代理技能成新焦点</h1>
+        <p>今天榜单被本地推理和代理工具占据：oMLX 把连续批处理和 SSD 缓存搬进 macOS 菜单栏，Infisical 则把密钥、证书和 AI 代理访问收进一个安全平台。两者一个解决跑得动，一个解决管得住，恰好是当前开发者最实际的两端。</p>
       </div>
     </section>
 
     <section class="dashboard">
       <div class="feed-column">
-        <div class="content" id="projectFeed"><article class="project-card project-card--rank-1" data-project-name="mattpocock/skills" data-project-url="https://github.com/mattpocock/skills" data-project-summary="一套日常工程用的代理技能，强调小巧、可组合、不接管流程，直接来自作者的 .agents 目录。" data-project-stars="339,725" data-language="Shell">
+        <div class="content" id="projectFeed"><article class="project-card project-card--rank-1" data-project-name="Infisical/infisical" data-project-url="https://github.com/Infisical/infisical" data-project-summary="开源安全基建平台，把密钥、证书、特权访问和 AI 代理权限收进同一处管理。" data-project-stars="32,083" data-language="TypeScript">
   <div class="project-card-header">
     <div class="rank-badge">1</div>
     <div class="project-identity">
       <div class="project-title-line">
-        <a class="project-name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a>
-        <span class="star-pill" aria-label="339,725 stars">★ 339,725</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>Shell</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 mattpocock/skills" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">一套日常工程用的代理技能，强调小巧、可组合、不接管流程，直接来自作者的 .agents 目录。</p>
-  <button class="detail-toggle" type="button" aria-label="收起 mattpocock/skills 的项目解读" aria-expanded="true" aria-controls="project-mattpocock-skills">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-mattpocock-skills">
-    <p>作者明确反对 GSD、BMAD、Spec-Kit 这类“拥有流程”的方案，认为它们让 bug 难以定位。这些技能面向真实应用开发，可搭配任意模型，安装后按需修改，适合想保留控制权的开发者。</p>
-  </div>
-</article>
-<article class="project-card project-card--featured" data-project-name="bitcoin/bitcoin" data-project-url="https://github.com/bitcoin/bitcoin" data-project-summary="比特币核心集成/暂存树，连接 P2P 网络并完整验证区块和交易，可选钱包和 GUI。" data-project-stars="91,093" data-language="C++">
-  <div class="project-card-header">
-    <div class="rank-badge">2</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener noreferrer">bitcoin/bitcoin</a>
-        <span class="star-pill" aria-label="91,093 stars">★ 91,093</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>C++</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 bitcoin/bitcoin" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">比特币核心集成/暂存树，连接 P2P 网络并完整验证区块和交易，可选钱包和 GUI。</p>
-  <button class="detail-toggle" type="button" aria-label="收起 bitcoin/bitcoin 的项目解读" aria-expanded="true" aria-controls="project-bitcoin-bitcoin">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-bitcoin-bitcoin">
-    <p>这是比特币网络的参考实现，master 分支定期构建测试但不保证完全稳定，稳定版需看 release 分支标签。适合需要运行全节点或研究共识逻辑的开发者。</p>
-  </div>
-</article>
-<article class="project-card project-card--featured" data-project-name="thesysdev/openui" data-project-url="https://github.com/thesysdev/openui" data-project-summary="生成式 UI 的开放标准，围绕紧凑的流式语言 OpenUI Lang 构建，比 JSON 少用最多 67% token。" data-project-stars="17,385" data-language="TypeScript">
-  <div class="project-card-header">
-    <div class="rank-badge">3</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>
-        <span class="star-pill" aria-label="17,385 stars">★ 17,385</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 thesysdev/openui" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">生成式 UI 的开放标准，围绕紧凑的流式语言 OpenUI Lang 构建，比 JSON 少用最多 67% token。</p>
-  <button class="detail-toggle" type="button" aria-label="收起 thesysdev/openui 的项目解读" aria-expanded="true" aria-controls="project-thesysdev-openui">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-thesysdev-openui">
-    <p>它让模型输出结构化 UI 而非纯文本，提供 React、Vue、Svelte、Angular 运行时和内置组件库。适合想控制 token 成本并让模型流式渲染界面的团队，但生态尚在早期。</p>
-  </div>
-</article>
-<article class="project-card project-card--compact" data-project-name="andrewyng/openworker" data-project-url="https://github.com/andrewyng/openworker" data-project-summary="桌面 AI 工作助手加 Harness SDK，可研究、写作、审代码，支持自带模型和本地 Ollama。" data-project-stars="20,498" data-language="Python">
-  <div class="project-card-header">
-    <div class="rank-badge">4</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">andrewyng/openworker</a>
-        <span class="star-pill" aria-label="20,498 stars">★ 20,498</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 andrewyng/openworker" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">桌面 AI 工作助手加 Harness SDK，可研究、写作、审代码，支持自带模型和本地 Ollama。</p>
-  <button class="detail-toggle" type="button" aria-label="展开 andrewyng/openworker 的项目解读" aria-expanded="false" aria-controls="project-andrewyng-openworker">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-andrewyng-openworker" hidden>
-    <p>桌面应用跑在本地，权限和审批可配置，命令可进 NVIDIA OpenShell 沙箱。Windows 构建尚未代码签名，SmartScreen 会警告；SDK 部分需另看 README。</p>
-  </div>
-</article>
-<article class="project-card project-card--compact" data-project-name="Universidade-Livre/ciencia-da-computacao" data-project-url="https://github.com/Universidade-Livre/ciencia-da-computacao" data-project-summary="巴西葡萄牙语的计算机科学自学课程表，汇总各大学公开内容，按结构化课程组织。" data-project-stars="21,347" data-language="">
-  <div class="project-card-header">
-    <div class="rank-badge">5</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/Universidade-Livre/ciencia-da-computacao" target="_blank" rel="noopener noreferrer">Universidade-Livre/ciencia-da-computacao</a>
-        <span class="star-pill" aria-label="21,347 stars">★ 21,347</span>
-      </div>
-      <div class="project-tags">
-
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 Universidade-Livre/ciencia-da-computacao" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">巴西葡萄牙语的计算机科学自学课程表，汇总各大学公开内容，按结构化课程组织。</p>
-  <button class="detail-toggle" type="button" aria-label="展开 Universidade-Livre/ciencia-da-computacao 的项目解读" aria-expanded="false" aria-controls="project-universidade-livre-ciencia-da-computacao">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-universidade-livre-ciencia-da-computacao" hidden>
-    <p>它不针对特定技术或就业技能，而是打基础，适合有自律和良好学习习惯、需要社区支持的自学者。内容以葡语为主，非葡语用户使用门槛较高。</p>
-  </div>
-</article>
-<article class="project-card project-card--compact" data-project-name="ravindu644/Droidspaces-OSS" data-project-url="https://github.com/ravindu644/Droidspaces-OSS" data-project-summary="Android 和 Linux 上的轻量 LXC 式容器运行时，一个约 450KB 的静态二进制跑完整发行版。" data-project-stars="3,162" data-language="Kotlin">
-  <div class="project-card-header">
-    <div class="rank-badge">6</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/ravindu644/Droidspaces-OSS" target="_blank" rel="noopener noreferrer">ravindu644/Droidspaces-OSS</a>
-        <span class="star-pill" aria-label="3,162 stars">★ 3,162</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>Kotlin</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 ravindu644/Droidspaces-OSS" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">Android 和 Linux 上的轻量 LXC 式容器运行时，一个约 450KB 的静态二进制跑完整发行版。</p>
-  <button class="detail-toggle" type="button" aria-label="展开 ravindu644/Droidspaces-OSS 的项目解读" aria-expanded="false" aria-controls="project-ravindu644-droidspaces-oss">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-ravindu644-droidspaces-oss" hidden>
-    <p>容器在宿主内核上启动自己的 init（systemd、OpenRC 等），无模拟无虚拟机，程序原生速度。需要 root 的 Android 或 Linux PC，适合想在手机上跑完整 Linux 或嵌套 Docker 的人。</p>
-  </div>
-</article>
-<article class="project-card project-card--compact" data-project-name="BitterSecurity/Decepticon" data-project-url="https://github.com/BitterSecurity/Decepticon" data-project-summary="面向红队的自主黑客代理，用 Docker Compose 拉起管理平面和终端 CLI，按需启动专项工作负载。" data-project-stars="7,286" data-language="Python">
-  <div class="project-card-header">
-    <div class="rank-badge">7</div>
-    <div class="project-identity">
-      <div class="project-title-line">
-        <a class="project-name" href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">BitterSecurity/Decepticon</a>
-        <span class="star-pill" aria-label="7,286 stars">★ 7,286</span>
-      </div>
-      <div class="project-tags">
-        <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
-      </div>
-    </div>
-    <div class="project-actions">
-      <button class="card-action favorite-action" type="button" aria-label="收藏 BitterSecurity/Decepticon" aria-pressed="false" title="收藏">♡</button>
-    </div>
-  </div>
-  <p class="project-summary">面向红队的自主黑客代理，用 Docker Compose 拉起管理平面和终端 CLI，按需启动专项工作负载。</p>
-  <button class="detail-toggle" type="button" aria-label="展开 BitterSecurity/Decepticon 的项目解读" aria-expanded="false" aria-controls="project-bittersecurity-decepticon">
-    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
-  </button>
-  <div class="project-details" id="project-bittersecurity-decepticon" hidden>
-    <p>它集成 LiteLLM、PostgreSQL、Neo4j、LangGraph 和沙箱，支持 BloodHound、Sliver C2 等按需拉起。适合自建红队演练环境，但依赖较多，云版本是商业产品。</p>
-  </div>
-</article>
-<article class="project-card project-card--compact" data-project-name="Infisical/infisical" data-project-url="https://github.com/Infisical/infisical" data-project-summary="开源安全基础设施平台，集中管理密钥、证书、特权访问和 AI 代理访问。" data-project-stars="31,460" data-language="TypeScript">
-  <div class="project-card-header">
-    <div class="rank-badge">8</div>
-    <div class="project-identity">
-      <div class="project-title-line">
         <a class="project-name" href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">Infisical/infisical</a>
-        <span class="star-pill" aria-label="31,460 stars">★ 31,460</span>
+        <span class="star-pill" aria-label="32,083 stars">★ 32,083</span>
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
@@ -260,21 +85,171 @@
       <button class="card-action favorite-action" type="button" aria-label="收藏 Infisical/infisical" aria-pressed="false" title="收藏">♡</button>
     </div>
   </div>
-  <p class="project-summary">开源安全基础设施平台，集中管理密钥、证书、特权访问和 AI 代理访问。</p>
-  <button class="detail-toggle" type="button" aria-label="展开 Infisical/infisical 的项目解读" aria-expanded="false" aria-controls="project-infisical-infisical">
+  <p class="project-summary">开源安全基建平台，把密钥、证书、特权访问和 AI 代理权限收进同一处管理。</p>
+  <button class="detail-toggle" type="button" aria-label="收起 Infisical/infisical 的项目解读" aria-expanded="true" aria-controls="project-infisical-infisical">
     <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
   </button>
-  <div class="project-details" id="project-infisical-infisical" hidden>
-    <p>提供密钥版本、时点恢复、轮换和同步到 GitHub、Vercel、AWS 等，适合想统一 DevSecOps 密钥管理的团队。功能面广，自托管需评估运维成本。</p>
+  <div class="project-details" id="project-infisical-infisical">
+    <p>适合需要跨环境同步密钥、定期轮换并防止泄露的团队。它提供仪表盘、版本回滚和向 GitHub、Vercel、AWS 的同步，但自托管和策略配置需要一定运维投入。</p>
   </div>
 </article>
-<article class="project-card project-card--compact" data-project-name="cursor/plugins" data-project-url="https://github.com/cursor/plugins" data-project-summary="Cursor 插件规范和官方插件集合，每个插件是根目录下带 manifest 的独立目录。" data-project-stars="21,709" data-language="TypeScript">
+<article class="project-card project-card--featured" data-project-name="jundot/omlx" data-project-url="https://github.com/jundot/omlx" data-project-summary="为 Apple Silicon 打造的 LLM 推理服务器，连续批处理加 SSD 分层 KV 缓存，菜单栏直接管。" data-project-stars="24,531" data-language="Python">
   <div class="project-card-header">
-    <div class="rank-badge">9</div>
+    <div class="rank-badge">2</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">jundot/omlx</a>
+        <span class="star-pill" aria-label="24,531 stars">★ 24,531</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 jundot/omlx" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">为 Apple Silicon 打造的 LLM 推理服务器，连续批处理加 SSD 分层 KV 缓存，菜单栏直接管。</p>
+  <button class="detail-toggle" type="button" aria-label="收起 jundot/omlx 的项目解读" aria-expanded="true" aria-controls="project-jundot-omlx">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-jundot-omlx">
+    <p>面向在 Mac 上跑本地模型做实际编码的人。KV 缓存跨内存和 SSD 持久化，对话上下文变化后仍可复用；限制是仅支持 macOS 15+ 和 Apple Silicon。</p>
+  </div>
+</article>
+<article class="project-card project-card--featured" data-project-name="unslothai/unsloth" data-project-url="https://github.com/unslothai/unsloth" data-project-summary="桌面端跑和训模型的工具，支持 GGUF、MLX 及多种新模型，覆盖多 GPU 和 Vulkan 后端。" data-project-stars="81,301" data-language="Python">
+  <div class="project-card-header">
+    <div class="rank-badge">3</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer">unslothai/unsloth</a>
+        <span class="star-pill" aria-label="81,301 stars">★ 81,301</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 unslothai/unsloth" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">桌面端跑和训模型的工具，支持 GGUF、MLX 及多种新模型，覆盖多 GPU 和 Vulkan 后端。</p>
+  <button class="detail-toggle" type="button" aria-label="收起 unslothai/unsloth 的项目解读" aria-expanded="true" aria-controls="project-unslothai-unsloth">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-unslothai-unsloth">
+    <p>适合想在本机微调或运行 LLM、扩散模型的开发者。它提供 Windows、Linux、macOS 原生应用和 Docker 镜像，但模型兼容性和硬件组合仍需逐项确认。</p>
+  </div>
+</article>
+<article class="project-card project-card--compact" data-project-name="mattpocock/skills" data-project-url="https://github.com/mattpocock/skills" data-project-summary="作者日常工程用的代理技能集，强调小而可组合，不接管流程，适配任意模型。" data-project-stars="340,633" data-language="Shell">
+  <div class="project-card-header">
+    <div class="rank-badge">4</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a>
+        <span class="star-pill" aria-label="340,633 stars">★ 340,633</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Shell</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 mattpocock/skills" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">作者日常工程用的代理技能集，强调小而可组合，不接管流程，适配任意模型。</p>
+  <button class="detail-toggle" type="button" aria-label="展开 mattpocock/skills 的项目解读" aria-expanded="false" aria-controls="project-mattpocock-skills">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-mattpocock-skills" hidden>
+    <p>针对被 GSD、BMAD 等重流程工具夺走控制权的问题。技能以插件或复制文件方式安装，可手动改；代价是需要自己维护更新，且只覆盖作者习惯的工作流。</p>
+  </div>
+</article>
+<article class="project-card project-card--compact" data-project-name="bitcoin/bitcoin" data-project-url="https://github.com/bitcoin/bitcoin" data-project-summary="比特币核心集成与暂存树，连接 P2P 网络下载并完整验证区块和交易。" data-project-stars="91,348" data-language="C++">
+  <div class="project-card-header">
+    <div class="rank-badge">5</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener noreferrer">bitcoin/bitcoin</a>
+        <span class="star-pill" aria-label="91,348 stars">★ 91,348</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 bitcoin/bitcoin" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">比特币核心集成与暂存树，连接 P2P 网络下载并完整验证区块和交易。</p>
+  <button class="detail-toggle" type="button" aria-label="展开 bitcoin/bitcoin 的项目解读" aria-expanded="false" aria-controls="project-bitcoin-bitcoin">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-bitcoin-bitcoin" hidden>
+    <p>这是运行全节点、验证链上数据的基础设施，附带可选钱包和 GUI。master 分支不保证稳定，生产使用应跟 release 标签，且完整验证需要持续带宽和存储。</p>
+  </div>
+</article>
+<article class="project-card project-card--compact" data-project-name="Niko1221/Strata" data-project-url="https://github.com/Niko1221/Strata" data-project-summary="一键在消费级硬件上跑大模型，推理引擎覆盖 Intel、AMD、Nvidia 和 Apple 全平台。" data-project-stars="52,208" data-language="C++">
+  <div class="project-card-header">
+    <div class="rank-badge">6</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>
+        <span class="star-pill" aria-label="52,208 stars">★ 52,208</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Niko1221/Strata" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一键在消费级硬件上跑大模型，推理引擎覆盖 Intel、AMD、Nvidia 和 Apple 全平台。</p>
+  <button class="detail-toggle" type="button" aria-label="展开 Niko1221/Strata 的项目解读" aria-expanded="false" aria-controls="project-niko1221-strata">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-niko1221-strata" hidden>
+    <p>面向没有云端账号、想本地聊天和写代码的用户。它按显存分档提供量化模型包，6 GiB 显卡或 16 GiB Mac 起步；实际体验取决于所选模型包和内存带宽。</p>
+  </div>
+</article>
+<article class="project-card project-card--compact" data-project-name="ggml-org/llama.cpp" data-project-url="https://github.com/ggml-org/llama.cpp" data-project-summary="C/C++ 实现的 LLM 推理引擎，目标是最少配置在广泛硬件上本地或云端跑模型。" data-project-stars="137,707" data-language="C++">
+  <div class="project-card-header">
+    <div class="rank-badge">7</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">ggml-org/llama.cpp</a>
+        <span class="star-pill" aria-label="137,707 stars">★ 137,707</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 ggml-org/llama.cpp" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">C/C++ 实现的 LLM 推理引擎，目标是最少配置在广泛硬件上本地或云端跑模型。</p>
+  <button class="detail-toggle" type="button" aria-label="展开 ggml-org/llama.cpp 的项目解读" aria-expanded="false" aria-controls="project-ggml-org-llama-cpp">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-ggml-org-llama-cpp" hidden>
+    <p>适合需要嵌入推理、控制部署或跑多模态模型的开发者。提供 CLI、server 和 Docker 等多种入口，但构建选项和硬件后端较多，新手需要先读构建指南。</p>
+  </div>
+</article>
+<article class="project-card project-card--compact" data-project-name="cursor/plugins" data-project-url="https://github.com/cursor/plugins" data-project-summary="Cursor 的插件规范与官方插件集合，每个插件带独立清单，覆盖教学、审查和团队流程。" data-project-stars="21,952" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="rank-badge">8</div>
     <div class="project-identity">
       <div class="project-title-line">
         <a class="project-name" href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">cursor/plugins</a>
-        <span class="star-pill" aria-label="21,709 stars">★ 21,709</span>
+        <span class="star-pill" aria-label="21,952 stars">★ 21,952</span>
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
@@ -285,14 +260,39 @@
       <button class="card-action favorite-action" type="button" aria-label="收藏 cursor/plugins" aria-pressed="false" title="收藏">♡</button>
     </div>
   </div>
-  <p class="project-summary">Cursor 插件规范和官方插件集合，每个插件是根目录下带 manifest 的独立目录。</p>
+  <p class="project-summary">Cursor 的插件规范与官方插件集合，每个插件带独立清单，覆盖教学、审查和团队流程。</p>
   <button class="detail-toggle" type="button" aria-label="展开 cursor/plugins 的项目解读" aria-expanded="false" aria-controls="project-cursor-plugins">
     <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
   </button>
   <div class="project-details" id="project-cursor-plugins" hidden>
-    <p>现有插件覆盖教学、持续学习、团队工具包、深度代码审查和插件脚手架等。适合 Cursor 用户按需安装，但插件质量依赖作者，官方与社区混排需自行甄别。</p>
+    <p>给 Cursor 用户扩展代理能力的入口。插件以目录形式组织，包含技能映射、持续学习、深度代码审查等；目前生态较新，插件质量和维护节奏参差不齐。</p>
   </div>
-</article><div class="summary-section"><span class="eyebrow">今日结论</span><p>代理工具正从“能跑”转向“可控、可组合、可审计”，但多数项目仍处早期，安装前先看清权限和依赖边界。</p></div></div>
+</article>
+<article class="project-card project-card--compact" data-project-name="thesysdev/openui" data-project-url="https://github.com/thesysdev/openui" data-project-summary="生成式 UI 的开源标准，围绕紧凑的流式语言 OpenUI Lang 构建，支持多前端框架。" data-project-stars="18,406" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="rank-badge">9</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>
+        <span class="star-pill" aria-label="18,406 stars">★ 18,406</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 thesysdev/openui" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">生成式 UI 的开源标准，围绕紧凑的流式语言 OpenUI Lang 构建，支持多前端框架。</p>
+  <button class="detail-toggle" type="button" aria-label="展开 thesysdev/openui 的项目解读" aria-expanded="false" aria-controls="project-thesysdev-openui">
+    <span class="detail-toggle-label">它解决什么</span><span class="detail-chevron" aria-hidden="true">⌄</span>
+  </button>
+  <div class="project-details" id="project-thesysdev-openui" hidden>
+    <p>解决模型输出只能当文本的问题：定义组件库后生成提示，模型流式输出结构化 UI。核心语言比 JSON 省 token，但需要按框架接入运行时，组件库也得自己维护。</p>
+  </div>
+</article><div class="summary-section"><span class="eyebrow">今日结论</span><p>本地推理在拼工程细节，代理生态在拼可组合性；真正稀缺的不是模型，而是让这些工具不互相打架的权限与流程设计。</p></div></div>
       </div>
 
       <aside class="rail">
@@ -318,7 +318,7 @@
       </select>
       <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
     </div>
-    <div id="availableDatesData" style="display:none;">["2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06"]</div>
+    <div id="availableDatesData" style="display:none;">["2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07"]</div>
 
           </details>
         </section>
