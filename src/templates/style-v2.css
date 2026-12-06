@@ -62,7 +62,14 @@ a { color: inherit; }
 .appearance-tag { display: none; }.project-actions { display: flex; }.card-action { width: 36px; height: 36px; color: var(--rose); background: transparent; border: 0; font-size: 27px; }.card-action.active { color: #d94f61; transform: scale(1.12); }
 .project-summary { margin: 14px 0 0 70px; color: var(--text); font-size: 14px; line-height: 1.55; }
 .project-card--rank-1 .project-summary { margin: 28px 52px 24px 70px; font-size: 20px; line-height: 1.65; }
-.project-card--compact .project-card-header { grid-template-columns: 52px minmax(220px, .9fr) auto; align-items: center; }.project-card--compact .project-summary { position: absolute; top: 50%; left: 43%; right: 110px; margin: 0; overflow: hidden; transform: translateY(-50%); text-overflow: clip; white-space: nowrap; }.project-card--compact .project-tags { display: none; }
+.project-card--compact { display: grid; grid-template-columns: 52px minmax(170px, .55fr) auto minmax(0, 1.45fr) 42px; align-items: center; column-gap: 14px; }
+.project-card--compact .project-card-header, .project-card--compact .project-identity, .project-card--compact .project-title-line { display: contents; }
+.project-card--compact .rank-badge { grid-column: 1; }
+.project-card--compact .project-name { grid-column: 2; }
+.project-card--compact .project-summary { position: static; grid-column: 4; margin: 0; overflow: hidden; font-size: 14px; line-height: 1.35; text-overflow: clip; white-space: normal; }
+.project-card--compact .star-pill { grid-column: 3; margin: 0; }
+.project-card--compact .project-actions { grid-column: 5; }
+.project-card--compact .project-tags { display: none; }
 .project-detail-template { display: none; }
 
 .board-utilities { display: grid; gap: 28px; padding-top: 46px; }
@@ -116,16 +123,13 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .project-card--rank-1 .project-name { font-size: clamp(27px, 2.25vw, 36px); }
 .project-card--rank-1 .project-summary { margin: 20px 42px 16px 66px; font-size: clamp(16px, 1.3vw, 20px); }
 .project-card--compact { min-height: 0; padding: 8px 17px; }
-.project-card--compact .project-card-header { grid-template-columns: 52px minmax(0,1fr) 38px; }
-.project-card--compact .project-identity { width: 40%; }
-.project-card--compact .project-summary { left: 46%; right: 68px; }
 .project-summary { margin-top: 8px; line-height: 1.4; }
 .project-card, .score-patch, .random-history-button, .pocket-front, .library-drawer { background-blend-mode: soft-light, normal; }
 .project-title-line { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; gap: 8px; }
 .project-name { display: block; min-width: 0; }
 .project-card--rank-1 .project-name { font-size: clamp(23px, 2vw, 31px); }
 .project-card--featured .project-tags { display: none; }
-.project-card--featured .project-summary { display: -webkit-box; margin-top: 7px; overflow: hidden; font-size: 13px; line-height: 1.35; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.project-card--featured .project-summary { max-height: 2.8em; margin-top: 7px; overflow: hidden; font-size: 13px; line-height: 1.4; }
 .project-card--featured .project-name { font-size: clamp(16px, 1.45vw, 20px); }
 .star-pill { color: #8b8176; font-size: 10px; font-weight: 500; }
 .favorite-action.active, .reading-favorite.active { color: #d94f61; }
@@ -142,7 +146,9 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-slips.is-empty { display: none; }
 .discoveries-panel { display: none; }
 .board-cat { display: none; }
-.board-corner-photo { position: absolute; z-index: 8; right: 22px; bottom: 17px; width: 116px; height: 116px; object-fit: cover; border: 7px solid var(--paper); border-radius: 18px; box-shadow: 0 8px 16px rgba(65,42,25,.25); transform: scaleX(-1) rotate(-2deg); }
+.board-corner-photo, .board-extra-photo { position: absolute; z-index: 8; width: 116px; height: 116px; object-fit: cover; border: 7px solid var(--paper); border-radius: 18px; box-shadow: 0 8px 16px rgba(65,42,25,.25); }
+.board-corner-photo { right: 22px; bottom: 17px; transform: scaleX(-1) rotate(-2deg); }
+.board-extra-photo { right: 150px; bottom: 62px; width: 106px; height: 106px; transform: rotate(3deg); }
 .reading-sheet { max-height: 90vh; }
 .library-drawer { max-height: 90vh; }
 .site-footer { display: none; }
