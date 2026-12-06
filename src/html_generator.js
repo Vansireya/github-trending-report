@@ -234,6 +234,13 @@ function saveHTMLFile(content, outputPath) {
   }
 }
 
+function saveHistoryDatesFile() {
+  const outputPath = path.join(config.directories.data, 'history_dates.json');
+  const availableDates = dataProcessor.getAllAvailableDates();
+  fs.writeFileSync(outputPath, `${JSON.stringify(availableDates)}\n`, 'utf8');
+  console.log('历史日期清单已保存至:', outputPath);
+}
+
 /**
  * 主函数 - 程序入口
  */
@@ -301,6 +308,7 @@ async function main() {
     const indexHTML = generateHTMLTemplate(htmlContent, reportDate, true, repositories);
     const indexOutputPath = path.join(config.directories.root, 'index.html');
     saveHTMLFile(indexHTML, indexOutputPath);
+    saveHistoryDatesFile();
 
     // ===== 8. 本地运行时自动在浏览器中打开生成的 HTML 文件 =====
     if (process.env.CI !== 'true') {
@@ -328,5 +336,6 @@ module.exports = {
   generateHTMLTemplate,
   readRepositoryData,
   saveHTMLFile,
+  saveHistoryDatesFile,
   main
 };

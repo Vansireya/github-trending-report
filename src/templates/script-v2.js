@@ -327,19 +327,40 @@ function getAvailableDates() {
   }
 }
 
+async function getCurrentAvailableDates() {
+  const fallbackDates = getAvailableDates();
+  const reportBasePath = document.body.dataset.reportBasePath || '';
+  const manifestPath = reportBasePath ? 'data/history_dates.json' : '../data/history_dates.json';
+
+  try {
+    const response = await fetch(manifestPath, { cache: 'no-store' });
+    if (!response.ok) return fallbackDates;
+    const dates = await response.json();
+    if (!Array.isArray(dates)) return fallbackDates;
+    return dates.filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date));
+  } catch (error) {
+    return fallbackDates;
+  }
+}
+
 function initializeRandomHistory() {
   const button = document.getElementById('randomHistoryButton');
   const dateLabel = document.getElementById('randomHistoryDate');
   if (!button || !dateLabel) return;
 
-  button.addEventListener('click', function() {
+  button.addEventListener('click', async function() {
+    button.disabled = true;
+    const availableDates = await getCurrentAvailableDates();
     const currentDate = document.body.dataset.reportDate;
     const lastDate = sessionStorage.getItem('github-radar-last-random-date');
-    let dates = getAvailableDates().filter(function(date) {
+    let dates = availableDates.filter(function(date) {
       return date !== currentDate && date !== lastDate;
     });
-    if (dates.length === 0) dates = getAvailableDates().filter(date => date !== currentDate);
-    if (dates.length === 0) return;
+    if (dates.length === 0) dates = availableDates.filter(date => date !== currentDate);
+    if (dates.length === 0) {
+      button.disabled = false;
+      return;
+    }
 
     const targetDate = dates[Math.floor(Math.random() * dates.length)];
     const navigate = function() {
@@ -353,7 +374,6 @@ function initializeRandomHistory() {
       return;
     }
 
-    button.disabled = true;
     button.classList.add('is-shuffling');
     let ticks = 0;
     const timer = window.setInterval(function() {
