@@ -116,6 +116,7 @@ function generateHTMLTemplate(htmlContent, dateStr, isIndex = false, repositorie
   resultHTML = resultHTML.replace('{{STYLESHEET_PATH}}', `${getFrontendPath(config.frontend.stylesheetPath)}?v=${getTemplateVersion('style-v2.css')}`);
   resultHTML = resultHTML.replace('{{SCRIPT_PATH}}', `${getFrontendPath(config.frontend.scriptPath)}?v=${getTemplateVersion('script-v2.js')}`);
   resultHTML = resultHTML.replaceAll('{{REPORT_BASE_PATH}}', isIndex ? 'reports/' : '');
+  resultHTML = resultHTML.replaceAll('{{ASSET_BASE_PATH}}', getFrontendPath('../src/templates/assets/'));
 
   // 替换侧边栏标题
   resultHTML = resultHTML.replace('{{SIDEBAR_HISTORY_TITLE}}', config.sidebar.historyTitle);

@@ -93,6 +93,7 @@ function generateSingleHTML(markdownFilePath, dateStr) {
   resultHTML = resultHTML.replace('{{STYLESHEET_PATH}}', `${config.frontend.stylesheetPath}?v=${getTemplateVersion('style-v2.css')}`);
   resultHTML = resultHTML.replace('{{SCRIPT_PATH}}', `${config.frontend.scriptPath}?v=${getTemplateVersion('script-v2.js')}`);
   resultHTML = resultHTML.replaceAll('{{REPORT_BASE_PATH}}', '');
+  resultHTML = resultHTML.replaceAll('{{ASSET_BASE_PATH}}', '../src/templates/assets/');
   resultHTML = resultHTML.replace('{{SIDEBAR_HISTORY_TITLE}}', config.sidebar.historyTitle);
   resultHTML = resultHTML.replace('{{SIDEBAR_RANKING_TITLE}}', config.sidebar.rankingTitle);
   resultHTML = resultHTML.replace('{{TIME_RANGE_LABEL}}', config.sidebar.timeRangeLabel);
