@@ -164,7 +164,7 @@ function calculateDiscoveries(historyData) {
   const latestEntry = historyData.find(function(item) { return item.date === latestDate; });
   const mainFeedNames = new Set(
     Array.isArray(latestEntry && latestEntry.data)
-      ? latestEntry.data.filter(function(repo) { return Number(repo.rank) <= 9; }).map(function(repo) { return repo.name; })
+      ? latestEntry.data.filter(function(repo) { return Number(repo.rank) <= 8; }).map(function(repo) { return repo.name; })
       : []
   );
   const candidates = new Map();

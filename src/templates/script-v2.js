@@ -139,6 +139,7 @@ function refreshLibraryUI() {
     const button = card.querySelector('.favorite-action');
     button?.classList.toggle('active', active);
     button?.setAttribute('aria-pressed', String(active));
+    if (button) button.textContent = active ? '♥' : '♡';
   });
   const entries = favoriteEntries();
   document.getElementById('libraryCount').textContent = entries.length;

@@ -36,8 +36,8 @@ test('selectDailyRepositories favors fresh projects and limits repeated entries'
 
   const selected = selectDailyRepositories(candidates, appearances);
 
-  assert.equal(selected.length, 9);
+  assert.equal(selected.length, 8);
   assert.ok(selected.filter(repo => appearances.has(repo.name)).length <= 2);
-  assert.deepEqual(selected.map(repo => repo.rank), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(selected.map(repo => repo.rank), [1, 2, 3, 4, 5, 6, 7, 8]);
   assert.ok(selected.every(repo => Number.isInteger(repo.originalRank)));
 });

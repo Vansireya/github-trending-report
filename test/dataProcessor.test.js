@@ -42,7 +42,7 @@ test('loadProjectSummaries supports paragraph and list report formats', () => {
   assert.equal(dataProcessor.getChineseSummary('owner/list', ''), '列表摘要');
 });
 
-test('calculateDiscoveries favors recent projects outside the latest top nine', () => {
+test('calculateDiscoveries favors recent projects outside the latest top eight', () => {
   const discoveries = dataProcessor.calculateDiscoveries([
     {
       date: '2026-10-03',

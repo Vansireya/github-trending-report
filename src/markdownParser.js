@@ -137,7 +137,7 @@ function convertMarkdownToHTML(markdown, repositories = []) {
   // 将每个项目转换为卡片 HTML
   for (const p of projects) {
     const repository = repositoryMap.get(p.data.name.toLowerCase()) || {};
-    if (Number(repository.rank) > 9) {
+    if (Number(repository.rank) > 8) {
       result = result.replace(p.original, p.remainingContent);
       continue;
     }
@@ -216,6 +216,7 @@ function generateProjectCard(projectData) {
   // 安全处理：确保所有字段都有值
   const repository = projectData.repository || {};
   const name = escapeHTML(projectData.name || '未知项目');
+  const displayName = escapeHTML(String(projectData.name || '未知项目').split('/').pop());
   const summary = escapeHTML(decodeHTMLEntities(projectData.summary || '暂无'));
   const details = escapeHTML(decodeHTMLEntities(repository.explanation || projectData.details || '暂无'));
   const example = escapeHTML(decodeHTMLEntities(repository.example || ''));
@@ -247,7 +248,7 @@ function generateProjectCard(projectData) {
     <div class="rank-badge">${rank || 'NEW'}</div>
     <div class="project-identity">
       <div class="project-title-line">
-        <a class="project-name" href="${url}" target="_blank" rel="noopener noreferrer">${name}</a>
+        <a class="project-name" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a>
         <span class="star-pill" aria-label="${stars} stars">★ ${stars}</span>
       </div>
       <div class="project-tags">
@@ -264,7 +265,7 @@ function generateProjectCard(projectData) {
     <div class="detail-sheet-content" id="${cardId}">
       <div class="detail-sheet-heading">
         <span class="detail-rank">${String(rank || 0).padStart(2, '0')}</span>
-        <div><a class="detail-project-name" href="${url}" target="_blank" rel="noopener noreferrer">${name}</a><p>${summary}</p></div>
+        <div><a class="detail-project-name" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a><p>${summary}</p></div>
       </div>
       ${hasDetails ? detailSections.map(section => `<section class="detail-section detail-section--${section[2]}"><h3>${section[0]}</h3><p>${section[1]}</p></section>`).join('') : '<p class="detail-empty">目前公开资料不多，先保留观察。</p>'}
       <div class="detail-sheet-footer"><span>★ ${stars}${language ? ` · ${language}` : ''}</span><a href="${url}" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>

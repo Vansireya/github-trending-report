@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const CANDIDATE_LIMIT = 25;
-const DAILY_LIMIT = 9;
+const DAILY_LIMIT = 8;
 
 const githubHeaders = {
   'User-Agent': 'github-trending-report',

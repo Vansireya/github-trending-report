@@ -90,6 +90,8 @@ test('shows the authoritative scraped star count beside the project name', () =>
 `, [{ name: 'owner/repo', rank: 2, language: 'TypeScript', stars: '9,999', forks: '42', periodStars: '321' }]);
 
   assert.match(html, /class="rank-badge">2<\/div>/);
+  assert.match(html, />repo<\/a>/);
+  assert.doesNotMatch(html, />owner\/repo<\/a>/);
   assert.match(html, /TypeScript/);
   assert.match(html, /class="star-pill"[^>]*>★ 9,999/);
   assert.match(html, /role="button"[^>]*aria-label="展开阅读 owner\/repo"/);
@@ -116,7 +118,7 @@ test('hides unknown language and empty project details', () => {
   assert.match(html, /资料不足，先保留观察/);
 });
 
-test('keeps the daily feed to a balanced top nine', () => {
+test('keeps the daily feed to a balanced top eight', () => {
   const html = markdownParser.convertMarkdownToHTML(`
 ### owner/repo
 
@@ -125,7 +127,7 @@ test('keeps the daily feed to a balanced top nine', () => {
 **项目网址**：https://github.com/owner/repo
 
 **今日总结**：总结仍然保留。
-`, [{ name: 'owner/repo', rank: 10 }]);
+`, [{ name: 'owner/repo', rank: 9 }]);
 
   assert.doesNotMatch(html, /project-card/);
   assert.match(html, /总结仍然保留/);
