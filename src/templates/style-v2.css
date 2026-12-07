@@ -146,9 +146,10 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-slips.is-empty { display: none; }
 .discoveries-panel { display: none; }
 .board-cat { display: none; }
-.board-corner-photo, .board-extra-photo { position: absolute; z-index: 8; width: 116px; height: 116px; object-fit: cover; border: 7px solid var(--paper); border-radius: 18px; box-shadow: 0 8px 16px rgba(65,42,25,.25); }
+.board-corner-photo, .board-extra-photo, .board-holiday-photo { position: absolute; z-index: 8; width: 116px; height: 116px; object-fit: cover; border: 7px solid var(--paper); border-radius: 18px; box-shadow: 0 8px 16px rgba(65,42,25,.25); }
 .board-corner-photo { right: 22px; bottom: 17px; transform: scaleX(-1) rotate(-2deg); }
 .board-extra-photo { right: 150px; bottom: 62px; width: 106px; height: 106px; transform: rotate(3deg); }
+.board-holiday-photo { right: 82px; bottom: 174px; width: 110px; height: 110px; transform: rotate(-3deg); }
 .reading-sheet { max-height: 90vh; }
 .library-drawer { max-height: 90vh; }
 .site-footer { display: none; }
