@@ -1,0 +1,121 @@
+[
+  {
+    "rank": 1,
+    "name": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "stars": "3,561",
+    "language": "C++",
+    "originalRank": 5,
+    "topics": [],
+    "readmeExcerpt": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. **Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms). - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64). - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1), built from source (Arm64). - CUDA 13. - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not fit in VRAM. - The prebuilt Linux archives "
+  },
+  {
+    "rank": 2,
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "stars": "7,572",
+    "language": "Python",
+    "originalRank": 8,
+    "topics": [],
+    "readmeExcerpt": "icm-architect An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. - Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott) - Community: Clief Notes What it does Two modes: - **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it. - **Restructure**: audits an existing folder, classifies every file (cata"
+  },
+  {
+    "rank": 3,
+    "name": "ArnasDon/wacrm",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "stars": "3,672",
+    "language": "TypeScript",
+    "originalRank": 11,
+    "topics": [
+      "crm",
+      "crm-template",
+      "mcp-server",
+      "nextjs",
+      "no-code",
+      "open-source-crm",
+      "sales-pipeline",
+      "self-hosted"
+    ],
+    "readmeExcerpt": "wacrm — open-source WhatsApp CRM > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. **Website and docs: wacrm.tech** · Docs · Compare with Kommo, Trengo, Chatwoot and others · Guides This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at wacrm.tech. > **Not to be confused with** the WACRM Chrome extension, the WACRM > Shopify app or wacrm.net. Those are separate products with a similar > name; this project is the open-source one at wacrm.tech. How wacrm compares | | wacrm | Hosted WhatsApp CRMs (Kommo, Trengo, respond.io, WATI) | | Licence | MIT, free | Proprietary subscription | | Where your data lives | Your own Supabase project | The vendor's cloud | | Per-seat fees | None | Usually per seat or per plan tier | | WhatsApp connection | Official Business API (Cloud API) | Official Business API | | Public API | Included | Often limited to higher plans | Detailed, sourced head-to-heads, including where each competitor is the better pick: wacrm vs Kommo · vs Trengo · vs "
+  },
+  {
+    "rank": 4,
+    "name": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "description": "No description",
+    "stars": "21,548",
+    "language": "Python",
+    "originalRank": 3,
+    "topics": [],
+    "readmeExcerpt": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request. It runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls. ⬇ macOS (Apple Silicon) macOS 12+ · signed & notarized · auto-updates ⬇ Windows 10/11 (x64) builds are not yet code-signed, so SmartScreen will warn; signing is in progress Open the app, add a model "
+  },
+  {
+    "rank": 5,
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "stars": "91,819",
+    "language": "C++",
+    "originalRank": 2,
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ],
+    "readmeExcerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regularly built (see `doc/build-*.md` for instructions) and tested, but it is not guaranteed to be completely stable. Tags are created regularly from release branches to indicate new official, stable release versions of Bitcoin Core. The https://github.com/bitcoin-core/gui repository is used exclusively for the development of the GUI. Its master branch is identical in all monotree repositories. Release branches and tags do not exist, so please do not fork that repository unless it is for development"
+  },
+  {
+    "rank": 6,
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "stars": "54,584",
+    "language": "C++",
+    "originalRank": 1,
+    "topics": [],
+    "readmeExcerpt": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski **Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. &nbsp; Qwen4-35B-A3B | Pack | Size | Made for | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | **Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. Strata packs on Hugging Face &nbsp; Qwen3.8-Flash-Next | Provider | Choices | | **ISTA-DASLab · recommended** | Q2\\_0, IQ2\\_XS, IQ3\\_XXS, IQ3\\_S. Coder: IQ1\\_M for coding. | | **Unsloth** | UD-IQ4\\_XS, UD-Q4\\_K\\_XL, UD-Q5\\_K\\_XL, UD-Q6\\_K\\_XL, Q8\\_0 | | **Gyro · agentionai** | Gyro-S, Gyro-M. Lower memory use but slower. | | **Other options** | Swift 1.5, NVFP4, OrcaRouter | Compare sizes, m"
+  },
+  {
+    "rank": 7,
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "stars": "24,820",
+    "language": "Python",
+    "originalRank": 4,
+    "topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx",
+      "openai-api"
+    ],
+    "readmeExcerpt": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本語 · Italiano > *Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar.* > > *oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claude Code. That's why I built it.* Install macOS App Download the `.dmg` from Releases, drag to Applications, done. The app includes in-app auto-update, so future upgrades are just one click. The macOS app also installs a lightweight `~/.omlx/bin/omlx` CLI shim so terminal commands and Apple Shortcuts can control the app-managed server. Homebrew From Source Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5). > **Note on "
+  },
+  {
+    "rank": 8,
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "stars": "81,772",
+    "language": "Python",
+    "originalRank": 9,
+    "topics": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama"
+    ],
+    "readmeExcerpt": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from Unsloth or GitHub Releases. Or if you prefer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image `unsloth/unsloth` is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. Community: - Discord - 𝕏 (Twitter) - Reddit ⭐ Features Unsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend. Run & Build with AI * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4. * **Agents & Tools:** Use local models with Claude Code, Codex, and MCP, including tool calling and code execution. * **Browser & Computer use:** Have lo"
+  }
+]
