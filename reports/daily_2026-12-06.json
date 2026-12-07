@@ -21,9 +21,9 @@
       ],
       "readmeExcerpt": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring (Remote/SF) Introduction **Infisical** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. - **Dashboard**: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface. - **Secret Syncs**: Sync secrets to platforms like GitHub, Vercel, AWS, and use tools like Terraform, Ansible, and more. - **Secret versioning** and **Point-in-Time Recovery**: Keep track of every secret and project state; roll back when needed. - **Secret Rotation**: Rotate secrets at regular intervals for services like Po",
       "summary": "把散落的密码、证书和权限收进一个安全入口，也顺手管好人工智能助手能看见什么、碰到什么。",
-      "problem": "这是一个面向团队与人工智能工作流的安全管理平台。你可以集中保存密码、证书和密钥，再按成员、环境或应用分配访问权限，避免敏感信息散落在配置文件与脚本中。",
-      "why": "人工智能工具开始接触本地文件和内部服务后，权限边界比单纯藏好密钥更重要；这个项目正好补上了这一层。",
-      "caveat": "适合管理多套环境、团队密钥或人工智能助手权限的开发团队；自托管与复杂策略仍需要一定运维投入。"
+      "problem": "可以把团队到处散落的密码、证书和密钥收回来，再决定谁能看、哪个环境能用。人工智能助手要接触内部资料时，也能提前划好边界。",
+      "why": "人工智能助手能做的事越来越多，先说清它能碰什么、不能碰什么，也就越来越重要。",
+      "caveat": "适合密钥多、环境多，或已经在用人工智能助手的团队；如果选择自己部署，仍要留出维护时间。"
     },
     {
       "rank": 2,
@@ -42,9 +42,9 @@
       ],
       "readmeExcerpt": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本語 · Italiano > *Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar.* > > *oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claude Code. That's why I built it.* Install macOS App Download the `.dmg` from Releases, drag to Applications, done. The app includes in-app auto-update, so future upgrades are just one click. The macOS app also installs a lightweight `~/.omlx/bin/omlx` CLI shim so terminal commands and Apple Shortcuts can control the app-managed server. Homebrew From Source Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5). > **Note on ",
       "summary": "把本地人工智能搬进 Mac 菜单栏，随开随用，也更好管理。",
-      "problem": "这是一个为 Mac 优化的本地模型服务。它把常用内容留在内存，并把较冷的数据放到固态硬盘，对话变化后仍能复用已有内容。",
-      "why": "它把本地模型从命令行工具做成了日常应用，兼顾运行效率与菜单栏里的直接控制。",
-      "caveat": "适合用 Mac 做本地编程与对话的用户；需要 macOS 15 或更高版本，并且只支持 Apple 芯片。"
+      "problem": "它把本地模型塞进 Mac 菜单栏，常用内容留在内存，不常用的先放到硬盘。切换任务时不用总从头准备，日常用起来更顺手。",
+      "why": "很多本地模型工具还停在命令行里，它已经更像一个随时能点开的 Mac 应用。",
+      "caveat": "适合想在 Mac 上本地聊天、写代码的人；需要 macOS 15 以上，并且只支持 Apple 芯片。"
     },
     {
       "rank": 3,
@@ -65,9 +65,9 @@
       ],
       "readmeExcerpt": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from Unsloth or GitHub Releases. Or if you prefer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image `unsloth/unsloth` is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. Community: - Discord - 𝕏 (Twitter) - Reddit ⭐ Features Unsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend. Run & Build with AI * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4. * **Agents & Tools:** Use local models with Claude Code, Codex, and MCP, including tool calling and code execution. * **Browser & Computer use:** Have lo",
       "summary": "想在自己的电脑上跑模型？它把安装和训练都做得轻松不少。",
-      "problem": "这是一个在个人电脑上运行和训练模型的桌面工具，覆盖文字、图像与音频等类型，并为 Windows、Linux 和 macOS 提供安装入口。",
-      "why": "本地模型工具往往卡在环境配置和硬件适配上，它把这些步骤收进一个更容易上手的界面。",
-      "caveat": "适合想在本机尝试或微调模型的开发者；具体模型能否运行，仍取决于显存、内存和硬件组合。"
+      "problem": "想在自己的电脑上跑模型，它把安装、运行和训练都收进了桌面应用。文字、图片和音频模型都能试，三大桌面系统也都有入口。",
+      "why": "本地跑模型最容易卡在安装和硬件适配上，它把这段折腾尽量藏了起来。",
+      "caveat": "适合想在本机试模型的人；能跑多大的模型，最后还是要看显存、内存和具体硬件。"
     },
     {
       "rank": 4,
@@ -79,9 +79,9 @@
       "topics": [],
       "readmeExcerpt": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice. 1. Get the skills Claude Code Updates itself by default. Codex Updates itself at startup. GitHub Copilot (CLI and VS Code) Then, once, add to `~/.copilot/settings.json`: In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/mattpocock/skills`. It updates daily. Gemini CLI (manual updates) Re-run",
       "summary": "像搭积木一样给编程助手加技能，写代码、检查和规划都能按需组合。",
-      "problem": "这是一组可以单独安装、自由修改的编程助手技能。与接管整个开发流程的重型方案不同，它更像一盒可以按需取用的小工具。",
-      "why": "小而可改的技能比固定流程更容易融入现有项目，也让开发者保留对工作方式的控制。",
-      "caveat": "适合已经使用编程助手、希望逐步改进流程的开发者；手动复制的技能需要自行跟进更新。"
+      "problem": "这是一盒给编程助手准备的小工具：每项技能都能单独安装、随手修改。需要检查代码就拿检查的，需要规划就拿规划的，不必整套照搬。",
+      "why": "比起让工具接管整个流程，这种小块组合的方式更容易塞进你原本的工作习惯。",
+      "caveat": "适合已经在用编程助手的人；如果选择手动复制技能，后续更新也要自己跟进。"
     },
     {
       "rank": 5,
@@ -99,9 +99,9 @@
       ],
       "readmeExcerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regularly built (see `doc/build-*.md` for instructions) and tested, but it is not guaranteed to be completely stable. Tags are created regularly from release branches to indicate new official, stable release versions of Bitcoin Core. The https://github.com/bitcoin-core/gui repository is used exclusively for the development of the GUI. Its master branch is identical in all monotree repositories. Release branches and tags do not exist, so please do not fork that repository unless it is for development",
       "summary": "想知道比特币怎样验证每笔交易？可以直接从这套核心代码看起。",
-      "problem": "这是比特币网络的核心节点软件，会下载并独立验证区块与交易，也可以选择构建钱包和图形界面。",
-      "why": "它不是外围工具，而是协议如何落地运行的直接实现，适合从真实代码理解去中心化网络。",
-      "caveat": "适合运行全节点或研究协议的用户；完整验证会持续占用带宽和存储，正式使用应选择稳定版本。"
+      "problem": "它是比特币网络真正跑起来的核心软件，会自己下载并核对区块与交易，也能带上钱包和图形界面。",
+      "why": "如果想知道比特币不是靠谁担保、而是怎样靠代码核对账本，这里就是最直接的答案。",
+      "caveat": "适合想运行完整节点或研究原理的人；同步数据会长期占用网络和硬盘，正式使用记得选稳定版。"
     },
     {
       "rank": 6,
@@ -113,9 +113,9 @@
       "topics": [],
       "readmeExcerpt": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski **Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. &nbsp; Qwen4-35B-A3B | Pack | Size | Made for | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | **Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. Strata packs on Hugging Face &nbsp; Qwen3.8-Flash-Next | Provider | Choices | | **ISTA-DASLab · recommended** | Q2\\_0, IQ2\\_XS, IQ3\\_XXS, IQ3\\_S. Coder: IQ1\\_M for coding. | | **Unsloth** | UD-IQ4\\_XS, UD-Q4\\_K\\_XL, UD-Q5\\_K\\_XL, UD-Q6\\_K\\_XL, Q8\\_0 | | **Gyro · agentionai** | Gyro-S, Gyro-M. Lower memory use but slower. | | **Other options** | Swift 1.5, NVFP4, OrcaRouter | Compare sizes, m",
       "summary": "不靠云端，也能在普通电脑上聊天、写代码和玩本地人工智能。",
-      "problem": "这是一个面向个人电脑的本地人工智能应用，可用于聊天、编程和图像任务。它按硬件能力提供不同大小的模型包，不要求云端账号。",
-      "why": "它试图把复杂的模型选择和硬件适配整理成可直接安装的方案，对普通电脑用户更友好。",
-      "caveat": "适合希望离线使用人工智能的个人用户；至少需要 6 GiB 显存或 16 GiB 内存的 Mac，速度也会因硬件而异。"
+      "problem": "它让普通电脑也能在本地聊天、写代码和处理图片，不用注册云端账号。模型按电脑配置分好档，挑合适的一包就能开始。",
+      "why": "它没把一堆模型和硬件参数丢给用户，而是尽量整理成可以直接安装的选择。",
+      "caveat": "适合想离线使用人工智能的人；至少要有 6 GiB 显存，或一台 16 GiB 内存的 Mac。"
     },
     {
       "rank": 7,
@@ -129,9 +129,9 @@
       ],
       "readmeExcerpt": "llama.cpp LLM inference in C/C++ v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API Description The main goal of `llama.cpp` is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The `llama.cpp` project is built on top of the ggml library. Quick start A few options to get `llama.cpp` installed on your machine: - Visit https://llama.app and follow the instructions - Run with Docker - see our Docker documentation - Download pre-built binaries from the releases page - Build from source by cloning this repository - check out our build guide Once installed: VLM session with llama cli Llama Chat, the built-in chat app, against llama serve Documentation Tools - cli - completion - server - Text-to-speech (TTS) models - GBNF grammars Development - How to build - Running on Docker - Build on Android - Multi-GPU usage - Performance troubleshooting - GGML tips & tricks - XCFramework - Completions - Models - Release process Contributing - Contributors can open PRs - Collaborators will be invited based on contributions - Maintainers can push to ",
       "summary": "让大模型在更多电脑上跑起来，从笔记本到服务器都能照顾到。",
-      "problem": "这是一个轻量的模型运行引擎，提供命令行、服务接口和容器等多种入口，可以在本地或服务器上部署文字与多模态模型。",
-      "why": "它以较少依赖覆盖广泛硬件，已经成为许多本地模型工具背后的基础组件。",
-      "caveat": "适合需要嵌入应用或自行控制部署的开发者；构建选项和硬件后端很多，新手需要先读对应指南。"
+      "problem": "它像一台轻巧的模型发动机，可以装进笔记本、服务器或自己的应用里。命令行、服务接口和容器入口都准备好了。",
+      "why": "依赖少、硬件覆盖广，所以你在不少本地人工智能工具背后都能看到它。",
+      "caveat": "适合想自己掌控部署方式的开发者；可选项很多，第一次使用最好跟着对应硬件的指南走。"
     },
     {
       "rank": 8,
@@ -143,9 +143,9 @@
       "topics": [],
       "readmeExcerpt": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team Kit | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation, and verification. | | `thermos` | Thermos | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows. | | `create-plugin` | Create Plugin | Cursor | Developer Tools | Scaffold and validate new agent plugins. | | `ralph-loop` | Ralph Loop | Cursor | Developer Tools | Iterative self-referential AI loops using the Ralph Wiggum",
       "summary": "给 Cursor 添上教学、审查和团队协作能力，需要什么就装什么。",
-      "problem": "这是 Cursor 的官方插件集合与格式示例。每个插件独立组织，可为编程助手加入教学、持续学习、代码审查和团队流程等能力。",
-      "why": "它把零散的助手指令整理成可安装、可分享的插件，也为后续生态提供了统一入口。",
-      "caveat": "适合已经使用 Cursor、希望扩展助手能力的团队；生态仍较新，不同插件的质量和维护节奏会有差异。"
+      "problem": "这是 Cursor 的官方插件集合。教学、代码审查、持续学习和团队流程都各自装成一块，需要哪项就加哪项。",
+      "why": "原本散落的助手指令终于能像插件一样安装和分享，团队之间也更容易复用。",
+      "caveat": "适合已经在用 Cursor 的个人和团队；插件生态还很新，质量与更新速度会有差别。"
     },
     {
       "rank": 9,

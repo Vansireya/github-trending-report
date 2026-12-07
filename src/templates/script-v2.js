@@ -155,7 +155,7 @@ function renderPocket(entries) {
   const preview = document.getElementById('favoritePreview');
   if (!preview) return;
   preview.replaceChildren();
-  const samples = entries.slice(0, 3);
+  const samples = entries.slice(0, 4);
   preview.classList.toggle('is-empty', samples.length === 0);
   if (samples.length === 0) samples.push(['', { name: '还没有收藏', summary: '点一下项目旁边的爱心' }]);
   samples.forEach(function([key, item]) {
@@ -215,10 +215,16 @@ function renderLibraryDetail(item) {
   const title = document.createElement('h3'); title.textContent = item.name;
   const summary = document.createElement('p'); summary.textContent = item.summary || '暂无说明';
   const meta = document.createElement('p'); meta.className = 'library-preview-meta'; meta.textContent = `★ ${item.stars || '0'}${item.language ? ` · ${item.language}` : ''}${item.date ? ` · 收藏于 ${item.date}` : ''}`;
+  const detail = document.createElement('div'); detail.className = 'library-preview-detail';
+  const card = Array.from(document.querySelectorAll('.project-card')).find(card => card.dataset.projectUrl === item.url);
+  const currentTemplate = card?.querySelector('.project-detail-template');
+  const savedTemplate = document.createElement('template'); savedTemplate.innerHTML = item.detailHTML || '';
+  const source = currentTemplate?.content || savedTemplate.content;
+  detail.append(...Array.from(source.querySelectorAll('.detail-section')).map(section => section.cloneNode(true)));
   const actions = document.createElement('div'); actions.className = 'library-preview-actions';
-  const read = document.createElement('button'); read.type = 'button'; read.textContent = '展开阅读'; read.addEventListener('click', function() { const card = Array.from(document.querySelectorAll('.project-card')).find(card => card.dataset.projectUrl === item.url); if (card) { closeLibrary(); openReading(card); } });
+  const read = document.createElement('button'); read.type = 'button'; read.textContent = '展开阅读'; read.addEventListener('click', function() { if (card) { closeLibrary(); openReading(card); } });
   const github = document.createElement('a'); github.href = item.url || '#'; github.target = '_blank'; github.rel = 'noopener noreferrer'; github.textContent = 'GitHub ↗';
-  actions.append(read, github); panel.append(title, summary, meta, actions);
+  actions.append(read, github); panel.append(title, summary, meta); if (detail.children.length) panel.append(detail); panel.append(actions);
 }
 
 function exportLibrary() {

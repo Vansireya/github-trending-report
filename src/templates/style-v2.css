@@ -146,11 +146,14 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-front, .library-drawer { background-color: #b8ccd3; background-image: linear-gradient(rgba(255,255,255,.1), rgba(72,99,108,.08)), url("assets/fabric-blue.jpg"); background-size: auto, 450px 450px; }
 .pocket-slips { top: 0; left: 15px; right: 15px; }
 .pocket-slip { min-height: 48px; padding: 8px 13px 16px; }
-.pocket-front { inset: 132px 0 0; padding: 34px 58px 24px 20px; }
+.pocket-slip:nth-child(4) { margin-left: 3px; background: var(--blue); }
+.favorites-pocket { width: 205px; height: 290px; margin-inline: auto; }
+.pocket-front { inset: 190px 0 0; align-items: center; justify-content: center; gap: 10px; padding: 24px 16px; }
+.pocket-front strong { flex: none; }
 .pocket-front i, .library-title-heart { display: inline-block; width: 38px; height: 38px; background: url("assets/felt-heart.png") center / contain no-repeat; filter: grayscale(.45); font-size: 0; font-style: normal; opacity: .72; }
 .pocket-front i { top: 31px; right: 18px; bottom: auto; }
 .library-title-heart { width: 30px; height: 30px; margin-right: 7px; vertical-align: -7px; filter: none; opacity: 1; }
-.favorites-pocket:has(.pocket-slips.is-empty) { height: 130px; }
+.favorites-pocket:has(.pocket-slips.is-empty) { height: 105px; }
 .favorites-pocket:has(.pocket-slips.is-empty) .pocket-front { inset: 0; }
 .pocket-slips.is-empty { display: none; }
 .discoveries-panel { display: none; }
@@ -161,6 +164,7 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .board-holiday-photo { right: 242px; bottom: 17px; transform: rotate(-3deg); }
 .reading-sheet { max-height: 90vh; }
 .library-drawer { max-height: 90vh; }
+.library-preview-detail { margin-top: 22px; }
 .site-footer { display: none; }
 @keyframes button-shuffle { 0%,100% { transform: translateY(0) rotate(0); } 25% { transform: translateY(-3px) rotate(-1deg); } 75% { transform: translateY(-3px) rotate(1deg); } }
 .random-history-button.is-shuffling { animation: button-shuffle .24s ease-in-out infinite; }
