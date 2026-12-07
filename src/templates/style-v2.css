@@ -60,13 +60,11 @@ a { color: inherit; }
 .star-pill { display: inline-block; margin: 8px 10px 0 0; color: #705f4c; font-size: 12px; white-space: nowrap; }.star-pill::first-letter { color: #d29a24; }
 .project-tags { display: none; margin-top: 7px; }.language-tag { color: var(--muted); font-size: 12px; }.language-tag i { display: inline-block; width: 9px; height: 9px; margin-right: 7px; background: #6ca7d8; border-radius: 50%; }
 .appearance-tag { display: none; }.project-actions { display: flex; }.card-action { width: 36px; height: 36px; color: transparent; background: transparent; border: 0; font-size: 0; }
-.favorite-action::before, .reading-favorite::before { content: ""; display: block; width: 25px; height: 23px; margin: auto; background-color: #ead8d0; background-image: radial-gradient(circle at 35% 28%, rgba(255,255,255,.55) 0 1px, transparent 1.5px), repeating-linear-gradient(125deg, rgba(110,75,65,.08) 0 1px, transparent 1px 4px); clip-path: polygon(50% 94%, 8% 52%, 3% 30%, 9% 12%, 23% 4%, 38% 7%, 50% 20%, 62% 7%, 77% 4%, 91% 12%, 97% 30%, 92% 52%); filter: drop-shadow(0 2px 1px rgba(90,60,48,.2)); transition: transform .16s ease, background-color .16s ease; }
-.favorite-action::after, .reading-favorite::after { content: "♡"; position: absolute; inset: 4px 0 0; color: rgba(156,105,98,.72); font: 23px/1 Georgia, serif; text-align: center; pointer-events: none; }
+.favorite-action::before, .reading-favorite::before { content: ""; display: block; width: 29px; height: 29px; margin: auto; background: url("assets/felt-heart.png") center / contain no-repeat; filter: grayscale(.22) saturate(.72); opacity: .58; transition: transform .16s ease, filter .16s ease, opacity .16s ease; }
 .favorite-action, .reading-favorite { position: relative; }
 .favorite-action:hover::before, .reading-favorite:hover::before { transform: translateY(-1px) scale(1.05); }
 .favorite-action:active::before, .reading-favorite:active::before { transform: translateY(1px) scale(.94); }
-.favorite-action.active::before, .reading-favorite.active::before { background-color: #b85f62; background-image: radial-gradient(circle at 35% 28%, rgba(255,255,255,.3) 0 1px, transparent 1.5px), repeating-linear-gradient(125deg, rgba(95,40,40,.12) 0 1px, transparent 1px 4px); }
-.favorite-action.active::after, .reading-favorite.active::after { color: rgba(255,226,213,.82); }
+.favorite-action.active::before, .reading-favorite.active::before { filter: none; opacity: 1; }
 .project-summary { margin: 14px 0 0 70px; color: var(--text); font-size: 14px; line-height: 1.55; }
 .project-card--rank-1 .project-summary { margin: 28px 52px 24px 70px; font-size: 20px; line-height: 1.65; }
 .project-card--compact { display: grid; grid-template-columns: 52px minmax(190px, .35fr) minmax(0, 1.65fr) 42px; grid-template-rows: 1fr; align-items: center; column-gap: 14px; }
@@ -149,7 +147,9 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-slips { top: 0; left: 15px; right: 15px; }
 .pocket-slip { min-height: 48px; padding: 8px 13px 16px; }
 .pocket-front { inset: 132px 0 0; padding: 34px 58px 24px 20px; }
+.pocket-front i, .library-title-heart { display: inline-block; width: 38px; height: 38px; background: url("assets/felt-heart.png") center / contain no-repeat; filter: grayscale(.45); font-size: 0; font-style: normal; opacity: .72; }
 .pocket-front i { top: 31px; right: 18px; bottom: auto; }
+.library-title-heart { width: 30px; height: 30px; margin-right: 7px; vertical-align: -7px; filter: none; opacity: 1; }
 .favorites-pocket:has(.pocket-slips.is-empty) { height: 130px; }
 .favorites-pocket:has(.pocket-slips.is-empty) .pocket-front { inset: 0; }
 .pocket-slips.is-empty { display: none; }
