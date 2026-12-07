@@ -99,7 +99,8 @@ test('shows the authoritative scraped star count beside the project name', () =>
   assert.match(html, /class="[^"]*favorite-action/);
   assert.doesNotMatch(html, /later-action|repo-link|展开项目解读|收起项目解读/);
   assert.match(html, /class="project-detail-template"/);
-  assert.match(html, /<h3>这是做什么的？<\/h3>/);
+  assert.match(html, /<h3>它是什么？<\/h3>/);
+  assert.match(html, /<h3>适合谁？<\/h3>/);
   assert.match(html, /data-project-stars="9,999"/);
   assert.match(html, /id="project-owner-repo">/);
   assert.doesNotMatch(html, /本期增长|Fork|编辑评分/);

@@ -236,10 +236,10 @@ function generateProjectCard(projectData) {
       ? ' project-card--featured'
       : ' project-card--compact';
   const detailSections = [
-    ['这是做什么的？', details, 'sage'],
-    ['举个例子', example, 'blue'],
+    ['它是什么？', details, 'sage'],
+    ['用在什么地方？', example, 'blue'],
     ['为什么值得看？', why || (rank ? `它今天进入精选第 ${rank} 位，当前累计 ${stars} Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。` : ''), 'butter'],
-    ['使用前需要知道', caveat || `这是一个${language ? `主要使用 ${language} 的` : ''}开源项目。这里的介绍来自公开仓库资料；准备实际使用前，建议再查看 README、最近提交和 Issues，确认安装条件与维护状态。`, 'pink']
+    ['适合谁？', caveat || `如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。`, 'pink']
   ].filter(section => section[1]);
 
   return `
