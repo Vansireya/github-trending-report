@@ -155,7 +155,9 @@ function renderPocket(entries) {
   const preview = document.getElementById('favoritePreview');
   if (!preview) return;
   preview.replaceChildren();
-  const samples = entries.slice(0, 4);
+  const samples = entries.slice(0, 8);
+  if (entries.length > 8) samples[7] = ['', { name: `还有 ${entries.length - 7} 个`, summary: '打开收藏慢慢看' }];
+  preview.style.setProperty('--extra-slips', Math.max(0, samples.length - 4));
   preview.classList.toggle('is-empty', samples.length === 0);
   if (samples.length === 0) samples.push(['', { name: '还没有收藏', summary: '点一下项目旁边的爱心' }]);
   samples.forEach(function([key, item]) {

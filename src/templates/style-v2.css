@@ -147,7 +147,12 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-slips { top: 0; left: 15px; right: 15px; }
 .pocket-slip { min-height: 48px; padding: 8px 13px 16px; }
 .pocket-slip:nth-child(4) { margin-left: 3px; background: var(--blue); }
+.pocket-slip:nth-child(4n+1) { background-color: var(--paper); }
+.pocket-slip:nth-child(4n+2) { background-color: var(--butter); }
+.pocket-slip:nth-child(4n+3) { background-color: var(--pink); }
+.pocket-slip:nth-child(4n) { background-color: var(--blue); }
 .favorites-pocket { width: 205px; height: 290px; margin-inline: auto; }
+.favorites-pocket:hover .pocket-slips, .favorites-pocket:focus-visible .pocket-slips { z-index: 4; left: -18px; right: -18px; transform: translateY(calc(-34px - var(--extra-slips) * 47px)); }
 .pocket-front { inset: 190px 0 0; align-items: center; justify-content: center; gap: 10px; padding: 24px 16px; }
 .pocket-front strong { flex: none; }
 .pocket-front i, .library-title-heart { display: inline-block; width: 38px; height: 38px; background: url("assets/felt-heart.png") center / contain no-repeat; filter: grayscale(.45); font-size: 0; font-style: normal; opacity: .72; }
