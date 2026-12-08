@@ -1,0 +1,134 @@
+[
+  {
+    "rank": 1,
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars": "12,266",
+    "language": "Rust",
+    "originalRank": 7,
+    "topics": [],
+    "readmeExcerpt": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: - **macOS:** Apple silicon · Intel - **Windows:** x64 - **Linux x64:** .deb · .rpm · .pkg.tar.zst - **Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. Why Magnitude? - **Use your whole machine:** streams experts from RAM and SSD, not just your GPU - **Tuned to your chip:** compiles and optimizes kernels per model on your exact hardware - **Works out of the box:** configures itself for your machine, no flags or manual tuning - **Built for concurrent agents:** flexing KV memory and shared prefix caches - **Works with your agent:** one click connects Pi, OpenCode, Hermes, Codex, and more - **Free, private, open source:** no token "
+  },
+  {
+    "rank": 2,
+    "name": "lukasz-madon/awesome-remote-job",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "stars": "54,847",
+    "language": "Unknown",
+    "originalRank": 10,
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "list"
+    ],
+    "readmeExcerpt": "Awesome Remote Job A curated list of awesome remote working resources. Languages - English (default) - Español - Français - 简体中文 - 日本語 *To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propose file change\" button to submit a pull request. Make sure to follow the contributions guidelines.* Table of Contents - Awesome Remote Job - Languages - Table of Contents - Articles \\& Posts - Videos - Books - Humor - Job boards - Job boards aggregators - Housing - Relocation Incentives - Interviewing - Events - Newsletters - Podcasts - Companies with \"remote DNA\" - Q\\&A - Communities - Conferences - Tools - HR - Communication * Nubo Email - Privacy-first email and collaboration platform. Email, calendar, drive, video meetings, team chat. Organization-based pricing. - Project Management - Others - Law \\& Finance - Others - License Articles & Posts 1. 3 mistakes to avoid if you want to get hired remotely 1. 5 Things I've Learned From Working Remotely 1. 5 Tricks to Get More Done While Working Remotely 1. 8 tips that will make you a more active, healthier remote developer 1. 10 Lessons from 4 Years Working Remotely at Automattic 1. 10 Secrets to Becoming a "
+  },
+  {
+    "rank": 3,
+    "name": "flectar/mail",
+    "url": "https://github.com/flectar/mail",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "stars": "3,372",
+    "language": "Rust",
+    "originalRank": 11,
+    "topics": [
+      "android",
+      "caldav",
+      "calendar",
+      "contacts",
+      "cross-platform",
+      "desktop-app",
+      "email",
+      "email-client"
+    ],
+    "readmeExcerpt": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. Website · Report an issue · Contribute Flectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ❓ Why Flectar Mail? | Benefit | Details | | **Fast from the first click** | A native interface and local-first data path get you to your inbox without waiting on a browser runtime. | | **About 20 MB of private memory at idle** | About 105 MB counting its code and libraries, and a twelfth of Thunderbird's private memory with the same mailbox. See Performance. | | **Everything in one place** | Move between mail, calendars, and contacts without stitching together separate apps. | | **Offline by design** | Your mailbox and calendar are stored locally, so your synced data stays useful without a connection. | | **Works with your accounts** | Gmail, Outlook and Microsoft 365, or stan"
+  },
+  {
+    "rank": 4,
+    "name": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "stars": "32,473",
+    "language": "JavaScript",
+    "originalRank": 12,
+    "topics": [
+      "agent-browser",
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "browser-automation",
+      "browser-use",
+      "chrome-extension"
+    ],
+    "readmeExcerpt": "OpenCLI > **Convert any website into a CLI & run Browser Use on your logged-in Chrome.** > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: `npm install -g @jackwener/opencli` · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide. OpenCLI gives you one surface for three different kinds of automation: - **Use built-in adapters** for sites like Bilibili, Zhihu, Xiaohongshu, Reddit, HackerNews, Twitter/X, and many more. - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, click, type/fill,"
+  },
+  {
+    "rank": 5,
+    "name": "avelino/awesome-go",
+    "url": "https://github.com/avelino/awesome-go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "stars": "198,359",
+    "language": "Go",
+    "originalRank": 14,
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "go",
+      "golang",
+      "golang-library",
+      "hacktoberfest"
+    ],
+    "readmeExcerpt": "Awesome Go We use the _Golang Bridge_ community Slack for instant communication, follow the form here to join. **Sponsorships:** _Special thanks to_ **Awesome Go has no monthly fee**_, but we have employees who **work hard** to keep it running. With money raised, we can repay the effort of each person involved! You can see how we calculate our billing and distribution as it is open to the entire community. Want to be a supporter of the project click here._ > A curated list of awesome Go frameworks, libraries, and software. Inspired by awesome-python. **Contributing:** Please take a quick gander at the contribution guidelines first. Thanks to all contributors; you rock! > _If you see a package or project here that is no longer maintained or is not a good fit, please submit a pull request to improve this file. Thank you!_ Contents Expand contents - Awesome Go - Contents - Actor Model - Artificial Intelligence - Audio and Music - Authentication and Authorization - Blockchain - Bot Building - Build Automation - Command Line - Advanced Console UIs - Standard CLI - Configuration - Continuous Integration - CSS Preprocessors - Data Integration Frameworks - Data Structures and Algorithms - "
+  },
+  {
+    "rank": 6,
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "stars": "92,165",
+    "language": "C++",
+    "originalRank": 3,
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ],
+    "readmeExcerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regularly built (see `doc/build-*.md` for instructions) and tested, but it is not guaranteed to be completely stable. Tags are created regularly from release branches to indicate new official, stable release versions of Bitcoin Core. The https://github.com/bitcoin-core/gui repository is used exclusively for the development of the GUI. Its master branch is identical in all monotree repositories. Release branches and tags do not exist, so please do not fork that repository unless it is for development"
+  },
+  {
+    "rank": 7,
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "stars": "9,435",
+    "language": "Python",
+    "originalRank": 1,
+    "topics": [],
+    "readmeExcerpt": "icm-architect An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. - Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott) - Community: Clief Notes What it does Two modes: - **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it. - **Restructure**: audits an existing folder, classifies every file (cata"
+  },
+  {
+    "rank": 8,
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "stars": "105,984",
+    "language": "JavaScript",
+    "originalRank": 15,
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents"
+    ],
+    "readmeExcerpt": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs See what the community is creating—and imagine what you could make next. Live demos &nbsp;·&nbsp; Get started &nbsp;·&nbsp; Scenario guide &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어 ❤️ Partners & sponsors: Devin · OpenLux See Archify in action https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 **One sentence. Your repo, mapped.** Watch the 60-second tour: map a whole repository, put the findings on your architecture diagram, walk through a real PR, and export it as video. Tr"
+  }
+]
