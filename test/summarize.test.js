@@ -34,7 +34,7 @@ test('compacts oversized model copy without retrying the whole report', async ()
       completions: {
         create: async () => {
           calls++;
-          const summary = '太'.repeat(56);
+          const summary = '太'.repeat(66);
           return {
             choices: [{
               finish_reason: 'stop',
@@ -56,15 +56,15 @@ test('compacts oversized model copy without retrying the whole report', async ()
   const report = await generateDailyReport(openai, [{ ...repositories[0], rank: 2, section: 'hot' }]);
 
   assert.equal(calls, 1);
-  assert.equal(report.projects[0].summary.length, 36);
+  assert.equal(report.projects[0].summary.length, 58);
   assert.match(report.projects[0].summary, /。$/);
 });
 
 test('uses section-specific homepage summary lengths', () => {
-  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 1 }), { min: 46, max: 58 });
-  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 2 }), { min: 26, max: 36 });
-  assert.deepEqual(getSummaryLengthRange({ section: 'new', rank: 4 }), { min: 30, max: 42 });
-  assert.deepEqual(getSummaryLengthRange({ section: 'discovery', rank: 7 }), { min: 34, max: 48 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 1 }), { min: 42, max: 58 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 2 }), { min: 42, max: 58 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'new', rank: 4 }), { min: 42, max: 58 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'discovery', rank: 7 }), { min: 48, max: 66 });
   assert.equal(countDisplayCharacters('一 二\n三'), 3);
 });
 
@@ -73,17 +73,17 @@ test('rejects homepage summaries that cannot fit their assigned card', () => {
     () => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '资料不足，先保留观察' }]),
     /没有可展示的首页摘要/
   );
-  assert.doesNotThrow(() => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]));
-  assert.equal(fitSummaryToCard('长'.repeat(56), { section: 'hot', rank: 2 }).length, 36);
+  assert.throws(() => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]), /至少需要 42 字/);
+  assert.equal(fitSummaryToCard('长'.repeat(66), { section: 'hot', rank: 2 }).length, 58);
   assert.equal(
     fitSummaryToCard('专为显卡写的本地推理引擎，显存装不下的部分会自动挪到内存，还能继续处理更多任务。', { section: 'hot', rank: 2 }),
-    '专为显卡写的本地推理引擎，显存装不下的部分会自动挪到内存。'
+    '专为显卡写的本地推理引擎，显存装不下的部分会自动挪到内存，还能继续处理更多任务。'
   );
   assert.doesNotThrow(() => validateCardCopyLengths([{
     name: 'owner/repo',
     section: 'new',
     rank: 4,
-    summary: '这是一段长度刚好适合新项目卡片的中文摘要，说明它是什么以及为何值得顺手看看。'
+    summary: '这是一段长度刚好适合新项目卡片的中文摘要，说明它是什么、解决什么问题，以及为何值得你顺手点开继续看看。'
   }]));
 });
 

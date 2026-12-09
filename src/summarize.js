@@ -91,7 +91,7 @@ async function generateDailyReport(openai, trendingData) {
 7. projects 必须覆盖输入中的所有项目，顺序与输入一致，不增不减。
 8. score 是40至95的整数，综合创新性、实用性、成熟度、信息价值与项目多样性；普通一天应在60至74，只有出现多个真正重要的新项目时才超过85。
 9. 面向不熟悉专业术语的个人读者。summary 中禁止出现专业术语；必须使用的技术词只能放进 explanation，并紧接着用日常语言解释。不要假设读者了解框架、协议或模型名称。
-10. summary 必须是完整句子，不得用省略号结尾，也不要重复项目名称。根据输入中的 section 控制长度：hot 栏目的第1个项目写46至58字，可占2至3行；hot 栏目的其余项目写26至36字，最多2行；new 栏目写30至42字，占2至3行；discovery 栏目写34至48字，最多2行。不要把文字写满边框，也不要短到只剩半行；优先说使用感受和具体场景，技术名词留到详情里。
+10. summary 必须是完整句子，不得用省略号结尾，也不要重复项目名称。首页统一采用三行以内的高密度卡片：hot 和 new 项目写42至58字，discovery 项目写48至66字。必须同时说明“它是什么”和一个具体价值或使用场景，不要只写一句定义；技术名词留到详情里。
 11. explanation、example、why、caveat 各自回答不同问题，不得互相重复。why 要指出项目当下真正值得看的设计或趋势，不得用排名和 Star 数代替判断；caveat 只写最关键的门槛、成熟度或维护风险，不要统一套用“查看 README、提交和 Issues”。`;
 
   const userPrompt = `请分析以下 GitHub Trending 数据并生成结构化中文日报：
@@ -142,10 +142,8 @@ ${JSON.stringify(trendingData, null, 2)}`;
 }
 
 function getSummaryLengthRange(repository) {
-  if (repository.section === 'new') return { min: 30, max: 42 };
-  if (repository.section === 'discovery') return { min: 34, max: 48 };
-  if (repository.section === 'hot' && Number(repository.rank) === 1) return { min: 46, max: 58 };
-  if (repository.section === 'hot') return { min: 26, max: 36 };
+  if (repository.section === 'discovery') return { min: 48, max: 66 };
+  if (repository.section === 'hot' || repository.section === 'new') return { min: 42, max: 58 };
   return null;
 }
 
@@ -179,6 +177,9 @@ function validateCardCopyLengths(projects) {
     const range = getSummaryLengthRange(project);
     if (!range) return;
     const length = countDisplayCharacters(project.summary);
+    if (length < range.min) {
+      throw new Error(`${project.name} 的首页摘要为 ${length} 字，至少需要 ${range.min} 字`);
+    }
     if (length > range.max) {
       throw new Error(`${project.name} 的首页摘要为 ${length} 字，最多 ${range.max} 字`);
     }

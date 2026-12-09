@@ -174,8 +174,7 @@ function convertMarkdownToHTML(markdown, repositories = []) {
     result = result.replace(p.original, marker);
   }
 
-  const sectionedProjects = renderedProjects.filter(project => ['hot', 'new', 'discovery'].includes(project.section));
-  if (sectionedProjects.length === renderedProjects.length && renderedProjects.length > 0) {
+  if (renderedProjects.length > 0) {
     result = result.replace(renderedProjects[0].marker, buildProjectSections(renderedProjects));
     renderedProjects.slice(1).forEach(project => {
       result = result.replace(project.marker, '');
@@ -222,7 +221,7 @@ function buildProjectSections(projects) {
   const cards = [...projects];
   const rows = [cards.slice(0, 3), cards.slice(3, 6), cards.slice(6, 8)];
 
-  return rows.map((row, index) => {
+  const sections = rows.map((row, index) => {
     const cards = row;
     if (cards.length === 0) return '';
     const content = cards.map(project => project.cardHTML).join('\n');
@@ -230,6 +229,8 @@ function buildProjectSections(projects) {
   <div class="project-section-grid">${content}</div>
 </section>`;
   }).join('\n');
+  const remainingContent = projects.map(project => project.remainingContent).filter(Boolean).join('\n');
+  return `${sections}${remainingContent ? `\n${remainingContent}` : ''}`;
 }
 
 function buildSummarySection(summary) {
@@ -321,7 +322,6 @@ function generateProjectCard(projectData) {
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="${cardId}">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">${String(rank || 0).padStart(2, '0')}</span>
         <div><a class="detail-project-name" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a><p>${summary}</p></div>
       </div>
       ${hasDetails ? detailSections.map(section => `<section class="detail-section detail-section--${section[2]}"><h3>${section[0]}</h3><p>${section[1]}</p></section>`).join('') : '<p class="detail-empty">目前公开资料不多，先保留观察。</p>'}

@@ -140,6 +140,7 @@ test('shows the authoritative scraped star count beside the project name', () =>
   assert.match(html, /class="[^"]*favorite-action/);
   assert.doesNotMatch(html, /later-action|repo-link|展开项目解读|收起项目解读/);
   assert.match(html, /class="project-detail-template"/);
+  assert.doesNotMatch(html, /detail-rank/);
   assert.match(html, /<h3>它是什么？<\/h3>/);
   assert.match(html, /<h3>适合谁？<\/h3>/);
   assert.match(html, /data-project-stars="9,999"/);
@@ -196,6 +197,18 @@ test('matches legacy short project names to scraped repository facts', () => {
 
   assert.doesNotMatch(html, /rank-badge/);
   assert.match(html, /project-card--featured/);
+});
+
+test('uses the same compact rows for historical projects without section metadata', () => {
+  const entries = Array.from({ length: 8 }, (_, index) => `owner/legacy-${index + 1}`);
+  const markdown = entries.map(name => `### ${name}\n\n**一句话概括**：历史项目摘要\n`).join('\n');
+  const repositories = entries.map((name, index) => ({ name, rank: index + 1, stars: '100' }));
+  const html = markdownParser.convertMarkdownToHTML(markdown, repositories);
+
+  assert.match(html, /project-section--row-1/);
+  assert.match(html, /project-section--row-2/);
+  assert.match(html, /project-section--row-3/);
+  assert.equal((html.match(/<article class="project-card/g) || []).length, 8);
 });
 
 test('moves the report heading and opening out of the project feed', () => {

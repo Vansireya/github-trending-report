@@ -17,7 +17,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>GitHub 简报 - 2026年12月9日星期三</title>
   <script src="data/ranking_data.js"></script>
-  <link rel="stylesheet" href="src/templates/style-v2.css?v=a85320f5">
+  <link rel="stylesheet" href="src/templates/style-v2.css?v=1715f7f7">
 </head>
 <body data-report-base-path="reports/" data-report-date="2026-12-09">
   <main class="board-shell">
@@ -59,7 +59,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-magnitudedev-magnitude">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">01</span>
         <div><a class="detail-project-name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude</a><p>把大模型拆开塞进你电脑的显卡、内存和硬盘里跑，Mac 和普通 PC 都能用，不用再为显存不够发愁。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>一个本地推理引擎，核心思路是把模型的不同部分分散到 GPU、内存和固态硬盘上，按你的芯片自动编译优化。装好后一键连上你常用的 AI 助手工具，不用手动调参数。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你有一台 16GB 内存的 MacBook，想跑一个本地大模型写代码，以前显存不够直接放弃，现在它会把放不下的部分挪到内存和硬盘上，虽然慢一点但能跑起来。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“显存不够”这个本地跑模型的最大门槛拆成了可调度的问题，而且覆盖 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，适配面很宽。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品安装包，但把模型分散到硬盘上意味着速度会明显下降，适合尝鲜和隐私敏感场景，不适合追求响应速度的日常使用。</p></section>
@@ -88,7 +87,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-jesdga95-basalt">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">02</span>
         <div><a class="detail-project-name" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">basalt</a><p>专为英伟达新一代Blackwell显卡调优的本地大模型引擎。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>用 C++ 写的本地推理引擎，针对 Blackwell 架构的显卡做了专门优化，支持一批主流开源模型。显存放不下的专家层会挪到系统内存，服务器接口兼容 OpenAI 和 Anthropic 的格式。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你刚买了台带 Blackwell 显卡的机器，想本地跑一个混合专家模型，显存只有一部分够用，它会自动把剩下的部分放到内存里，你照常通过熟悉的接口调用。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>Blackwell 是新卡，专门为它调优的本地引擎还不多，而且它明确支持 DGX Spark 这类小机器，说明作者在认真覆盖新硬件。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>门槛很硬：必须 Blackwell 显卡加 CUDA 13，Linux 或 Windows x64，老显卡完全用不了。项目还在求人借算力测试，成熟度有限。</p></section>
@@ -117,7 +115,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-helm-helm">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">03</span>
         <div><a class="detail-project-name" href="https://github.com/helm/helm" target="_blank" rel="noopener noreferrer">helm</a><p>Kubernetes的老牌包管理器。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>Helm 把 Kubernetes 的一堆资源文件打包成 Chart，一条命令就能安装、升级、回滚整个应用。它负责渲染模板、跟集群通信，本地和 CI 环境都能跑。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想在公司的 Kubernetes 集群里装一套监控系统，不用手写几十个配置文件，直接拉一个现成的 Chart 装上去，以后升级也是一条命令的事。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>v4 刚成为稳定版，v3 进入维护期，这个时间点重新出现在热榜上，说明不少团队正在做版本迁移的决策。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成熟的生产工具，但前提是你已经在用 Kubernetes。对个人开发者来说，学习曲线不低，而且 v3 到 v4 的迁移需要留意兼容性。</p></section>
@@ -148,7 +145,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-ritonchain-awesome-claude-trading">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">04</span>
         <div><a class="detail-project-name" href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" rel="noopener noreferrer">awesome-claude-trading</a><p>一份把量化交易从入门到实战串起来的中文课程。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>不是单纯的链接合集，而是七阶段学习地图加 30 天计划，包含 44 个策略的通俗拆解和 13 个能离线跑的 Python 回测。还专门讲了怎么用 Claude 做交易研究和设风控护栏。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想学量化交易但不知道从哪下手，跟着它的 30 天计划走，每天读一个策略、跑一个回测，遇到不懂的直接在页面里问 Claude。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把课程、可运行代码和 AI 助手缝在一起，比纯资源列表多了一层“边学边问”的体验，对想入门量化的人门槛友好很多。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>创建才一天，内容质量和回测代码的可靠性还没经过时间检验。交易策略本身有亏损风险，课程不能替代实盘判断。</p></section>
@@ -177,7 +173,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-atomsprout-vphone-windows">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">05</span>
         <div><a class="detail-project-name" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">vphone-windows</a><p>在Windows上开一个窗口跑完整iOS，把虚拟iPhone当成普通应用用。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>把 Linux 上的虚拟 iPhone 方案移植到 Windows，用软件模拟 arm64 指令，再把苹果图形接口翻译成 Vulkan 交给显卡渲染。不依赖 WSL 或虚拟机，是原生 Windows 程序。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想在电脑上同时看几个 iOS 应用长什么样，不用买真机，开一个窗口就是一台虚拟 iPhone，还能折叠展开模拟不同机型。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把 iOS 模拟从 Linux 搬到 Windows 原生环境，而且绕开了 WSL，这个思路本身就有意思，说明跨平台模拟的链路在被打通。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>作者自己标注是 0.5.6 早期可行性验证，只在一台机器上测过几小时，速度不快，手机镜像还得自己制作，离日常使用很远。</p></section>
@@ -206,7 +201,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-nvdriver-nvdriver-windows">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">06</span>
         <div><a class="detail-project-name" href="https://github.com/nvdriver/nvdriver-windows" target="_blank" rel="noopener noreferrer">nvdriver-windows</a><p>用 Rust 从零重写英伟达 Windows 显卡驱动，目标是桌面、游戏和 CUDA 全都能跑。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>基于 Linux 版 nvdriver 的硬件研究，在 Windows 上实现显示驱动模型的内核部分，直接对接系统图形组件。全部用 Rust 写，不依赖英伟达官方代码。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>如果做成，你换显卡驱动就像装一个普通开源软件，不用再面对官方驱动那些捆绑组件和版本兼容问题。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>Linux 版已经证明干净重写的 Rust 驱动能跑满硬件，现在把同样的路子搬到 Windows，是对闭源驱动生态的一次认真挑战。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>项目状态是早期架构和规划阶段，明确说了还不能安装、不能日常使用。这是长期实验，不是现在能碰的东西。</p></section>
@@ -237,7 +231,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-wangdev0-ebti">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">07</span>
         <div><a class="detail-project-name" href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">ebti</a><p>把Solana、RobinhoodChain和表格文件里的交易记录，统一写成一句人话。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>读入不同来源的市场事件，输出统一格式的一句话记录，比如谁在什么时间用什么换了什么。每条记录带哈希证明，改一个字段证明就对不上，可以用命令验证。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你手上有交易所导出的 CSV 和链上交易记录，想核对某笔交易，它会把两边都写成同一句话，你一眼就能看出谁对谁错。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把链上数据和传统文件放进同一个可验证的记录格式里，这个思路比单纯做数据聚合多走了一步，对账和审计场景很实用。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是命令行工具，需要 Node 22 以上，面向有一定技术基础的用户。项目才九天，支持的链和文件格式还比较有限。</p></section>
@@ -266,7 +259,6 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-futureppo-fuck-baidunetdisk">
       <div class="detail-sheet-heading">
-        <span class="detail-rank">08</span>
         <div><a class="detail-project-name" href="https://github.com/Futureppo/fuck_baidunetdisk" target="_blank" rel="noopener noreferrer">fuck_baidunetdisk</a><p>绕过百度网盘限速的本地加速工具，装个证书改个代理，下载就不再被卡脖子。</p></div>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>在本地装一个证书、修改客户端代理或系统 hosts，拦截并加速百度网盘的下载流量，同时会重启客户端进程。用 Go 写，提供各平台安装包。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你从百度网盘下一个大文件，官方客户端限速到几十 KB，用这个工具后能跑满带宽，不用买会员。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>限速是很多人的日常痛点，这个项目直接动手解决，而且把高风险操作和免责声明写得很清楚，态度比藏着掖着的好。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>需要安装本地证书、改代理、监听端口，属于高权限操作，有安全和隐私风险。非官方工具，可能随百度客户端更新失效，也可能违反服务条款。</p></section>
@@ -274,7 +266,8 @@
     </div>
   </template>
 </article></div>
-</section></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天最值得看的是本地推理这条线：Magnitude 和 Basalt 从两个方向拆显存墙，说明“在自己电脑上跑模型”正在从极客玩具变成正经工程问题。其余几个新项目野心不小但都还早，看看思路就好。</p></div></div>
         <aside class="board-utilities">
           <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
           <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
