@@ -45,11 +45,11 @@
     "name": "sai2fast/zword",
     "url": "https://github.com/sai2fast/zword",
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "stars": "1,337",
+    "stars": "1,339",
     "language": "Rust",
     "topics": [],
     "createdAt": "2026-12-07T06:58:03Z",
-    "updatedAt": "2026-12-09T02:32:46Z",
+    "updatedAt": "2026-12-09T02:35:22Z",
     "sources": [
       {
         "type": "recent-search",
@@ -62,7 +62,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1337,
+      "starGrowth": 1339,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": []
@@ -120,7 +120,7 @@
     "name": "nvdriver/nvdriver-windows",
     "url": "https://github.com/nvdriver/nvdriver-windows",
     "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-    "stars": "935",
+    "stars": "936",
     "language": "Rust",
     "topics": [
       "driver",
@@ -133,7 +133,7 @@
       "windows"
     ],
     "createdAt": "2026-12-03T00:52:13Z",
-    "updatedAt": "2026-12-09T02:22:17Z",
+    "updatedAt": "2026-12-09T02:33:34Z",
     "sources": [
       {
         "type": "recent-search",
@@ -146,7 +146,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 935,
+      "starGrowth": 936,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -206,7 +206,7 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "13,223",
+    "stars": "13,227",
     "language": "Rust",
     "topics": [],
     "createdAt": null,
@@ -225,7 +225,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 13223,
+      "starGrowth": 13227,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -241,11 +241,11 @@
     "name": "xikhar/pixelcore",
     "url": "https://github.com/xikhar/pixelcore",
     "description": "An Agent Skill for making pixel art games and animations",
-    "stars": "1,981",
+    "stars": "1,982",
     "language": "JavaScript",
     "topics": [],
     "createdAt": "2026-12-04T00:52:37Z",
-    "updatedAt": "2026-12-09T02:30:59Z",
+    "updatedAt": "2026-12-09T02:34:29Z",
     "sources": [
       {
         "type": "recent-search",
@@ -258,7 +258,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1981,
+      "starGrowth": 1982,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": [
@@ -316,15 +316,15 @@
     "name": "google-deepmind/formal-papers",
     "url": "https://github.com/google-deepmind/formal-papers",
     "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-    "stars": "1,415",
+    "stars": "1,416",
     "language": "Lean",
     "topics": [],
     "createdAt": "2026-12-04T17:14:54Z",
-    "updatedAt": "2026-12-09T02:28:40Z",
+    "updatedAt": "2026-12-09T02:36:02Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 8
+        "rank": 7
       }
     ],
     "signals": {
@@ -333,7 +333,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1415,
+      "starGrowth": 1416,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": []
@@ -466,11 +466,11 @@
     "name": "RX-003/g1-multiline-research",
     "url": "https://github.com/RX-003/g1-multiline-research",
     "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "stars": "1,188",
+    "stars": "1,189",
     "language": "Python",
     "topics": [],
     "createdAt": "2026-12-03T15:07:52Z",
-    "updatedAt": "2026-12-09T02:20:03Z",
+    "updatedAt": "2026-12-09T02:33:40Z",
     "sources": [
       {
         "type": "recent-search",
@@ -483,7 +483,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1188,
+      "starGrowth": 1189,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": []
@@ -700,7 +700,7 @@
     "sources": [
       {
         "type": "recent-search",
-        "rank": 7
+        "rank": 8
       }
     ],
     "signals": {
@@ -958,11 +958,11 @@
     "name": "sfumato-ai/tela",
     "url": "https://github.com/sfumato-ai/tela",
     "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-    "stars": "1,371",
+    "stars": "1,373",
     "language": "C++",
     "topics": [],
     "createdAt": "2026-11-29T20:33:26Z",
-    "updatedAt": "2026-12-09T02:30:17Z",
+    "updatedAt": "2026-12-09T02:35:38Z",
     "sources": [
       {
         "type": "recent-search",
@@ -975,7 +975,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1371,
+      "starGrowth": 1373,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": []
@@ -991,7 +991,7 @@
     "name": "andrewyng/openworker",
     "url": "https://github.com/andrewyng/openworker",
     "description": "No description",
-    "stars": "22,219",
+    "stars": "22,221",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -1010,7 +1010,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 22219,
+      "starGrowth": 22221,
       "starGrowthRate": 0,
       "qualityScore": 4,
       "creative": []
@@ -1059,7 +1059,7 @@
     "name": "ChromeDevTools/chrome-devtools-mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "description": "Chrome DevTools for coding agents",
-    "stars": "62,297",
+    "stars": "62,298",
     "language": "TypeScript",
     "topics": [],
     "createdAt": null,
@@ -1074,7 +1074,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 62297,
+      "starGrowth": 62298,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1251,7 +1251,7 @@
     "name": "ruvnet/ruflo",
     "url": "https://github.com/ruvnet/ruflo",
     "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-    "stars": "83,449",
+    "stars": "83,450",
     "language": "TypeScript",
     "topics": [],
     "createdAt": null,
@@ -1266,7 +1266,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 83449,
+      "starGrowth": 83450,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1313,11 +1313,11 @@
     "name": "wespreadjam/openaeo",
     "url": "https://github.com/wespreadjam/openaeo",
     "description": "No description",
-    "stars": "1,226",
+    "stars": "1,227",
     "language": "Python",
     "topics": [],
     "createdAt": "2026-11-29T19:24:32Z",
-    "updatedAt": "2026-12-09T02:20:48Z",
+    "updatedAt": "2026-12-09T02:35:59Z",
     "sources": [
       {
         "type": "recent-search",
@@ -1330,7 +1330,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1226,
+      "starGrowth": 1227,
       "starGrowthRate": 0,
       "qualityScore": 7,
       "creative": []
@@ -1408,7 +1408,7 @@
     "name": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
-    "stars": "21,607",
+    "stars": "21,608",
     "language": "TypeScript",
     "topics": [],
     "createdAt": null,
@@ -1423,7 +1423,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 21607,
+      "starGrowth": 21608,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1472,7 +1472,7 @@
     "name": "elastic/elasticsearch",
     "url": "https://github.com/elastic/elasticsearch",
     "description": "Free and Open Source, Distributed, RESTful Search Engine",
-    "stars": "79,113",
+    "stars": "79,114",
     "language": "Java",
     "topics": [],
     "createdAt": null,
@@ -1487,7 +1487,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 79113,
+      "starGrowth": 79114,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1503,7 +1503,7 @@
     "name": "nodejs/node",
     "url": "https://github.com/nodejs/node",
     "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "stars": "123,753",
+    "stars": "123,754",
     "language": "JavaScript",
     "topics": [],
     "createdAt": null,
@@ -1518,7 +1518,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 123753,
+      "starGrowth": 123754,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1534,7 +1534,7 @@
     "name": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
-    "stars": "9,249",
+    "stars": "9,250",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -1549,7 +1549,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 9249,
+      "starGrowth": 9250,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1565,7 +1565,7 @@
     "name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": "82,574",
+    "stars": "82,576",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -1580,7 +1580,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 82574,
+      "starGrowth": 82576,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1660,7 +1660,7 @@
     "name": "zeux/meshoptimizer",
     "url": "https://github.com/zeux/meshoptimizer",
     "description": "Mesh optimization library that makes meshes smaller and faster to render",
-    "stars": "9,326",
+    "stars": "9,327",
     "language": "C++",
     "topics": [],
     "createdAt": null,
@@ -1675,7 +1675,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 9326,
+      "starGrowth": 9327,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1724,7 +1724,7 @@
     "name": "VoltAgent/awesome-design-md",
     "url": "https://github.com/VoltAgent/awesome-design-md",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "stars": "137,595",
+    "stars": "137,598",
     "language": "Unknown",
     "topics": [],
     "createdAt": null,
@@ -1739,7 +1739,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 137595,
+      "starGrowth": 137598,
       "starGrowthRate": 0,
       "qualityScore": 8,
       "creative": []
@@ -1755,7 +1755,7 @@
     "name": "zhouxiaoka/autoclip",
     "url": "https://github.com/zhouxiaoka/autoclip",
     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "stars": "23,395",
+    "stars": "23,396",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -1770,7 +1770,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 23395,
+      "starGrowth": 23396,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": [
@@ -1788,7 +1788,7 @@
     "name": "prometheus/prometheus",
     "url": "https://github.com/prometheus/prometheus",
     "description": "The Prometheus monitoring system and time series database.",
-    "stars": "68,420",
+    "stars": "68,421",
     "language": "Go",
     "topics": [],
     "createdAt": null,
@@ -1803,7 +1803,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 68420,
+      "starGrowth": 68421,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -1912,7 +1912,7 @@
     "name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": "166,769",
+    "stars": "166,784",
     "language": "TypeScript",
     "topics": [],
     "createdAt": null,
@@ -1927,7 +1927,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 166769,
+      "starGrowth": 166784,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -2005,7 +2005,7 @@
     "name": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "stars": "82,437",
+    "stars": "82,438",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -2020,7 +2020,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 82437,
+      "starGrowth": 82438,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -2098,7 +2098,7 @@
     "name": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "stars": "80,833",
+    "stars": "80,834",
     "language": "HTML",
     "topics": [],
     "createdAt": null,
@@ -2113,7 +2113,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 80833,
+      "starGrowth": 80834,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []

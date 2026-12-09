@@ -3,7 +3,7 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "13,223",
+    "stars": "13,227",
     "language": "Rust",
     "topics": [],
     "createdAt": null,
@@ -22,7 +22,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 13223,
+      "starGrowth": 13227,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -93,7 +93,7 @@
     "name": "andrewyng/openworker",
     "url": "https://github.com/andrewyng/openworker",
     "description": "No description",
-    "stars": "22,219",
+    "stars": "22,221",
     "language": "Python",
     "topics": [],
     "createdAt": null,
@@ -112,7 +112,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 22219,
+      "starGrowth": 22221,
       "starGrowthRate": 0,
       "qualityScore": 4,
       "creative": []
@@ -190,7 +190,7 @@
     "name": "nvdriver/nvdriver-windows",
     "url": "https://github.com/nvdriver/nvdriver-windows",
     "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-    "stars": "935",
+    "stars": "936",
     "language": "Rust",
     "topics": [
       "driver",
@@ -203,7 +203,7 @@
       "windows"
     ],
     "createdAt": "2026-12-03T00:52:13Z",
-    "updatedAt": "2026-12-09T02:22:17Z",
+    "updatedAt": "2026-12-09T02:33:34Z",
     "sources": [
       {
         "type": "recent-search",
@@ -216,7 +216,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 935,
+      "starGrowth": 936,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -233,7 +233,7 @@
     "selectionReasons": [
       "创建约 6 天",
       "近 30 天首次发现",
-      "较上次记录增长 935 Star"
+      "较上次记录增长 936 Star"
     ],
     "rank": 5,
     "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr"
