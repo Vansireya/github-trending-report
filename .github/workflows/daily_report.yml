@@ -1,6 +1,13 @@
 name: 🌟 Daily GitHub Trending Report
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'reports/**'
+      - 'index.html'
+      - 'output/**'
   schedule:
     - cron: '0 0 * * *' # 每天北京时间早上 8 点运行
   workflow_dispatch:   # 允许你手动点击按钮测试
