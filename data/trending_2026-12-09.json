@@ -3,7 +3,7 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "13,795",
+    "stars": "13,805",
     "language": "Rust",
     "topics": [],
     "createdAt": null,
@@ -22,7 +22,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 13795,
+      "starGrowth": 13805,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -48,7 +48,7 @@
     "name": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "4,797",
+    "stars": "4,799",
     "language": "C++",
     "topics": [],
     "createdAt": null,
@@ -67,7 +67,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 4797,
+      "starGrowth": 4799,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -93,7 +93,7 @@
     "name": "helm/helm",
     "url": "https://github.com/helm/helm",
     "description": "The Kubernetes Package Manager",
-    "stars": "30,803",
+    "stars": "30,804",
     "language": "Go",
     "topics": [
       "chart",
@@ -114,7 +114,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 30803,
+      "starGrowth": 30804,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -131,7 +131,7 @@
     "selectionReasons": [
       "Daily Trending 第 2 名",
       "近 30 天首次发现",
-      "较上次记录增长 30803 Star"
+      "较上次记录增长 30804 Star"
     ],
     "rank": 3,
     "readmeExcerpt": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm Charts - Create reproducible builds of your Kubernetes applications - Intelligently manage your Kubernetes manifest files - Manage releases of Helm packages Helm in a Handbasket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your laptop, CI/CD, or wherever you want it to run. - Charts are Helm packages that contain at least two things: - A description of the package (`Chart.yaml`) - One or more templates, which contain Kubernetes manifest files - Charts can be stored on disk, or fetched from remote chart repositories (like Debian or RedHat packages) Helm Development and Stable Versions Helm v4 is the current stable release, developed on the `main` branch. Helm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026. Install Binary"
@@ -140,14 +140,14 @@
     "name": "RitOnchain/awesome-claude-trading",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "description": "Curated list of awesome Claude trading resources.",
-    "stars": "1,946",
+    "stars": "1,959",
     "language": "Python",
     "topics": [
       "algorithmic-trading",
       "claude"
     ],
     "createdAt": "2026-12-08T10:52:45Z",
-    "updatedAt": "2026-12-09T08:53:44Z",
+    "updatedAt": "2026-12-09T08:58:27Z",
     "sources": [
       {
         "type": "recent-search",
@@ -160,7 +160,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1946,
+      "starGrowth": 1959,
       "starGrowthRate": 0,
       "qualityScore": 19,
       "creative": []
@@ -177,7 +177,7 @@
     "selectionReasons": [
       "创建约 1 天",
       "近 30 天首次发现",
-      "较上次记录增长 1946 Star"
+      "较上次记录增长 1959 Star"
     ],
     "rank": 4,
     "readmeExcerpt": "**🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets -"
@@ -284,7 +284,7 @@
       "较上次记录增长 991 Star"
     ],
     "rank": 6,
-    "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust (`#![no_std]`), clean-room, open-source NVIDIA WDDM 3.3 kernel-mode driver (`nvdriver_wddm.sys`) for Windows — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Alpha Release (`v0.2.0` · WDDM 3.3 `20.0.16.2171`) — Installable & Live-Verified on RTX 5090** > `nvdriver_wddm.sys` is **installable today** via our one-click PowerShell installer (`tools/install_driver.ps1`) and is **live-verified on an NVIDIA GeForce RTX 5090 (`GB202`)** running CUDA 13.5 (`llama.cpp`), ONNX Runtime CUDA/cuDNN 9, DirectML/Windows ML (D3D12), Vulkan 1.4, OpenGL 4.6, hardware NVDEC (H.264/HEVC/AV1), **unlocked concurrent NVENC (10/10 sessions)**, and full `nvidia-smi` telemetry (`0 ERR!`). > > **Honest alpha caveats:** Full 3D gaming (D3D12 depth/stencil `ZCull`), bare-metal HDMI/DP monitor scanout, and non-`GB202` live Windows silicon bring-up are still in active development — see Known Limitations below. Quick Install Option A — Prebuilt Clean-Room Release (No WDK Required) 1. Download "
+    "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust (`#![no_std]`), clean-room, open-source NVIDIA WDDM 3.3 kernel-mode driver (`nvdriver_wddm.sys`) for Windows — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Alpha Release (`v0.2.0` · WDDM 3.3 `20.0.16.2171`) — Installable (`.msi`) & Live-Verified on RTX 5090** > `nvdriver_wddm.sys` is **installable today** via our standard Windows Installer (**`.msi`**) or PowerShell installer (`tools/install_driver.ps1`) and is **live-verified on an NVIDIA GeForce RTX 5090 (`GB202`)** running CUDA 13.5 (`llama.cpp`), ONNX Runtime CUDA/cuDNN 9, DirectML/Windows ML (D3D12), Vulkan 1.4, OpenGL 4.6, hardware NVDEC (H.264/HEVC/AV1), **unlocked concurrent NVENC (10/10 sessions)**, and full `nvidia-smi` telemetry (`0 ERR!`). > > **Honest alpha caveats:** Full 3D gaming (D3D12 depth/stencil `ZCull`), bare-metal HDMI/DP monitor scanout, and non-`GB202` live Windows silicon bring-up are still in active development — see Known Limitations below. Quick Install Option A — Windows Installe"
   },
   {
     "name": "Wangdev0/ebti",
@@ -344,11 +344,11 @@
     "name": "QwinkleTee/fastsh",
     "url": "https://github.com/QwinkleTee/fastsh",
     "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "stars": "1,035",
+    "stars": "1,042",
     "language": "Rust",
     "topics": [],
     "createdAt": "2026-12-06T10:15:16Z",
-    "updatedAt": "2026-12-09T08:53:50Z",
+    "updatedAt": "2026-12-09T08:58:14Z",
     "sources": [
       {
         "type": "recent-search",
@@ -361,7 +361,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1035,
+      "starGrowth": 1042,
       "starGrowthRate": 0,
       "qualityScore": 15,
       "creative": [
@@ -379,7 +379,7 @@
     "selectionScore": 59,
     "selectionReasons": [
       "近 30 天首次发现",
-      "较上次记录增长 1035 Star",
+      "较上次记录增长 1042 Star",
       "创作工具"
     ],
     "rank": 8,
