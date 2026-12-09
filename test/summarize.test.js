@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 
 const {
   parseAIReportContent,
+  generateDailyReport,
   validateAndNormalizeReport,
   getSummaryLengthRange,
   countDisplayCharacters,
@@ -23,6 +24,38 @@ const repositories = [{
 test('parses JSON wrapped in a model code fence', () => {
   const parsed = parseAIReportContent('```json\n{"projects":[]}\n```');
   assert.deepEqual(parsed, { projects: [] });
+});
+
+test('retries the model when homepage copy does not fit its card', async () => {
+  let calls = 0;
+  const openai = {
+    chat: {
+      completions: {
+        create: async () => {
+          calls++;
+          const summary = calls === 1 ? '太'.repeat(56) : '好'.repeat(30);
+          return {
+            choices: [{
+              finish_reason: 'stop',
+              message: {
+                content: JSON.stringify({
+                  title: '测试日报',
+                  opening: '测试导语。',
+                  score: 70,
+                  projects: [{ name: 'owner/repo', summary }],
+                  closing: '测试结论。'
+                })
+              }
+            }]
+          };
+        }
+      }
+    }
+  };
+  const report = await generateDailyReport(openai, [{ ...repositories[0], rank: 2, section: 'hot' }]);
+
+  assert.equal(calls, 2);
+  assert.equal(report.projects[0].summary.length, 30);
 });
 
 test('uses section-specific homepage summary lengths', () => {

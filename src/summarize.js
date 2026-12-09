@@ -99,37 +99,39 @@ async function generateDailyReport(openai, trendingData) {
 ${JSON.stringify(trendingData, null, 2)}`;
 
   try {
-    const response = await withRetry(() => openai.chat.completions.create({
-      model: process.env.OPENAI_MODEL || "gpt-3.5-turbo",
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: userPrompt }
-      ],
-      temperature: 0.35,
-      max_tokens: 8000
-    }), {
+    return await withRetry(async () => {
+      const response = await openai.chat.completions.create({
+        model: process.env.OPENAI_MODEL || 'gpt-3.5-turbo',
+        messages: [
+          { role: 'system', content: systemPrompt },
+          { role: 'user', content: userPrompt }
+        ],
+        temperature: 0.35,
+        max_tokens: 8000
+      });
+
+      const choice = response.choices && response.choices[0];
+      if (!choice) {
+        throw new Error('AI 未返回可用的日报结果');
+      }
+
+      if (choice.finish_reason === 'length') {
+        throw new Error('AI 返回内容被截断，请提高 max_tokens 或缩短提示词');
+      }
+
+      const content = choice.message && choice.message.content;
+      if (!content || !content.trim()) {
+        throw new Error('AI 返回了空日报内容');
+      }
+
+      const report = validateAndNormalizeReport(parseAIReportContent(content), trendingData);
+      validateCardCopyLengths(report.projects);
+      return validateDailyReport(report);
+    }, {
       attempts: 3,
       baseDelay: 1000,
-      onRetry: (error, attempt) => console.warn(`AI 请求重试 ${attempt}/3:`, error.message)
+      onRetry: (error, attempt) => console.warn(`AI 生成重试 ${attempt}/3:`, error.message)
     });
-
-    const choice = response.choices && response.choices[0];
-    if (!choice) {
-      throw new Error('AI 未返回可用的日报结果');
-    }
-
-    if (choice.finish_reason === 'length') {
-      throw new Error('AI 返回内容被截断，请提高 max_tokens 或缩短提示词');
-    }
-
-    const content = choice.message && choice.message.content;
-    if (!content || !content.trim()) {
-      throw new Error('AI 返回了空日报内容');
-    }
-
-    const report = validateAndNormalizeReport(parseAIReportContent(content), trendingData);
-    validateCardCopyLengths(report.projects);
-    return validateDailyReport(report);
   } catch (error) {
     console.error('调用 OpenAI API 时发生错误:', error.message);
     if (error.status === 400 || error.status === 404) {
