@@ -3,7 +3,7 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "13,767",
+    "stars": "13,795",
     "language": "Rust",
     "topics": [],
     "createdAt": null,
@@ -22,7 +22,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 13767,
+      "starGrowth": 13795,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -48,7 +48,7 @@
     "name": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "4,785",
+    "stars": "4,797",
     "language": "C++",
     "topics": [],
     "createdAt": null,
@@ -67,7 +67,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 4785,
+      "starGrowth": 4797,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -93,7 +93,7 @@
     "name": "helm/helm",
     "url": "https://github.com/helm/helm",
     "description": "The Kubernetes Package Manager",
-    "stars": "30,800",
+    "stars": "30,803",
     "language": "Go",
     "topics": [
       "chart",
@@ -114,7 +114,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 30800,
+      "starGrowth": 30803,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -131,7 +131,7 @@
     "selectionReasons": [
       "Daily Trending 第 2 名",
       "近 30 天首次发现",
-      "较上次记录增长 30800 Star"
+      "较上次记录增长 30803 Star"
     ],
     "rank": 3,
     "readmeExcerpt": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm Charts - Create reproducible builds of your Kubernetes applications - Intelligently manage your Kubernetes manifest files - Manage releases of Helm packages Helm in a Handbasket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your laptop, CI/CD, or wherever you want it to run. - Charts are Helm packages that contain at least two things: - A description of the package (`Chart.yaml`) - One or more templates, which contain Kubernetes manifest files - Charts can be stored on disk, or fetched from remote chart repositories (like Debian or RedHat packages) Helm Development and Stable Versions Helm v4 is the current stable release, developed on the `main` branch. Helm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026. Install Binary"
@@ -140,18 +140,18 @@
     "name": "RitOnchain/awesome-claude-trading",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "description": "Curated list of awesome Claude trading resources.",
-    "stars": "1,884",
+    "stars": "1,946",
     "language": "Python",
     "topics": [
       "algorithmic-trading",
       "claude"
     ],
     "createdAt": "2026-12-08T10:52:45Z",
-    "updatedAt": "2026-12-09T08:32:21Z",
+    "updatedAt": "2026-12-09T08:53:44Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 2
+        "rank": 1
       }
     ],
     "signals": {
@@ -160,7 +160,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1884,
+      "starGrowth": 1946,
       "starGrowthRate": 0,
       "qualityScore": 19,
       "creative": []
@@ -177,7 +177,7 @@
     "selectionReasons": [
       "创建约 1 天",
       "近 30 天首次发现",
-      "较上次记录增长 1884 Star"
+      "较上次记录增长 1946 Star"
     ],
     "rank": 4,
     "readmeExcerpt": "**🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets -"
@@ -186,7 +186,7 @@
     "name": "atomsprout/vphone-windows",
     "url": "https://github.com/atomsprout/vphone-windows",
     "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "stars": "1,391",
+    "stars": "1,402",
     "language": "PowerShell",
     "topics": [
       "arm64",
@@ -199,11 +199,11 @@
       "tcg"
     ],
     "createdAt": "2026-12-06T02:37:02Z",
-    "updatedAt": "2026-12-09T08:28:03Z",
+    "updatedAt": "2026-12-09T08:48:37Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 13
+        "rank": 12
       }
     ],
     "signals": {
@@ -212,7 +212,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1391,
+      "starGrowth": 1402,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -229,61 +229,68 @@
     "selectionReasons": [
       "创建约 3 天",
       "近 30 天首次发现",
-      "较上次记录增长 1391 Star"
+      "较上次记录增长 1402 Star"
     ],
     "rank": 5,
     "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.7, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b"
   },
   {
-    "name": "QwinkleTee/fastsh",
-    "url": "https://github.com/QwinkleTee/fastsh",
-    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "stars": "1,009",
+    "name": "nvdriver/nvdriver-windows",
+    "url": "https://github.com/nvdriver/nvdriver-windows",
+    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "stars": "991",
     "language": "Rust",
-    "topics": [],
-    "createdAt": "2026-12-06T10:15:16Z",
-    "updatedAt": "2026-12-09T08:31:42Z",
+    "topics": [
+      "driver",
+      "gpu",
+      "no-std",
+      "nvdriver",
+      "open-source",
+      "rust",
+      "wddm",
+      "windows"
+    ],
+    "createdAt": "2026-12-03T00:52:13Z",
+    "updatedAt": "2026-12-09T08:53:49Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 27
+        "rank": 30
       }
     ],
     "signals": {
-      "ageDays": 3,
+      "ageDays": 6,
       "isRecent": true,
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1009,
+      "starGrowth": 991,
       "starGrowthRate": 0,
-      "qualityScore": 15,
-      "creative": [
-        "创作工具"
-      ]
+      "qualityScore": 21,
+      "creative": []
     },
-    "family": "infrastructure",
+    "family": "frontend",
     "scores": {
       "hot": 15,
-      "new": 75,
-      "discovery": 59
+      "new": 76,
+      "discovery": 56
     },
     "section": "new",
     "sectionLabel": "新来的",
-    "selectionScore": 75,
+    "selectionScore": 76,
     "selectionReasons": [
-      "创建约 3 天",
+      "创建约 6 天",
       "近 30 天首次发现",
-      "较上次记录增长 1009 Star"
+      "较上次记录增长 991 Star"
     ],
     "rank": 6,
-    "readmeExcerpt": "fastsh **Run AI coding agents on Windows at Linux speed — in one standalone `.exe`.** Why AI Agents Are Slow on Windows AI coding agents are significantly slower on Windows than on Linux for two direct technical reasons: 1. **Every command starts a new shell process.** Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add **~150 ms+** of delay before any command executes, repeated for every single command. 2. **Agents keep waiting after a command finishes.** Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (`25–60 s`). How `fastsh` Fixes These Problems Instead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: **`fastsh`**. Because `fastsh` stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating `25–60 s` pipe-hang stalls and seconds of repeated"
+    "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust (`#![no_std]`), clean-room, open-source NVIDIA WDDM 3.3 kernel-mode driver (`nvdriver_wddm.sys`) for Windows — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Alpha Release (`v0.2.0` · WDDM 3.3 `20.0.16.2171`) — Installable & Live-Verified on RTX 5090** > `nvdriver_wddm.sys` is **installable today** via our one-click PowerShell installer (`tools/install_driver.ps1`) and is **live-verified on an NVIDIA GeForce RTX 5090 (`GB202`)** running CUDA 13.5 (`llama.cpp`), ONNX Runtime CUDA/cuDNN 9, DirectML/Windows ML (D3D12), Vulkan 1.4, OpenGL 4.6, hardware NVDEC (H.264/HEVC/AV1), **unlocked concurrent NVENC (10/10 sessions)**, and full `nvidia-smi` telemetry (`0 ERR!`). > > **Honest alpha caveats:** Full 3D gaming (D3D12 depth/stencil `ZCull`), bare-metal HDMI/DP monitor scanout, and non-`GB202` live Windows silicon bring-up are still in active development — see Known Limitations below. Quick Install Option A — Prebuilt Clean-Room Release (No WDK Required) 1. Download "
   },
   {
     "name": "Wangdev0/ebti",
     "url": "https://github.com/Wangdev0/ebti",
     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-    "stars": "1,154",
+    "stars": "1,153",
     "language": "TypeScript",
     "topics": [
       "blockchain",
@@ -296,7 +303,7 @@
       "solana"
     ],
     "createdAt": "2026-11-30T16:12:36Z",
-    "updatedAt": "2026-12-09T04:11:07Z",
+    "updatedAt": "2026-12-09T08:32:40Z",
     "sources": [
       {
         "type": "recent-search",
@@ -309,7 +316,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1154,
+      "starGrowth": 1153,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": [
@@ -327,57 +334,55 @@
     "selectionScore": 65,
     "selectionReasons": [
       "近 30 天首次发现",
-      "较上次记录增长 1154 Star",
+      "较上次记录增长 1153 Star",
       "轻量工具"
     ],
     "rank": 7,
     "readmeExcerpt": "Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. Try it Node 22 or newer. The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. What the demo says SOL is shown in SOL, not lamports. USDC is shown in USDC. ETH is shown in ETH. A stock with no decimals stays as the number in the file. Set `decimals` on the asset when you know them. The record underneath The sentence comes from one JSON record. `id` is a hash of that record. The sample below is the first Solana swap. | Field | In the sentence | | `account` | Who | | `action` | swapped, bought, sold, minted, moved, listed | | `a"
   },
   {
-    "name": "zhojyu/nedo",
-    "url": "https://github.com/zhojyu/nedo",
-    "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-    "stars": "1,573",
-    "language": "Python",
-    "topics": [
-      "neural-network",
-      "optimization",
-      "simulation",
-      "solver"
-    ],
-    "createdAt": "2026-11-27T10:40:59Z",
-    "updatedAt": "2026-12-09T08:29:47Z",
+    "name": "QwinkleTee/fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "stars": "1,035",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": "2026-12-06T10:15:16Z",
+    "updatedAt": "2026-12-09T08:53:50Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 5
+        "rank": 27
       }
     ],
     "signals": {
-      "ageDays": 12,
+      "ageDays": 3,
       "isRecent": true,
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1573,
+      "starGrowth": 1035,
       "starGrowthRate": 0,
-      "qualityScore": 21,
-      "creative": []
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
     },
-    "family": "other",
+    "family": "infrastructure",
     "scores": {
-      "hot": 16,
-      "new": 67,
-      "discovery": 56
+      "hot": 15,
+      "new": 75,
+      "discovery": 59
     },
     "section": "discovery",
     "sectionLabel": "私心推荐",
-    "selectionScore": 56,
+    "selectionScore": 59,
     "selectionReasons": [
       "近 30 天首次发现",
-      "较上次记录增长 1573 Star"
+      "较上次记录增长 1035 Star",
+      "创作工具"
     ],
     "rank": 8,
-    "readmeExcerpt": "Neural Deformable Optimizer Jingyu Zhou\\*, Chenyang Zhou\\*, Junjie Cao†, Miles Macklin, Anka He Chen† \\* Equal contribution † Corresponding authors Project Page | Paper | X (Twitter) | Video (YouTube) | Video (BiliBili) This repository provides a standalone implementation of Neural Deformable Optimizer (NeDO). We are also actively integrating NeDO into Newton as `SolverNeDO`, expanding the \"D\" from *Deformable* to *Dynamics* with experimental support for rigid bodies, articulations, and more. See PR #8. - **2026-12-08** We released the training code. - **2026-12-06** We released the simplified implementation and posted about it on X (Twitter). - **2026-12-04** We released the paper and video. Installation Tested Environment: Linux with an NVIDIA GPU (CUDA 12). Optional dependencies for rendering videos: Inference Pretrained Checkpoint The pretrained checkpoint (`checkpoints/2026-12-05.pt`) was trained fully self-supervised for 500,000 steps on 15 single-layer garments and 56 human motion sequences, taking ~~98 minutes~~ **48 minutes and 47 seconds** on a single NVIDIA RTX 4090. Additional checkpoints will be released in the future. Examples Download nedo-examples.zip and unpack it "
+    "readmeExcerpt": "fastsh **Run AI coding agents on Windows at Linux speed — in one standalone `.exe`.** Why AI Agents Are Slow on Windows AI coding agents are significantly slower on Windows than on Linux for two direct technical reasons: 1. **Every command starts a new shell process.** Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add **~150 ms+** of delay before any command executes, repeated for every single command. 2. **Agents keep waiting after a command finishes.** Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (`25–60 s`). How `fastsh` Fixes These Problems Instead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: **`fastsh`**. Because `fastsh` stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating `25–60 s` pipe-hang stalls and seconds of repeated"
   }
 ]
