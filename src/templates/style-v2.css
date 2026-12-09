@@ -121,7 +121,8 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .felt-board::before { inset: -10px; border: 0; box-shadow: inset 0 0 8px rgba(75,50,30,.5); }
 .board-topline { height: 66px; margin: 0 8px 18px; }
 .date-note, .project-card, .pocket-slip, .reading-sheet, .library-preview, .library-item { background-image: linear-gradient(rgba(255,255,255,.1), rgba(245,225,196,.04)), url("assets/paper.jpg"); background-size: auto, 430px 430px; }
-.date-note { min-width: min(650px, 48vw); padding: 12px 64px 12px 54px; }
+.date-note { min-width: min(650px, 48vw); padding: 12px 64px 12px 26px; }
+.date-pin { display: none; }
 .date-note time { font-size: clamp(25px, 2vw, 34px); }
 .daily-thread { max-width: 255px; margin-left: 30px; overflow: hidden; color: #795c50; font-size: 12px; font-weight: 700; text-overflow: clip; white-space: nowrap; }
 .board-layout { height: calc(100% - 84px); grid-template-columns: minmax(0,1fr) 270px; gap: 25px; }
@@ -145,8 +146,8 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .random-history-button { padding: 17px 15px; }
 .favorites-pocket { min-height: 0; height: 270px; }
 .pocket-front, .library-drawer { background-color: #b8ccd3; background-image: linear-gradient(rgba(255,255,255,.1), rgba(72,99,108,.08)), url("assets/fabric-blue.jpg"); background-size: auto, 450px 450px; }
-.pocket-slips { top: 0; left: 15px; right: 15px; transition: transform .32s ease .08s, left .32s ease .08s, right .32s ease .08s; }
-.pocket-slip { min-height: 48px; padding: 8px 13px 16px; }
+.pocket-slips { top: 20px; left: 15px; right: 15px; transition: left .32s ease .08s, right .32s ease .08s; }
+.pocket-slip { min-height: 48px; margin-bottom: -18px; padding: 8px 13px 16px; }
 .pocket-slip:nth-child(4) { margin-left: 3px; background: var(--blue); }
 .pocket-slip:nth-child(4n+1) { background-color: var(--paper); }
 .pocket-slip:nth-child(4n+2) { background-color: var(--butter); }
@@ -155,7 +156,7 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .pocket-slip:nth-child(n+4) { visibility: hidden; opacity: 0; transform: translateY(8px); }
 .pocket-slip:nth-child(n+6) { display: none; }
 .favorites-pocket { width: 100%; height: 270px; margin-inline: 0; }
-.favorites-pocket:hover .pocket-slips, .favorites-pocket:focus-visible .pocket-slips { z-index: 4; left: 6px; right: 6px; transform: translateY(-52px); transition-delay: .22s; }
+.favorites-pocket:hover .pocket-slips, .favorites-pocket:focus-visible .pocket-slips { z-index: 4; left: 6px; right: 6px; transform: none; transition-delay: .22s; }
 .favorites-pocket:hover .pocket-slip:nth-child(-n+5), .favorites-pocket:focus-visible .pocket-slip:nth-child(-n+5) { visibility: visible; opacity: 1; transform: none; transition: opacity .18s ease .22s, transform .24s ease .22s; }
 .pocket-front { inset: 170px 0 0; align-items: center; justify-content: center; gap: 10px; padding: 24px 16px; }
 .pocket-front strong { flex: none; }
@@ -192,7 +193,7 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
   min-width: 0;
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  gap: 3px;
 }
 .project-section {
   position: relative;
@@ -200,7 +201,7 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
   height: 100%;
   min-width: 0;
   min-height: 0;
-  padding: 10px;
+  padding: 5px;
   overflow: visible;
   background: rgba(255, 250, 242, .1);
   border: 1px dashed rgba(107, 83, 61, .1);
@@ -210,10 +211,10 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
 .project-section--row-1 { background-color: rgba(246, 237, 207, .14); }
 .project-section--row-2 { background-color: rgba(223, 232, 215, .16); }
 .project-section--row-3 { background-color: rgba(220, 233, 239, .18); }
-.project-section-grid { display: grid; height: 100%; min-width: 0; min-height: 0; gap: 13px; }
+.project-section-grid { display: grid; height: 100%; min-width: 0; min-height: 0; gap: 7px; }
 .project-section--row-1 .project-section-grid, .project-section--row-2 .project-section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .project-section--row-3 .project-section-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.project-section .project-card { display: grid; width: auto; height: calc(100% - 12px); min-height: 0; margin: 6px 4px; padding: 14px 16px; grid-template-rows: auto minmax(0, 1fr); overflow: visible; transform-origin: center; }
+.project-section .project-card { display: grid; width: auto; height: calc(100% - 4px); min-height: 0; margin: 2px 1px; padding: 14px 16px; grid-template-rows: auto minmax(0, 1fr); overflow: visible; transform-origin: center; }
 .project-section .project-card { background-blend-mode: normal, normal; }
 .project-section .project-card { grid-column: auto; grid-row: auto; }
 .project-section .project-card--compact { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
@@ -260,7 +261,7 @@ body { height: 100dvh; overflow: hidden; background: #f5ede2; }
   .board-shell { padding: 0; }
   .felt-board { min-height: 100dvh; padding: 24px 14px 80px; border-width: 8px; }
   .board-topline { margin: 0 2px 18px; gap: 12px; }
-  .date-note { width: 100%; min-width: 0; padding: 12px 34px 12px 42px; }
+  .date-note { width: 100%; min-width: 0; padding: 12px 34px 12px 20px; }
   .date-note time { font-size: 20px; }
   .daily-thread, .felt-daisy { display: none; }
   .board-controls { width: 100%; justify-content: flex-end; }
