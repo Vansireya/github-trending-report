@@ -158,7 +158,17 @@ function fitSummaryToCard(summary, repository) {
   const range = getSummaryLengthRange(repository);
   if (!range || countDisplayCharacters(text) <= range.max) return text;
   const compact = Array.from(text.replace(/\s/g, '')).slice(0, range.max - 1).join('');
-  return `${compact.replace(/[，、；：,;:。！？!?]+$/, '')}。`;
+  const punctuationIndex = Math.max(
+    compact.lastIndexOf('，'),
+    compact.lastIndexOf('；'),
+    compact.lastIndexOf('。'),
+    compact.lastIndexOf('！'),
+    compact.lastIndexOf('？')
+  );
+  const ending = punctuationIndex >= Math.floor(range.min * .6)
+    ? compact.slice(0, punctuationIndex)
+    : compact.replace(/[，、；：,;:。！？!?]+$/, '');
+  return `${ending}。`;
 }
 
 function validateCardCopyLengths(projects) {

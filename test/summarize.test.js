@@ -71,6 +71,10 @@ test('uses section-specific homepage summary lengths', () => {
 test('rejects homepage summaries that cannot fit their assigned card', () => {
   assert.doesNotThrow(() => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]));
   assert.equal(fitSummaryToCard('长'.repeat(56), { section: 'hot', rank: 2 }).length, 36);
+  assert.equal(
+    fitSummaryToCard('专为显卡写的本地推理引擎，显存装不下的部分会自动挪到内存，还能继续处理更多任务。', { section: 'hot', rank: 2 }),
+    '专为显卡写的本地推理引擎，显存装不下的部分会自动挪到内存。'
+  );
   assert.doesNotThrow(() => validateCardCopyLengths([{
     name: 'owner/repo',
     section: 'new',
