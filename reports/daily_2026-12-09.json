@@ -1,13 +1,13 @@
 {
   "title": "本地推理引擎扎堆，Windows 底层实验冒头",
-  "opening": "今天热榜被本地跑大模型的项目占了两席：Magnitude 把模型拆到显卡、内存和硬盘上跑，Basalt 则专门压榨英伟达新架构。新项目里，把完整 iOS 塞进 Windows 窗口的 vphone 和用 Rust 重写英伟达驱动的尝试，更像是在啃硬骨头。",
+  "opening": "今天最显眼的是两个本地推理引擎同时上榜：Magnitude 把模型拆到 GPU、内存和硬盘上跑，Basalt 则专门压榨 NVIDIA 新显卡。另一边，几个刚出生几天的 Windows 底层项目——虚拟 iPhone、Rust 写的显卡驱动——虽然还很早期，但方向够野。",
   "score": 71,
   "projects": [
     {
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": "13,227",
+      "stars": "13,264",
       "language": "Rust",
       "topics": [],
       "createdAt": null,
@@ -26,7 +26,7 @@
         "sourceCount": 2,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 13227,
+        "starGrowth": 13264,
         "starGrowthRate": 0,
         "qualityScore": 12,
         "creative": []
@@ -47,18 +47,18 @@
       ],
       "rank": 1,
       "readmeExcerpt": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: - **macOS:** Apple silicon · Intel - **Windows:** x64 - **Linux x64:** .deb · .rpm · .pkg.tar.zst - **Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. Why Magnitude? - **Use your whole machine:** streams experts from RAM and SSD, not just your GPU - **Tuned to your chip:** compiles and optimizes kernels per model on your exact hardware - **Works out of the box:** configures itself for your machine, no flags or manual tuning - **Built for concurrent agents:** flexing KV memory and shared prefix caches - **Works with your agent:** one click connects Pi, OpenCode, Hermes, Codex, and more - **Free, private, open source:** no token ",
-      "summary": "把大模型拆到显卡、内存和硬盘上一起跑，让普通 Mac 和 PC 也能带得动，装完就能接上你常用的 AI 助手。",
-      "problem": "一个本地推理引擎，显存放不下的部分会流到内存和固态硬盘，并按你的芯片编译优化。自带安装包，支持苹果、英伟达、AMD、英特尔或纯 CPU。",
-      "explanation": "一个本地推理引擎，显存放不下的部分会流到内存和固态硬盘，并按你的芯片编译优化。自带安装包，支持苹果、英伟达、AMD、英特尔或纯 CPU。",
-      "example": "手头只有一台内存 16G 的 MacBook，想本地跑个开源模型写代码，不用再纠结显存够不够，装上就能用。",
-      "why": "它把“显存不够”这个最劝退的门槛拆开了，还顺手兼容多个现成 AI 客户端，降低了本地跑模型的实际操作成本。",
-      "caveat": "是可用成品，但模型越大越依赖硬盘速度，实际体验会因机器差异明显，别指望和老老实实放显存里一样快。"
+      "summary": "把大模型拆开塞进显卡、内存和硬盘，让普通 Mac 和 PC 也能跑，不用为显存不够发愁。",
+      "problem": "一个本地推理引擎，把模型的不同部分分别放在显卡、内存和固态硬盘里，按你的芯片自动编译优化。装好后能一键接到 Pi、Codex 等常用智能体上，也支持多个智能体同时跑。",
+      "explanation": "一个本地推理引擎，把模型的不同部分分别放在显卡、内存和固态硬盘里，按你的芯片自动编译优化。装好后能一键接到 Pi、Codex 等常用智能体上，也支持多个智能体同时跑。",
+      "example": "手头只有一台内存 16G 的 MacBook，想本地跑个开源模型写代码，不用再纠结显存够不够，装完直接用。",
+      "why": "它把“显存不够就跑不动”这个老门槛拆开了，而且覆盖 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，适配面比多数同类项目宽。",
+      "caveat": "是能用的成品，但模型拆到硬盘后速度会受影响；README 没给具体性能数字，实际体验得自己试。"
     },
     {
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": "4,631",
+      "stars": "4,642",
       "language": "C++",
       "topics": [],
       "createdAt": null,
@@ -77,7 +77,7 @@
         "sourceCount": 2,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 4631,
+        "starGrowth": 4642,
         "starGrowthRate": 0,
         "qualityScore": 12,
         "creative": []
@@ -98,18 +98,18 @@
       ],
       "rank": 2,
       "readmeExcerpt": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. **Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms). - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64). - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64). - CUDA 13. - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not",
-      "summary": "专为英伟达新显卡架构调优的本地模型运行器，显存装不下的部分挪到内存。",
-      "problem": "一个 C++ 写的本地推理引擎，面向 Blackwell 架构显卡，支持 Linux、Windows 和 DGX Spark 等设备，显存放不下的专家层会放到系统内存。",
-      "explanation": "一个 C++ 写的本地推理引擎，面向 Blackwell 架构显卡，支持 Linux、Windows 和 DGX Spark 等设备，显存放不下的专家层会放到系统内存。",
-      "example": "刚买了 RTX 50 系显卡的玩家，想本地跑 Qwen 或 DeepSeek 这类模型，又不想自己折腾编译参数。",
-      "why": "它把优化目标压到很新的硬件上，还主动在 README 里求借显卡测试，说明这类新架构的本地适配仍是稀缺活。",
-      "caveat": "实验性较强，硬性要求 CUDA 13 和新架构显卡，README 明确在找测试算力，普通老机器基本无缘。"
+      "summary": "专为NVIDIA新显卡调优的本地推理引擎。",
+      "problem": "面向 Blackwell 架构显卡的本地大模型推理引擎，显存放不下的专家层会放到系统内存，也能加更多显卡。服务端同时说 OpenAI 和 Anthropic 两种接口，现有工具能直接接。",
+      "explanation": "面向 Blackwell 架构显卡的本地大模型推理引擎，显存放不下的专家层会放到系统内存，也能加更多显卡。服务端同时说 OpenAI 和 Anthropic 两种接口，现有工具能直接接。",
+      "example": "刚买了 RTX 50 系显卡，想本地跑 Qwen 或 DeepSeek 这类模型，又不想自己折腾显存分配，可以直接用它起服务。",
+      "why": "它押注的是最新一代显卡，还把 DGX Spark 和 Arm 笔记本算进去，说明作者在认真跟进新硬件，而不是只做通用方案。",
+      "caveat": "门槛很硬：必须 Blackwell 显卡加 CUDA 13，老显卡完全用不了；项目还在找测试机器，成熟度有限。"
     },
     {
       "name": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": "No description",
-      "stars": "22,221",
+      "stars": "22,231",
       "language": "Python",
       "topics": [],
       "createdAt": null,
@@ -128,7 +128,7 @@
         "sourceCount": 2,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 22221,
+        "starGrowth": 22231,
         "starGrowthRate": 0,
         "qualityScore": 4,
         "creative": []
@@ -157,10 +157,62 @@
       "caveat": ""
     },
     {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": "968",
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "createdAt": "2026-12-08T10:52:45Z",
+      "updatedAt": "2026-12-09T02:55:18Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 29
+        }
+      ],
+      "signals": {
+        "ageDays": 1,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 968,
+        "starGrowthRate": 0,
+        "qualityScore": 19,
+        "creative": []
+      },
+      "family": "learning",
+      "scores": {
+        "hot": 15,
+        "new": 82,
+        "discovery": 54
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 82,
+      "selectionReasons": [
+        "创建约 1 天",
+        "近 30 天首次发现",
+        "较上次记录增长 968 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "**🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets -",
+      "summary": "一份把量化交易从入门到回测串起来的免费课程，每页都配好Claude随时问。",
+      "problem": "仓库里是一套七阶段学习地图加 30 天计划，整理了 44 个来自论文的交易策略，每个都讲清思路、规则和失效场景，还附 13 个能离线跑的 Python 回测。",
+      "explanation": "仓库里是一套七阶段学习地图加 30 天计划，整理了 44 个来自论文的交易策略，每个都讲清思路、规则和失效场景，还附 13 个能离线跑的 Python 回测。",
+      "example": "完全不懂量化，想用一个月摸清夏普比率、回测陷阱这些概念，照着学习地图一页页看，遇到不懂的直接问旁边的 Claude。",
+      "why": "它把“策略原文、可运行回测、AI 辅助”放在同一个仓库里，比单纯堆链接的 awesome 列表多走了一步。",
+      "caveat": "是学习资料不是交易系统，回测跑通不等于能赚钱；创建才一天，内容完整度还没经过时间检验。"
+    },
+    {
       "name": "atomsprout/vphone-windows",
       "url": "https://github.com/atomsprout/vphone-windows",
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "stars": "1,300",
+      "stars": "1,306",
       "language": "PowerShell",
       "topics": [
         "arm64",
@@ -173,7 +225,7 @@
         "tcg"
       ],
       "createdAt": "2026-12-06T02:37:02Z",
-      "updatedAt": "2026-12-09T02:24:22Z",
+      "updatedAt": "2026-12-09T02:51:46Z",
       "sources": [
         {
           "type": "recent-search",
@@ -186,7 +238,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 1300,
+        "starGrowth": 1306,
         "starGrowthRate": 0,
         "qualityScore": 21,
         "creative": []
@@ -203,22 +255,22 @@
       "selectionReasons": [
         "创建约 3 天",
         "近 30 天首次发现",
-        "较上次记录增长 1300 Star"
+        "较上次记录增长 1306 Star"
       ],
-      "rank": 4,
+      "rank": 5,
       "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.6, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b",
-      "summary": "在Windows上开一个窗口，跑起一整台虚拟iPhone，画面由本机显卡渲染。",
-      "problem": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，用 QEMU 翻译指令、再把苹果图形接口转到 Vulkan，最终以普通窗口形式显示。",
-      "explanation": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，用 QEMU 翻译指令、再把苹果图形接口转到 Vulkan，最终以普通窗口形式显示。",
-      "example": "想在电脑上同时看 iPhone 16 和折叠屏两种界面长什么样，又不想买真机。",
-      "why": "把 iOS 当普通桌面窗口跑，思路本身就少见；作者也坦白只在一台机器上验证过，属于可行性证明而非成品。",
-      "caveat": "0.5.6 早期版本，手机镜像还得自己做，速度不快且测试时间很短，别当日常工具用。"
+      "summary": "在Windows上开一个窗口跑完整iOS，手机画面由显卡渲染。",
+      "problem": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，CPU 用 QEMU 翻译指令，图形走 Metal 转 Vulkan 再到 Windows 显卡驱动，全程不依赖 WSL 或 Linux 虚拟机。",
+      "explanation": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，CPU 用 QEMU 翻译指令，图形走 Metal 转 Vulkan 再到 Windows 显卡驱动，全程不依赖 WSL 或 Linux 虚拟机。",
+      "example": "想在电脑上同时看 iPhone 16 和折叠屏两种尺寸的 iOS 界面，开两个窗口就行，不用摆一堆真机。",
+      "why": "把苹果图形栈一路翻译到 Windows 显卡上，这个链路本身就有意思，而且作者明确说只是可行性验证，姿态诚实。",
+      "caveat": "0.5.6 早期版本，只在一台机器上测过，速度不快，手机镜像还得自己制作，离日常使用很远。"
     },
     {
       "name": "nvdriver/nvdriver-windows",
       "url": "https://github.com/nvdriver/nvdriver-windows",
       "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-      "stars": "936",
+      "stars": "940",
       "language": "Rust",
       "topics": [
         "driver",
@@ -231,11 +283,11 @@
         "windows"
       ],
       "createdAt": "2026-12-03T00:52:13Z",
-      "updatedAt": "2026-12-09T02:33:34Z",
+      "updatedAt": "2026-12-09T02:55:24Z",
       "sources": [
         {
           "type": "recent-search",
-          "rank": 29
+          "rank": 30
         }
       ],
       "signals": {
@@ -244,7 +296,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 936,
+        "starGrowth": 940,
         "starGrowthRate": 0,
         "qualityScore": 21,
         "creative": []
@@ -261,72 +313,16 @@
       "selectionReasons": [
         "创建约 6 天",
         "近 30 天首次发现",
-        "较上次记录增长 936 Star"
-      ],
-      "rank": 5,
-      "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr",
-      "summary": "想用纯Rust从零写一个开源的英伟达Windows驱动，覆盖桌面、游戏和CUDA。",
-      "problem": "基于 Linux 版同项目的硬件研究，目标是做出不依赖官方闭源驱动的 Windows 显卡驱动，走微软显示驱动模型。",
-      "explanation": "基于 Linux 版同项目的硬件研究，目标是做出不依赖官方闭源驱动的 Windows 显卡驱动，走微软显示驱动模型。",
-      "example": "对显卡驱动底层好奇的开发者，想看看一个完全开源、不用官方代码的驱动架构该怎么搭。",
-      "why": "Linux 版已证明纯 Rust 内核驱动能跑通真实硬件，这个 Windows 分支把同一思路搬到更封闭的平台上，值得盯进展。",
-      "caveat": "明确处于早期架构与规划阶段，尚不可安装，离日常桌面、游戏或 CUDA 使用还很远。"
-    },
-    {
-      "name": "Futureppo/fuck_baidunetdisk",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "description": "去你妈的限速，百度网盘不限速下载！",
-      "stars": "1,486",
-      "language": "Go",
-      "topics": [
-        "baidu",
-        "baidu-api",
-        "baidu-netdisk",
-        "baidu-pan",
-        "baidunetdisk",
-        "baidupan"
-      ],
-      "createdAt": "2026-11-30T11:52:19Z",
-      "updatedAt": "2026-12-09T02:24:28Z",
-      "sources": [
-        {
-          "type": "recent-search",
-          "rank": 5
-        }
-      ],
-      "signals": {
-        "ageDays": 9,
-        "isRecent": true,
-        "sourceCount": 1,
-        "firstSeen": true,
-        "previousAppearances": 0,
-        "starGrowth": 1486,
-        "starGrowthRate": 0,
-        "qualityScore": 21,
-        "creative": []
-      },
-      "family": "other",
-      "scores": {
-        "hot": 16,
-        "new": 72,
-        "discovery": 56
-      },
-      "section": "new",
-      "sectionLabel": "新来的",
-      "selectionScore": 72,
-      "selectionReasons": [
-        "创建约 9 天",
-        "近 30 天首次发现",
-        "较上次记录增长 1486 Star"
+        "较上次记录增长 940 Star"
       ],
       "rank": 6,
-      "readmeExcerpt": "fuck_baidunetdisk Baidu Netdisk client accelerated download tool Unlimited acceleration tickets · Unlimited acceleration time Project · Releases · License 简体中文 | English | 日本語 > [!WARNING] > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it. Disclaimer > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files. 1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners. 2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid down",
-      "summary": "冲着百度网盘限速来的加速工具，号称不限加速时长，代价是要改证书和代理。",
-      "problem": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口并重启网盘客户端，来绕过下载限速。",
-      "explanation": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口并重启网盘客户端，来绕过下载限速。",
-      "example": "下载一个几 G 的网盘文件，官方客户端慢得离谱，想试试能不能跑满带宽。",
-      "why": "限速是很多人的日常痛点，这类工具每次出现都能引发讨论，也顺带暴露了客户端与代理之间的信任边界。",
-      "caveat": "需要高权限操作，装证书、改 hosts、动进程，README 自己也列了风险声明，用前务必看清。"
+      "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr",
+      "summary": "想用纯Rust从零写一个Windows显卡驱动，覆盖CUDA、桌面和游戏。",
+      "problem": "基于 Linux 版 nvdriver 的硬件研究，目标是做一个不依赖官方代码、100% Rust 的 Windows 显卡驱动，接上 Windows 显示驱动模型，支持多显示器、HDR 和高刷新率。",
+      "explanation": "基于 Linux 版 nvdriver 的硬件研究，目标是做一个不依赖官方代码、100% Rust 的 Windows 显卡驱动，接上 Windows 显示驱动模型，支持多显示器、HDR 和高刷新率。",
+      "example": "如果做成，未来可能有人不用装官方驱动包，就能让 NVIDIA 显卡在 Windows 上正常显示和跑 CUDA。",
+      "why": "Linux 版已经证明纯 Rust 内核驱动能跑通真实硬件，这个 Windows 分支是在验证同一套思路能不能搬到另一个平台。",
+      "caveat": "明确处于架构规划阶段，还不能安装，离日常使用非常远；显卡驱动本身也是容错极低的领域。"
     },
     {
       "name": "Wangdev0/ebti",
@@ -381,73 +377,68 @@
       ],
       "rank": 7,
       "readmeExcerpt": "Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. Try it Node 22 or newer. The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. What the demo says SOL is shown in SOL, not lamports. USDC is shown in USDC. ETH is shown in ETH. A stock with no decimals stays as the number in the file. Set `decimals` on the asset when you know them. The record underneath The sentence comes from one JSON record. `id` is a hash of that record. The sample below is the first Solana swap. | Field | In the sentence | | `account` | Who | | `action` | swapped, bought, sold, minted, moved, listed | | `a",
-      "summary": "把不同链上的交易和表格里的买卖，统一写成一句“谁在什么时候做了什么”，还能验证记录没被改过。",
-      "problem": "一个市场事件引擎，读取 Solana、Robinhood Chain 和文件导入的数据，归一成带哈希证明的 JSON 记录，提供查看、报告、校验和查询命令。",
-      "explanation": "一个市场事件引擎，读取 Solana、Robinhood Chain 和文件导入的数据，归一成带哈希证明的 JSON 记录，提供查看、报告、校验和查询命令。",
-      "example": "手里有交易所导出的 CSV 和链上记录，想合成一份能核对、不怕被悄悄改动的交易流水。",
-      "why": "把“可复算的证明”塞进每条交易记录里，比单纯做数据聚合多走了一步，适合对账和审计场景。",
-      "caveat": "需要 Node 22 以上，偏命令行工具，非技术用户上手有门槛，且目前只覆盖有限的链和文件来源。"
+      "summary": "把 Solana 交易、链上铸造和券商表格读成同一句话，每条记录还带可重算的证明，防止被改。",
+      "problem": "一个命令行工具，把不同来源的市场事件统一成“谁、做了什么、什么资产、什么时间”的句子，底层是带哈希的 JSON 记录，改动任何一行都会让证明对不上。",
+      "explanation": "一个命令行工具，把不同来源的市场事件统一成“谁、做了什么、什么资产、什么时间”的句子，底层是带哈希的 JSON 记录，改动任何一行都会让证明对不上。",
+      "example": "手上有交易所导出文件和链上记录，想快速核对某笔交易有没有被篡改，跑一下 verify 就知道所有记录是否对得上。",
+      "why": "它不追求大而全，而是把“可验证”做进每条记录里，这种轻量但较真的设计在行情工具里不多见。",
+      "caveat": "需要 Node 22 以上，主要面向命令行用户；资产精度要自己设置，设错会显示成原始数字。"
     },
     {
-      "name": "Henglie/Evihcra",
-      "url": "https://github.com/Henglie/Evihcra",
-      "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
-      "stars": "934",
-      "language": "C++",
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "stars": "1,495",
+      "language": "Go",
       "topics": [
-        "7z",
-        "anti-compression",
-        "archiver",
-        "cli",
-        "compression",
-        "cpp",
-        "deflate",
-        "educational"
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
       ],
-      "createdAt": "2026-11-28T11:45:22Z",
-      "updatedAt": "2026-12-09T02:08:08Z",
+      "createdAt": "2026-11-30T11:52:19Z",
+      "updatedAt": "2026-12-09T02:55:18Z",
       "sources": [
         {
           "type": "recent-search",
-          "rank": 30
+          "rank": 5
         }
       ],
       "signals": {
-        "ageDays": 11,
+        "ageDays": 9,
         "isRecent": true,
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 934,
+        "starGrowth": 1495,
         "starGrowthRate": 0,
         "qualityScore": 21,
-        "creative": [
-          "轻量工具"
-        ]
+        "creative": []
       },
       "family": "other",
       "scores": {
-        "hot": 15,
-        "new": 69,
-        "discovery": 65
+        "hot": 16,
+        "new": 72,
+        "discovery": 56
       },
       "section": "discovery",
       "sectionLabel": "私心推荐",
-      "selectionScore": 65,
+      "selectionScore": 56,
       "selectionReasons": [
         "近 30 天首次发现",
-        "较上次记录增长 934 Star",
-        "轻量工具"
+        "较上次记录增长 1495 Star"
       ],
       "rank": 8,
-      "readmeExcerpt": "简体中文 · 日本語 · 한국어 · English · Français · Русский · العربية · Türkçe 不压缩包 · Evihcra 把文件压得更大，还能正常解压。 不塞无效数据，使用标准归档格式。纯本地运行，原生 Windows 界面，支持命令行。 📥 下载 - GitHub Releases：v0.1.3 - Windows x64 / x86 / ARM64、Linux x64 CLI、macOS Universal、Android 测试包；完整包均由 Evihcra 自己编码，前五包约 **10 MiB**。Android 三架构 APK 本身超过 10 MiB，完整包约 **24 MiB**；附 `SHA256SUMS.txt`。构建状态见 Actions。 - 百度网盘下载：https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000 - 夸克网盘下载：https://pan.quark.cn/s/886145399d4d ✨ 它能做什么 - 把文件或文件夹生成 **比原始数据更大的压缩包**，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文件。 - 输入目标比例（例如 `300%`）或目标体积（例如 `10 MiB`），先预估产物大小和实际可达结果，再生成文件。 - 勾选“最大化”，让当前编码模板尽量发挥“低效率”：DEFLATE 每字节一个块、每块用 RFC 1951 允许的最宽动态表头，原始流约 **28950%**（GZIP 多 Member 串联约 **31000%**）；XZ 每字节一个带 SHA-256 校验的 4 过滤器独立 Stream，约 **11200%**；7z LZMA2 每字节一个 LZMA 编码块，约 **1200%**；Bloatli 11 级渐近可达 **96250%**；BZip2 每字节 6 组多米诺链码表，约 **522300%**（详见 压缩率上下限数学证明）。 - 流式读写与加密，默认不设输入、输出大小或块数上限；大 ZIP 自动使用 ZIP64。 - 创建 ZIP、7z、gzip、zlib、XZ，以及目录用的 TAR 组合格式。 - 使用 ZIP AES-256、ZipCrypto 或 7z AES-256 保护内容。 - CLI 提供预估、生成、JSON 输出和严格误差容限，便于脚本与 AI 调用。 - docx / xlsx / pptx 可以重编码内部 ZIP，保留文档部件内容，继续以原文档格式打开。 - 界面和 CLI 支持中、日、韩、英、法、俄、阿、土八语言；阿拉伯语提供 RTL 布局。 可以拿来研究编码开销、构造归档测试样本、做哈夫曼编码实验，也可以只是拖几个文件进",
-      "summary": "反着来的压缩工具：把文件压得更大，但仍是标准压缩包，普通解压软件照样能还原。",
-      "problem": "通过刻意低效的编码方式生成 ZIP、7z、gzip 等标准格式，可指定目标比例或体积，并支持加密和命令行输出。",
-      "explanation": "通过刻意低效的编码方式生成 ZIP、7z、gzip 等标准格式，可指定目标比例或体积，并支持加密和命令行输出。",
-      "example": "想造一个体积夸张但能正常打开的压缩包，用来测试解压软件或做编码实验。",
-      "why": "把压缩率的下限当成研究对象，还给出数学证明和多种格式的极限数据，是个少见又有趣的教学向工具。",
-      "caveat": "本质是实验和教学项目，生成超大文件会吃磁盘和时间，别拿它做正经压缩。"
+      "readmeExcerpt": "fuck_baidunetdisk Baidu Netdisk client accelerated download tool Unlimited acceleration tickets · Unlimited acceleration time Project · Releases · License 简体中文 | English | 日本語 > [!WARNING] > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it. Disclaimer > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files. 1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners. 2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid down",
+      "summary": "冲着百度网盘限速来的加速工具，号称不限时长，但装证书改代理，风险得自己掂量。",
+      "problem": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口来绕过限速，运行时会结束并重启百度网盘客户端，用 Go 写成。",
+      "explanation": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口来绕过限速，运行时会结束并重启百度网盘客户端，用 Go 写成。",
+      "example": "下载大文件被限速卡住，想试试能不能跑满带宽，就得先接受它改系统网络设置这一套操作。",
+      "why": "名字和诉求都很直白，反映的是限速这件事长期没被官方解决；技术上它走的是中间人代理路线，不是简单改配置。",
+      "caveat": "高权限高风险：装证书、改 hosts、动客户端进程，README 自己也反复警告；非官方项目，随时可能失效。"
     }
   ],
-  "closing": "今天最实在的信号是本地跑模型的门槛在被一层层拆掉；而那些改驱动、塞 iOS、反着压缩的项目，更像是在提醒：底层还有不少没人啃完的角落。"
+  "closing": "今天真正有分量的是本地推理这条线，两个引擎都在解决“硬件不够怎么办”。其余几个新项目想法大胆但都还早，看个方向就好，别急着上手。"
 }
