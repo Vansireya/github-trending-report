@@ -44,7 +44,31 @@ test('groups sectioned projects into the three editorial panels', () => {
   assert.match(html, /新来的/);
   assert.match(html, /project-section--discovery/);
   assert.match(html, /私心推荐/);
-  assert.match(html, /editorial-tag--discovery/);
+  assert.doesNotMatch(html, /editorial-tag/);
+});
+
+test('omits projects whose summary has no useful information', () => {
+  const html = markdownParser.convertMarkdownToHTML(`
+### owner/repo
+
+**一句话概括**：资料不足，先保留观察。
+`, [{ name: 'owner/repo', rank: 3, section: 'hot', summary: '资料不足，先保留观察。' }]);
+
+  assert.doesNotMatch(html, /project-card|资料不足/);
+});
+
+test('updates the hot section count after omitting an unusable project', () => {
+  const markdown = ['one', 'two', 'three'].map(name => `### owner/${name}\n\n**一句话概括**：${name === 'three' ? '资料不足，先保留观察。' : '有效摘要'}\n`).join('\n');
+  const repositories = ['one', 'two', 'three'].map((name, index) => ({
+    name: `owner/${name}`,
+    rank: index + 1,
+    section: 'hot',
+    summary: name === 'three' ? '资料不足，先保留观察。' : '有效摘要'
+  }));
+  const html = markdownParser.convertMarkdownToHTML(markdown, repositories);
+
+  assert.match(html, /project-section--count-2/);
+  assert.match(html, /先看这两个/);
 });
 
 test('converts the legacy list report format into a project card', () => {

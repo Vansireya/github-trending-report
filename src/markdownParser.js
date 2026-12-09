@@ -154,6 +154,11 @@ function convertMarkdownToHTML(markdown, repositories = []) {
       result = result.replace(p.original, p.remainingContent);
       continue;
     }
+    const summary = decodeHTMLEntities(repository.summary || p.data.summary || '');
+    if (/资料不足|信息不足|no description/i.test(summary)) {
+      result = result.replace(p.original, p.remainingContent);
+      continue;
+    }
     const marker = `<!--PROJECT_CARD_${index}-->`;
     renderedProjects.push({
       marker,
@@ -218,11 +223,12 @@ function buildProjectSections(projects) {
   return definitions.map(([section, title, note]) => {
     const cards = projects.filter(project => project.section === section);
     if (cards.length === 0) return '';
+    const sectionNote = section === 'hot' && cards.length !== 3 ? `先看这${cards.length === 2 ? '两' : cards.length}个` : note;
     const content = cards.map(project => project.cardHTML).join('\n');
-    return `<section class="project-section project-section--${section}" aria-labelledby="section-${section}">
+    return `<section class="project-section project-section--${section} project-section--count-${cards.length}" aria-labelledby="section-${section}">
   <header class="project-section-heading">
     <div class="project-section-tab"><h2 id="section-${section}">${title}</h2><span>${cards.length}</span></div>
-    <p>${note}</p>
+    <p>${sectionNote}</p>
   </header>
   <div class="project-section-grid">${content}</div>
 </section>`;
@@ -290,7 +296,6 @@ function generateProjectCard(projectData) {
       ? ' project-card--featured'
       : ' project-card--compact';
   const sectionClass = section ? ` project-card--${section}` : '';
-  const editorialLabel = section === 'hot' ? '今日热榜' : section === 'new' ? '新项目' : section === 'discovery' ? '编辑推荐' : '';
   const detailSections = [
     ['它是什么？', details, 'sage'],
     ['用在什么地方？', example, 'blue'],
@@ -316,7 +321,6 @@ function generateProjectCard(projectData) {
       <button class="card-action favorite-action" type="button" aria-label="收藏 ${name}" aria-pressed="false" title="收藏">♡</button>
     </div>
   </div>
-  ${editorialLabel ? `<span class="editorial-tag editorial-tag--${section}">${editorialLabel}</span>` : ''}
   <p class="project-summary">${summary}</p>
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="${cardId}">
