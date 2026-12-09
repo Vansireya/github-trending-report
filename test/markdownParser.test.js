@@ -28,6 +28,25 @@ test('converts the current paragraph report format into a project card', () => {
   assert.match(html, /总结仍应保留/);
 });
 
+test('groups sectioned projects into the three editorial panels', () => {
+  const entries = [
+    ['alpha/one', 'hot', 1],
+    ['beta/two', 'new', 4],
+    ['gamma/three', 'discovery', 7]
+  ];
+  const markdown = entries.map(([name]) => `### ${name}\n\n**一句话概括**：项目摘要\n`).join('\n');
+  const repositories = entries.map(([name, section, rank]) => ({ name, section, rank, stars: '100' }));
+  const html = markdownParser.convertMarkdownToHTML(markdown, repositories);
+
+  assert.match(html, /project-section--hot/);
+  assert.match(html, /今天值得看/);
+  assert.match(html, /project-section--new/);
+  assert.match(html, /新来的/);
+  assert.match(html, /project-section--discovery/);
+  assert.match(html, /私心推荐/);
+  assert.match(html, /editorial-tag--discovery/);
+});
+
 test('converts the legacy list report format into a project card', () => {
   const html = markdownParser.convertMarkdownToHTML(`
 ### owner/repo

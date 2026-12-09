@@ -45,6 +45,9 @@ function convertMarkdownToHTML(markdown, repositories = []) {
   const projectFieldNames = new Set([
     '一句话概括',
     '详细介绍',
+    '举个例子',
+    '为什么值得看',
+    '使用前需要知道',
     '适合人群',
     '走红原因',
     '风险提示',
@@ -71,6 +74,9 @@ function convertMarkdownToHTML(markdown, repositories = []) {
       name: projectName,
       summary: '',
       details: '',
+      example: '',
+      why: '',
+      caveat: '',
       audience: '',
       whyTrending: '',
       risks: '',
@@ -92,6 +98,12 @@ function convertMarkdownToHTML(markdown, repositories = []) {
       } else if (key === '详细介绍') {
         // 处理代码标签
         projectData.details = value.replace(/<code>/g, '`').replace(/<\/code>/g, '`');
+      } else if (key === '举个例子') {
+        projectData.example = value.replace(/<[^>]+>/g, '');
+      } else if (key === '为什么值得看') {
+        projectData.why = value.replace(/<[^>]+>/g, '');
+      } else if (key === '使用前需要知道') {
+        projectData.caveat = value.replace(/<[^>]+>/g, '');
       } else if (key === '适合人群') {
         projectData.audience = value.replace(/<[^>]+>/g, '');
       } else if (key === '走红原因') {
@@ -135,14 +147,34 @@ function convertMarkdownToHTML(markdown, repositories = []) {
   }
 
   // 将每个项目转换为卡片 HTML
-  for (const p of projects) {
+  const renderedProjects = [];
+  for (const [index, p] of projects.entries()) {
     const repository = repositoryMap.get(p.data.name.toLowerCase()) || {};
     if (Number(repository.rank) > 8) {
       result = result.replace(p.original, p.remainingContent);
       continue;
     }
-    const cardHTML = generateProjectCard({ ...p.data, repository }) + (p.remainingContent ? `\n${p.remainingContent}` : '');
-    result = result.replace(p.original, cardHTML);
+    const marker = `<!--PROJECT_CARD_${index}-->`;
+    renderedProjects.push({
+      marker,
+      cardHTML: generateProjectCard({ ...p.data, repository }),
+      remainingContent: p.remainingContent,
+      section: repository.section
+    });
+    result = result.replace(p.original, marker);
+  }
+
+  const sectionedProjects = renderedProjects.filter(project => ['hot', 'new', 'discovery'].includes(project.section));
+  if (sectionedProjects.length === renderedProjects.length && renderedProjects.length > 0) {
+    result = result.replace(renderedProjects[0].marker, buildProjectSections(renderedProjects));
+    renderedProjects.slice(1).forEach(project => {
+      result = result.replace(project.marker, '');
+    });
+  } else {
+    renderedProjects.forEach(project => {
+      const cardHTML = project.cardHTML + (project.remainingContent ? `\n${project.remainingContent}` : '');
+      result = result.replace(project.marker, cardHTML);
+    });
   }
 
   // 处理"狠活播报完毕"等特殊段落
@@ -174,6 +206,27 @@ function convertMarkdownToHTML(markdown, repositories = []) {
   );
 
   return result;
+}
+
+function buildProjectSections(projects) {
+  const definitions = [
+    ['hot', '今天值得看', '先看这三个'],
+    ['new', '新来的', '刚出现的新面孔'],
+    ['discovery', '私心推荐', '不只看热度']
+  ];
+
+  return definitions.map(([section, title, note]) => {
+    const cards = projects.filter(project => project.section === section);
+    if (cards.length === 0) return '';
+    const content = cards.map(project => project.cardHTML).join('\n');
+    return `<section class="project-section project-section--${section}" aria-labelledby="section-${section}">
+  <header class="project-section-heading">
+    <div class="project-section-tab"><h2 id="section-${section}">${title}</h2><span>${cards.length}</span></div>
+    <p>${note}</p>
+  </header>
+  <div class="project-section-grid">${content}</div>
+</section>`;
+  }).join('\n');
 }
 
 function buildSummarySection(summary) {
@@ -219,13 +272,14 @@ function generateProjectCard(projectData) {
   const displayName = escapeHTML(String(projectData.name || '未知项目').split('/').pop());
   const summary = escapeHTML(decodeHTMLEntities(projectData.summary || '暂无'));
   const details = escapeHTML(decodeHTMLEntities(repository.explanation || projectData.details || '暂无'));
-  const example = escapeHTML(decodeHTMLEntities(repository.example || ''));
-  const why = escapeHTML(decodeHTMLEntities(repository.why || ''));
-  const caveat = escapeHTML(decodeHTMLEntities(repository.caveat || ''));
+  const example = escapeHTML(decodeHTMLEntities(repository.example || projectData.example || ''));
+  const why = escapeHTML(decodeHTMLEntities(repository.why || projectData.why || ''));
+  const caveat = escapeHTML(decodeHTMLEntities(repository.caveat || projectData.caveat || ''));
   const rawUrl = repository.url || projectData.url || '';
   const url = /^https?:\/\//i.test(rawUrl) ? escapeHTML(rawUrl) : '#';
   const stars = escapeHTML(repository.stars || projectData.stars || '0');
   const rank = Number(repository.rank) || 0;
+  const section = ['hot', 'new', 'discovery'].includes(repository.section) ? repository.section : '';
   const rawLanguage = String(repository.language || '').trim();
   const language = /^(?:unknown|other)?$/i.test(rawLanguage) ? '' : escapeHTML(rawLanguage);
   const hasDetails = Boolean(details) && !/^(?:暂无|信息不足|仅凭榜单信息)/.test(decodeHTMLEntities(details));
@@ -235,6 +289,8 @@ function generateProjectCard(projectData) {
     : rank > 1 && rank <= 3
       ? ' project-card--featured'
       : ' project-card--compact';
+  const sectionClass = section ? ` project-card--${section}` : '';
+  const editorialLabel = section === 'hot' ? '今日热榜' : section === 'new' ? '新项目' : section === 'discovery' ? '编辑推荐' : '';
   const detailSections = [
     ['它是什么？', details, 'sage'],
     ['用在什么地方？', example, 'blue'],
@@ -243,7 +299,7 @@ function generateProjectCard(projectData) {
   ].filter(section => section[1]);
 
   return `
-<article class="project-card${layoutClass}" tabindex="0" role="button" aria-label="展开阅读 ${name}" data-project-name="${name}" data-project-url="${url}" data-project-summary="${summary}" data-project-stars="${stars}" data-language="${language}">
+<article class="project-card${layoutClass}${sectionClass}" tabindex="0" role="button" aria-label="展开阅读 ${name}" data-project-name="${name}" data-project-url="${url}" data-project-summary="${summary}" data-project-stars="${stars}" data-language="${language}">
   <div class="project-card-header">
     <div class="rank-badge">${rank || 'NEW'}</div>
     <div class="project-identity">
@@ -260,6 +316,7 @@ function generateProjectCard(projectData) {
       <button class="card-action favorite-action" type="button" aria-label="收藏 ${name}" aria-pressed="false" title="收藏">♡</button>
     </div>
   </div>
+  ${editorialLabel ? `<span class="editorial-tag editorial-tag--${section}">${editorialLabel}</span>` : ''}
   <p class="project-summary">${summary}</p>
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="${cardId}">

@@ -6,6 +6,10 @@ const { OpenAI } = require('openai');
 require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
+const fileStore = require('./infrastructure/fileStore');
+const { withRetry } = require('./infrastructure/retry');
+const { validateDailyReport, validateTrendingRepositories } = require('./validation/reportData');
+const { getTargetDate, parseDateArgument } = require('./infrastructure/cli');
 
 /**
  * 读取数据文件
@@ -87,7 +91,7 @@ async function generateDailyReport(openai, trendingData) {
 7. projects 必须覆盖输入中的所有项目，顺序与输入一致，不增不减。
 8. score 是40至95的整数，综合创新性、实用性、成熟度、信息价值与项目多样性；普通一天应在60至74，只有出现多个真正重要的新项目时才超过85。
 9. 面向不熟悉专业术语的个人读者。summary 中禁止出现专业术语；必须使用的技术词只能放进 explanation，并紧接着用日常语言解释。不要假设读者了解框架、协议或模型名称。
-10. summary 必须是完整句子，不得用省略号结尾，也不要重复项目名称。第1名写42至54个汉字，可占2至3行；第2至3名写26至34个汉字，最多2行；第4名及以后写28至38个汉字，保持1行。不要把文字写满边框，也不要短到只剩半行；优先说使用感受和具体场景，技术名词留到详情里。
+10. summary 必须是完整句子，不得用省略号结尾，也不要重复项目名称。根据输入中的 section 控制长度：hot 栏目的第1个项目写46至58字，可占2至3行；hot 栏目的其余项目写26至36字，最多2行；new 栏目写30至42字，占2至3行；discovery 栏目写34至48字，最多2行。不要把文字写满边框，也不要短到只剩半行；优先说使用感受和具体场景，技术名词留到详情里。
 11. explanation、example、why、caveat 各自回答不同问题，不得互相重复。why 要指出项目当下真正值得看的设计或趋势，不得用排名和 Star 数代替判断；caveat 只写最关键的门槛、成熟度或维护风险，不要统一套用“查看 README、提交和 Issues”。`;
 
   const userPrompt = `请分析以下 GitHub Trending 数据并生成结构化中文日报：
@@ -95,7 +99,7 @@ async function generateDailyReport(openai, trendingData) {
 ${JSON.stringify(trendingData, null, 2)}`;
 
   try {
-    const response = await openai.chat.completions.create({
+    const response = await withRetry(() => openai.chat.completions.create({
       model: process.env.OPENAI_MODEL || "gpt-3.5-turbo",
       messages: [
         { role: "system", content: systemPrompt },
@@ -103,6 +107,10 @@ ${JSON.stringify(trendingData, null, 2)}`;
       ],
       temperature: 0.35,
       max_tokens: 8000
+    }), {
+      attempts: 3,
+      baseDelay: 1000,
+      onRetry: (error, attempt) => console.warn(`AI 请求重试 ${attempt}/3:`, error.message)
     });
 
     const choice = response.choices && response.choices[0];
@@ -119,7 +127,9 @@ ${JSON.stringify(trendingData, null, 2)}`;
       throw new Error('AI 返回了空日报内容');
     }
 
-    return validateAndNormalizeReport(parseAIReportContent(content), trendingData);
+    const report = validateAndNormalizeReport(parseAIReportContent(content), trendingData);
+    validateCardCopyLengths(report.projects);
+    return validateDailyReport(report);
   } catch (error) {
     console.error('调用 OpenAI API 时发生错误:', error.message);
     if (error.status === 400 || error.status === 404) {
@@ -127,6 +137,31 @@ ${JSON.stringify(trendingData, null, 2)}`;
     }
     throw error;
   }
+}
+
+function getSummaryLengthRange(repository) {
+  if (repository.section === 'new') return { min: 30, max: 42 };
+  if (repository.section === 'discovery') return { min: 34, max: 48 };
+  if (repository.section === 'hot' && Number(repository.rank) === 1) return { min: 46, max: 58 };
+  if (repository.section === 'hot') return { min: 26, max: 36 };
+  return null;
+}
+
+function countDisplayCharacters(text) {
+  return Array.from(String(text || '').replace(/\s/g, '')).length;
+}
+
+function validateCardCopyLengths(projects) {
+  projects.forEach(project => {
+    if (project.summary === '资料不足，先保留观察') return;
+    const range = getSummaryLengthRange(project);
+    if (!range) return;
+    const length = countDisplayCharacters(project.summary);
+    if (length < range.min || length > range.max) {
+      throw new Error(`${project.name} 的首页摘要为 ${length} 字，应为 ${range.min} 至 ${range.max} 字`);
+    }
+  });
+  return projects;
 }
 
 function parseAIReportContent(content) {
@@ -219,19 +254,16 @@ ${project.example ? `**举个例子**：${project.example}\n` : ''}${project.why
  */
 function saveReport(content, fileName) {
   const reportsDir = path.join(__dirname, '../reports');
-  
-  // 确保目录存在
-  if (!fs.existsSync(reportsDir)) {
-    fs.mkdirSync(reportsDir, { recursive: true });
-  }
-  
   const filePath = path.join(reportsDir, fileName);
-  fs.writeFileSync(filePath, content, 'utf8');
+  fileStore.writeTextAtomic(filePath, content);
   console.log(`日报已保存至: ${filePath}`);
 }
 
 function saveStructuredReport(report, fileName) {
-  saveReport(JSON.stringify(report, null, 2), fileName);
+  validateDailyReport(report);
+  const filePath = path.join(__dirname, '../reports', fileName);
+  fileStore.writeJSONAtomic(filePath, report);
+  console.log(`日报已保存至: ${filePath}`);
 }
 
 /**
@@ -242,14 +274,14 @@ async function main() {
     console.log('正在读取 Trending 数据...');
     
     // 获取今天的日期（本地时间，中国时区）
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = String(now.getMonth() + 1).padStart(2, '0');
-    const day = String(now.getDate()).padStart(2, '0');
-    const today = `${year}-${month}-${day}`;
+    const requestedDate = parseDateArgument();
+    const today = getTargetDate();
     let dataFilePath = path.join(__dirname, '../data', `trending_${today}.json`);
     
     // 检查数据文件是否存在
+    if (!fs.existsSync(dataFilePath) && requestedDate) {
+      throw new Error(`指定日期的数据文件不存在: ${dataFilePath}`);
+    }
     if (!fs.existsSync(dataFilePath)) {
       console.error(`数据文件不存在: ${dataFilePath}`);
       console.log('尝试查找最新的 trending 数据文件...');
@@ -275,7 +307,7 @@ async function main() {
     }
     
     // 读取数据文件
-    const trendingData = await readDataFile(dataFilePath);
+    const trendingData = validateTrendingRepositories(await readDataFile(dataFilePath));
     
     console.log('正在初始化 OpenAI 客户端...');
     const openai = initializeOpenAIClient();
@@ -304,7 +336,7 @@ async function main() {
  * @returns {Promise<string>} 生成的 Markdown 内容
  */
 async function generateMarkdownFromJSON(jsonFilePath) {
-  const jsonData = await readDataFile(jsonFilePath);
+  const jsonData = validateTrendingRepositories(await readDataFile(jsonFilePath));
   const openai = initializeOpenAIClient();
   const report = await generateDailyReport(openai, jsonData);
   return reportToMarkdown(report);
@@ -331,6 +363,9 @@ module.exports = {
   validateAndNormalizeReport,
   normalizeReportTitle,
   normalizeReportOpening,
+  getSummaryLengthRange,
+  countDisplayCharacters,
+  validateCardCopyLengths,
   reportToMarkdown,
   saveReport,
   saveStructuredReport,

@@ -6,6 +6,11 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
+const ranking = require('./history/ranking');
+const navigation = require('./history/navigation');
+const historyReader = require('./history/historyReader');
+const fileStore = require('./infrastructure/fileStore');
+const { validateRankingData } = require('./validation/reportData');
 
 // 项目摘要缓存（用于存储 Markdown 中的中文描述）
 let projectSummariesCache = {};
@@ -13,221 +18,6 @@ let projectSummariesCache = {};
 // 翻译缓存
 let translationCache = {};
 const TRANSLATION_CACHE_FILE = 'translation_cache.json';
-
-/**
- * 读取指定天数范围内的历史 Trending 数据
- * @param {number} days - 向前追溯的天数
- * @returns {Array} 历史数据数组，每项包含 date 和 data
- */
-function readHistoryData(days) {
-  const dataDir = config.directories.data;
-
-  // 如果数据目录不存在，返回空数组
-  if (!fs.existsSync(dataDir)) {
-    console.warn('数据目录不存在:', dataDir);
-    return [];
-  }
-
-  try {
-    // 读取目录下所有 trending_*.json 文件
-    const files = fs.readdirSync(dataDir).filter(file =>
-      file.startsWith(config.filePatterns.trendingPrefix) &&
-      file.endsWith(config.filePatterns.trendingExt)
-    );
-
-    if (files.length === 0) {
-      console.warn('未找到任何 trending 数据文件');
-      return [];
-    }
-
-    const datedFiles = files.map(file => {
-      const match = file.match(/trending_(\d{4}-\d{2}-\d{2})\.json/);
-      return match ? { file, date: match[1] } : null;
-    }).filter(Boolean).sort((a, b) => b.date.localeCompare(a.date));
-
-    if (datedFiles.length === 0) {
-      console.warn('未找到有效的 trending 数据文件');
-      return [];
-    }
-
-    const latestDate = new Date(`${datedFiles[0].date}T00:00:00Z`);
-    const cutoffDate = new Date(latestDate);
-    cutoffDate.setUTCDate(cutoffDate.getUTCDate() - days + 1);
-
-    // 筛选出在指定时间范围内的文件
-    const recentFiles = datedFiles.filter(item => {
-      const fileDate = new Date(`${item.date}T00:00:00Z`);
-      return fileDate >= cutoffDate && fileDate <= latestDate;
-    }).map(item => item.file);
-
-    // 读取并解析每个文件
-    const historyData = [];
-    for (const file of recentFiles) {
-      try {
-        const content = fs.readFileSync(path.join(dataDir, file), 'utf8');
-        const data = JSON.parse(content);
-        const dateMatch = file.match(/trending_(\d{4}-\d{2}-\d{2})\.json/);
-        const date = dateMatch ? dateMatch[1] : '';
-        historyData.push({ date, data });
-      } catch (e) {
-        console.error('读取历史数据文件失败:', file, e.message);
-      }
-    }
-
-    return historyData;
-  } catch (error) {
-    console.error('读取历史数据时发生错误:', error.message);
-    return [];
-  }
-}
-
-/**
- * 计算排行榜数据
- * 根据历史数据统计项目的出现次数和获得的 star 数量
- * @param {Array} historyData - 历史数据数组
- * @returns {Array} 排行榜数组，按出现次数和 star 数量排序
- */
-function calculateRanking(historyData) {
-  // 使用 Map 存储项目信息，便于快速查找和去重
-  const repoMap = new Map();
-
-  // 遍历所有历史数据
-  for (const { date, data } of historyData) {
-    // 安全处理：确保 data 是数组
-    if (!Array.isArray(data)) {
-      continue;
-    }
-
-    for (const repo of data) {
-      // 跳过无效的项目数据
-      if (!repo || !repo.name) {
-        continue;
-      }
-
-      const name = repo.name;
-
-      // 如果是第一次遇到该项目，初始化其信息
-      if (!repoMap.has(name)) {
-        repoMap.set(name, {
-          name: name,
-          url: repo.url || '',
-          description: repo.description || '',
-          stars: repo.stars || '0',
-          count: 0,
-          dates: [],
-          latestDate: date
-        });
-      }
-
-      const repoInfo = repoMap.get(name);
-
-      // 更新出现次数
-      // 同一天重复数据只统计一次
-      if (!repoInfo.dates.includes(date)) {
-        repoInfo.count++;
-        repoInfo.dates.push(date);
-      }
-
-      // 输入顺序不固定时也始终保留最新一日的数据
-      if (date > repoInfo.latestDate) {
-        repoInfo.latestDate = date;
-        repoInfo.url = repo.url || repoInfo.url;
-        repoInfo.description = repo.description || repoInfo.description;
-        repoInfo.stars = repo.stars || repoInfo.stars;
-      }
-    }
-  }
-
-  // 将 Map 转换为数组并排序
-  const sorted = Array.from(repoMap.values()).sort((a, b) => {
-    // 首先按出现次数降序排序
-    if (a.count !== b.count) {
-      return b.count - a.count;
-    }
-    // 如果出现次数相同，按 star 数量降序排序
-    const aStars = parseInt(a.stars.replace(/,/g, '')) || 0;
-    const bStars = parseInt(b.stars.replace(/,/g, '')) || 0;
-    return bStars - aStars;
-  });
-
-  // 返回前 N 个项目
-  return sorted.slice(0, config.ranking.maxItems).map(item => {
-    const { latestDate, ...rankingItem } = item;
-    return rankingItem;
-  });
-}
-
-function calculateDiscoveries(historyData) {
-  const latestDate = historyData.reduce(function(result, item) {
-    return item.date > result ? item.date : result;
-  }, '');
-  const latestEntry = historyData.find(function(item) { return item.date === latestDate; });
-  const mainFeedNames = new Set(
-    Array.isArray(latestEntry && latestEntry.data)
-      ? latestEntry.data.filter(function(repo) { return Number(repo.rank) <= 8; }).map(function(repo) { return repo.name; })
-      : []
-  );
-  const candidates = new Map();
-
-  for (const { date, data } of historyData) {
-    if (!Array.isArray(data)) continue;
-    for (const repo of data) {
-      if (!repo || !repo.name || mainFeedNames.has(repo.name)) continue;
-      if (/^(?:no description|暂无描述)?$/i.test(String(repo.description || '').trim())) continue;
-
-      if (!candidates.has(repo.name)) {
-        candidates.set(repo.name, {
-          ...repo,
-          count: 0,
-          dates: [],
-          latestDate: date,
-          latestRank: Number(repo.rank) || 99
-        });
-      }
-
-      const candidate = candidates.get(repo.name);
-      if (!candidate.dates.includes(date)) {
-        candidate.count += 1;
-        candidate.dates.push(date);
-      }
-      if (date > candidate.latestDate) {
-        Object.assign(candidate, repo, {
-          latestDate: date,
-          latestRank: Number(repo.rank) || 99
-        });
-      }
-    }
-  }
-
-  return Array.from(candidates.values())
-    .sort(function(a, b) {
-      if (a.latestDate !== b.latestDate) return b.latestDate.localeCompare(a.latestDate);
-      if (a.count !== b.count) return a.count - b.count;
-      return a.latestRank - b.latestRank;
-    })
-    .slice(0, 12)
-    .map(function(item) {
-      const badge = item.latestDate === latestDate
-        ? '今日候选'
-        : item.count === 1 ? '刚刚出现' : '近几天冒头';
-      const { latestDate: itemDate, latestRank, ...discovery } = item;
-      return { ...discovery, badge };
-    });
-}
-
-function calculateAppearances(historyData) {
-  const appearances = {};
-  for (const { date, data } of historyData) {
-    if (!Array.isArray(data)) continue;
-    for (const repo of data) {
-      if (!repo || !repo.name) continue;
-      if (!appearances[repo.name]) appearances[repo.name] = [];
-      if (!appearances[repo.name].includes(date)) appearances[repo.name].push(date);
-    }
-  }
-  Object.values(appearances).forEach(function(dates) { dates.sort().reverse(); });
-  return appearances;
-}
 
 /**
  * 加载项目摘要
@@ -454,16 +244,16 @@ function generateRankingData() {
   loadHistoricalProjectSummaries();
 
   // 读取各时间范围的历史数据
-  const weekData = readHistoryData(config.ranking.week);
-  const monthData = readHistoryData(config.ranking.month);
-  const quarterData = readHistoryData(config.ranking.quarter);
+  const weekData = historyReader.readHistoryData(config.ranking.week);
+  const monthData = historyReader.readHistoryData(config.ranking.month);
+  const quarterData = historyReader.readHistoryData(config.ranking.quarter);
 
   // 计算各时间范围的排行榜
-  const weekRanking = calculateRanking(weekData);
-  const monthRanking = calculateRanking(monthData);
-  const quarterRanking = calculateRanking(quarterData);
-  const discoveries = calculateDiscoveries(weekData).map(item => enrichRankingItem(item));
-  const appearances = calculateAppearances(quarterData);
+  const weekRanking = ranking.calculateRanking(weekData);
+  const monthRanking = ranking.calculateRanking(monthData);
+  const quarterRanking = ranking.calculateRanking(quarterData);
+  const discoveries = ranking.calculateDiscoveries(weekData).map(item => enrichRankingItem(item));
+  const appearances = ranking.calculateAppearances(quarterData);
 
   // 为排行榜添加中文描述和详细信息（用于悬浮窗）
   const weekRankingWithCN = weekRanking.map(item => enrichRankingItem(item));
@@ -474,7 +264,7 @@ function generateRankingData() {
   saveTranslationCache();
 
   // 组装排行榜数据
-  const rankingDataJSON = JSON.stringify({
+  const rankingData = validateRankingData({
     week: weekRankingWithCN,
     month: monthRankingWithCN,
     quarter: quarterRankingWithCN,
@@ -489,19 +279,13 @@ function generateRankingData() {
   );
 
   try {
-    fs.writeFileSync(rankingFilePath, 'var rankingData = ' + rankingDataJSON + ';');
+    fileStore.writeTextAtomic(rankingFilePath, 'var rankingData = ' + JSON.stringify(rankingData) + ';');
     console.log('排行榜数据已生成:', rankingFilePath);
   } catch (error) {
     console.error('写入排行榜数据文件失败:', error.message);
   }
 
-  return {
-    week: weekRankingWithCN,
-    month: monthRankingWithCN,
-    quarter: quarterRankingWithCN,
-    discoveries,
-    appearances
-  };
+  return rankingData;
 }
 
 /**
@@ -589,7 +373,7 @@ function loadTranslationCache() {
 function saveTranslationCache() {
   const cachePath = path.join(config.directories.data, TRANSLATION_CACHE_FILE);
   try {
-    fs.writeFileSync(cachePath, JSON.stringify(translationCache, null, 2), 'utf8');
+    fileStore.writeJSONAtomic(cachePath, translationCache);
     console.log('翻译缓存已保存');
   } catch (error) {
     console.warn('保存翻译缓存失败:', error.message);
@@ -713,159 +497,17 @@ function callOpenAI(text) {
   });
 }
 
-/**
- * 获取所有可用的历史日期
- * 用于生成日期选择器的下拉框选项
- * @returns {Array} 按日期字符串降序排列的数组
- */
-function getAllAvailableDates() {
-  const reportsDir = config.directories.reports;
-
-  // 如果报告目录不存在，返回空数组
-  if (!fs.existsSync(reportsDir)) {
-    console.warn('报告目录不存在:', reportsDir);
-    return [];
-  }
-
-  try {
-    // 读取所有 HTML 报告文件
-    const files = fs.readdirSync(reportsDir).filter(file =>
-      file.startsWith(config.filePatterns.htmlPrefix) &&
-      file.endsWith('.html')
-    );
-
-    // 提取日期并去重、排序
-    const dates = files
-      .map(file => {
-        const match = file.match(/daily_(\d{4}-\d{2}-\d{2})\.html/);
-        return match ? match[1] : null;
-      })
-      .filter(date => date !== null)
-      .sort()
-      .reverse();
-
-    return dates;
-  } catch (error) {
-    console.error('获取可用日期列表时发生错误:', error.message);
-    return [];
-  }
-}
-
-/**
- * 获取侧边栏显示的历史日期列表
- * 仅返回最近 N 天的日期用于侧边栏展示
- * @returns {Array} 最近 N 天的日期数组
- */
-function getRecentDates() {
-  const allDates = getAllAvailableDates();
-  // 只取最近的天数用于侧边栏展示
-  return allDates.slice(0, config.sidebar.recentDays);
-}
-
-/**
- * 生成日期选择器所需的年份选项 HTML
- * @param {Array} dates - 可用的日期数组
- * @returns {string} 年份选择器的 HTML 选项
- */
-function getYearOptions(dates) {
-  if (!dates || dates.length === 0) {
-    return '<option value="">年</option>';
-  }
-
-  const years = [...new Set(dates.map(d => d.substring(0, 4)))].sort().reverse();
-
-  let options = '<option value="">年</option>';
-  for (const year of years) {
-    options += '<option value="' + year + '">' + year + '</option>';
-  }
-
-  return options;
-}
-
-/**
- * 生成侧边栏历史记录 HTML
- * @param {Array} recentDates - 最近的历史日期数组
- * @param {boolean} isIndex - 是否为首页
- * @returns {string} 历史记录列表的 HTML
- */
-function generateHistoryDatesHTML(recentDates, isIndex = false) {
-  if (!recentDates || recentDates.length === 0) {
-    return '<li style="color: #6a8a6a;">暂无历史记录</li>';
-  }
-
-  const prefix = isIndex ? 'reports/' : '';
-  let html = '';
-  for (const date of recentDates) {
-    const parts = date.split('-');
-    const year = parts[0];
-    const month = parseInt(parts[1], 10);
-    const day = parseInt(parts[2], 10);
-    const displayDate = `${year}年${month}月${day}日`;
-    html += `<li><a href="${prefix}daily_${date}.html">${displayDate}</a></li>`;
-  }
-
-  return html;
-}
-
-/**
- * 生成日期选择器的 HTML（包含年份、月份、日期三个下拉框）
- * 注意：这里传入的是完整的可用日期数组，用于下拉框选择
- * @param {Array} allAvailableDates - 所有可用的日期数组（不截断）
- * @returns {string} 日期选择器的 HTML
- */
-function generateDateSelectorHTML(allAvailableDates) {
-  const yearOptions = getYearOptions(allAvailableDates);
-
-  const availableDatesData = JSON.stringify(allAvailableDates || []);
-
-  return `
-    <div class="date-filter-container">
-      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
-        ${yearOptions}
-      </select>
-      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
-        <option value="">月</option>
-      </select>
-      <select id="daySelect" class="date-select">
-        <option value="">日</option>
-      </select>
-      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
-    </div>
-    <div id="availableDatesData" style="display:none;">${availableDatesData}</div>
-  `;
-}
-
-/**
- * 安全读取 JSON 文件
- * 包含容错处理，如果文件不存在或损坏则返回默认值
- * @param {string} filePath - 文件路径
- * @param {any} defaultValue - 读取失败时返回的默认值
- * @returns {any} 解析后的数据或默认值
- */
-function safeReadJSON(filePath, defaultValue = null) {
-  try {
-    if (!fs.existsSync(filePath)) {
-      return defaultValue;
-    }
-    const content = fs.readFileSync(filePath, 'utf8');
-    return JSON.parse(content);
-  } catch (error) {
-    console.error('读取 JSON 文件失败:', filePath, error.message);
-    return defaultValue;
-  }
-}
-
 module.exports = {
-  readHistoryData,
-  calculateRanking,
-  calculateDiscoveries,
+  readHistoryData: historyReader.readHistoryData,
+  calculateRanking: ranking.calculateRanking,
+  calculateDiscoveries: ranking.calculateDiscoveries,
   loadProjectSummaries,
   getChineseSummary,
   generateRankingData,
-  getAllAvailableDates,
-  getRecentDates,
-  getYearOptions,
-  generateHistoryDatesHTML,
-  generateDateSelectorHTML,
-  safeReadJSON
+  getAllAvailableDates: navigation.getAllAvailableDates,
+  getRecentDates: navigation.getRecentDates,
+  getYearOptions: navigation.getYearOptions,
+  generateHistoryDatesHTML: navigation.generateHistoryDatesHTML,
+  generateDateSelectorHTML: navigation.generateDateSelectorHTML,
+  safeReadJSON: fileStore.readJSON
 };

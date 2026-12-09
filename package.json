@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "description": "GitHub Trending 日报生成器 - 自动爬取热门项目并生成 AI 总结",
   "scripts": {
-    "start": "npm run scrape && npm run summarize && npm run cleanup && npm run html",
+    "start": "node src/report.js",
     "scrape": "node src/scraper.js",
     "summarize": "node src/summarize.js",
     "cleanup": "node src/cleanup_history.js",
     "html": "node src/html_generator.js",
+    "verify": "node src/validation/integrity.js",
     "rebuild-history": "node src/regenerate_history.js --existing-only",
     "test": "node --test",
-    "report": "npm start"
+    "report": "node src/report.js"
   },
   "keywords": ["github", "trending", "report", "ai"],
   "author": "",

@@ -4,6 +4,9 @@ const assert = require('node:assert/strict');
 const {
   parseAIReportContent,
   validateAndNormalizeReport,
+  getSummaryLengthRange,
+  countDisplayCharacters,
+  validateCardCopyLengths,
   reportToMarkdown
 } = require('../src/summarize');
 
@@ -20,6 +23,27 @@ const repositories = [{
 test('parses JSON wrapped in a model code fence', () => {
   const parsed = parseAIReportContent('```json\n{"projects":[]}\n```');
   assert.deepEqual(parsed, { projects: [] });
+});
+
+test('uses section-specific homepage summary lengths', () => {
+  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 1 }), { min: 46, max: 58 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'hot', rank: 2 }), { min: 26, max: 36 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'new', rank: 4 }), { min: 30, max: 42 });
+  assert.deepEqual(getSummaryLengthRange({ section: 'discovery', rank: 7 }), { min: 34, max: 48 });
+  assert.equal(countDisplayCharacters('一 二\n三'), 3);
+});
+
+test('rejects homepage summaries that cannot fit their assigned card', () => {
+  assert.throws(
+    () => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]),
+    /应为 26 至 36 字/
+  );
+  assert.doesNotThrow(() => validateCardCopyLengths([{
+    name: 'owner/repo',
+    section: 'new',
+    rank: 4,
+    summary: '这是一段长度刚好适合新项目卡片的中文摘要，说明它是什么以及为何值得顺手看看。'
+  }]));
 });
 
 test('keeps scraped facts authoritative and normalizes model fields', () => {

@@ -14,6 +14,10 @@ const fileGroups = [
     pattern: /^trending_(\d{4}-\d{2}-\d{2})\.json$/
   },
   {
+    directory: config.directories.data,
+    pattern: /^candidates_(\d{4}-\d{2}-\d{2})\.json$/
+  },
+  {
     directory: config.directories.reports,
     pattern: /^daily_(\d{4}-\d{2}-\d{2})\.(?:json|md|html)$/
   }

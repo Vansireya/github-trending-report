@@ -8,30 +8,11 @@
 
 const fs = require('fs');
 const path = require('path');
-const crypto = require('crypto');
 
 const config = require('./config');
-const markdownParser = require('./markdownParser');
-const dataProcessor = require('./dataProcessor');
 const summarize = require('./summarize');
-const { getReportScore } = require('./html_generator');
-
-/**
- * 读取模板文件
- */
-function readTemplateFile(fileName) {
-  const templatePath = path.join(config.directories.templates, fileName);
-  try {
-    return fs.readFileSync(templatePath, 'utf8');
-  } catch (error) {
-    console.error('读取模板文件失败:', templatePath, error.message);
-    return '';
-  }
-}
-
-function getTemplateVersion(fileName) {
-  return crypto.createHash('sha1').update(readTemplateFile(fileName)).digest('hex').slice(0, 8);
-}
+const pageRenderer = require('./rendering/pageRenderer');
+const fileStore = require('./infrastructure/fileStore');
 
 /**
  * 生成单个 HTML 页面
@@ -40,69 +21,7 @@ function getTemplateVersion(fileName) {
  * @returns {string} 生成的 HTML 内容
  */
 function generateSingleHTML(markdownFilePath, dateStr) {
-  // 读取模板
-  const baseTemplate = readTemplateFile('base.html');
-  if (!baseTemplate) {
-    throw new Error('无法读取基础模板文件');
-  }
-
-  // 读取并解析 Markdown
-  const markdownContent = fs.readFileSync(markdownFilePath, 'utf8');
-  const repositoryDataPath = path.join(config.directories.data, `trending_${dateStr}.json`);
-  const rawRepositories = dataProcessor.safeReadJSON(repositoryDataPath, []);
-  const reportDataPath = path.join(config.directories.reports, `daily_${dateStr}.json`);
-  const report = dataProcessor.safeReadJSON(reportDataPath, {});
-  const analysisByName = new Map(
-    (Array.isArray(report.projects) ? report.projects : []).map(project => [String(project.name || '').toLowerCase(), project])
-  );
-  const repositories = rawRepositories.map(repository => ({
-    ...repository,
-    ...(analysisByName.get(String(repository.name || '').toLowerCase()) || {})
-  }));
-  const htmlContent = markdownParser.convertMarkdownToHTML(markdownContent, repositories);
-  const reportLead = markdownParser.extractReportLead(htmlContent);
-
-  // 加载项目摘要
-  dataProcessor.loadProjectSummaries(markdownContent);
-
-  // 处理日期显示
-  const date = new Date(`${dateStr}T12:00:00`);
-  const dateCN = date.toLocaleDateString('zh-CN', config.page.dateFormat);
-
-  // 获取历史日期数据
-  const allAvailableDates = dataProcessor.getAllAvailableDates();
-  const recentDates = dataProcessor.getRecentDates();
-
-  // 生成侧边栏 HTML
-  const historyDatesHTML = dataProcessor.generateHistoryDatesHTML(recentDates);
-  const dateSelectorHTML = dataProcessor.generateDateSelectorHTML(allAvailableDates);
-
-  // 生成排行榜数据
-  dataProcessor.generateRankingData();
-
-  // 替换模板占位符
-  let resultHTML = baseTemplate;
-  resultHTML = resultHTML.replace('{{TITLE}}', `${config.page.titlePrefix} - ${dateCN}`);
-  resultHTML = resultHTML.replace('{{DATE_CN}}', dateCN);
-  resultHTML = resultHTML.replaceAll('{{REPORT_DATE}}', dateStr);
-  resultHTML = resultHTML.replace('{{REPORT_SCORE}}', String(getReportScore(dateStr, repositories)));
-  resultHTML = resultHTML.replace('{{TODAY_LINK}}', '<a class="today-link" href="../index.html">← 返回今日</a>');
-  resultHTML = resultHTML.replace('{{REPORT_HEADLINE}}', () => reportLead.title);
-  resultHTML = resultHTML.replace('{{REPORT_OPENING}}', () => reportLead.opening);
-  resultHTML = resultHTML.replace('{{RANKING_DATA_PATH}}', config.frontend.rankingDataPath);
-  resultHTML = resultHTML.replace('{{STYLESHEET_PATH}}', `${config.frontend.stylesheetPath}?v=${getTemplateVersion('style-v2.css')}`);
-  resultHTML = resultHTML.replace('{{SCRIPT_PATH}}', `${config.frontend.scriptPath}?v=${getTemplateVersion('script-v2.js')}`);
-  resultHTML = resultHTML.replaceAll('{{REPORT_BASE_PATH}}', '');
-  resultHTML = resultHTML.replaceAll('{{ASSET_BASE_PATH}}', '../src/templates/assets/');
-  resultHTML = resultHTML.replace('{{SIDEBAR_HISTORY_TITLE}}', config.sidebar.historyTitle);
-  resultHTML = resultHTML.replace('{{SIDEBAR_RANKING_TITLE}}', config.sidebar.rankingTitle);
-  resultHTML = resultHTML.replace('{{TIME_RANGE_LABEL}}', config.sidebar.timeRangeLabel);
-  resultHTML = resultHTML.replace('{{RANKING_SECTION_TITLE}}', config.sidebar.rankingTitle);
-  resultHTML = resultHTML.replace('{{HISTORY_DATES_HTML}}', historyDatesHTML);
-  resultHTML = resultHTML.replace('{{DATE_SELECTOR_HTML}}', dateSelectorHTML);
-  resultHTML = resultHTML.replace('{{CONTENT}}', reportLead.content);
-
-  return resultHTML.replace(/[ \t]+$/gm, '');
+  return pageRenderer.renderMarkdownFile(markdownFilePath, dateStr);
 }
 
 /**
@@ -213,7 +132,7 @@ async function main() {
       }
 
       const htmlContent = generateSingleHTML(mdFilePath, dateStr);
-      fs.writeFileSync(htmlFilePath, htmlContent, 'utf8');
+      fileStore.writeTextAtomic(htmlFilePath, htmlContent);
       console.log(`  ✓ 已生成: daily_${dateStr}.html`);
       successCount++;
     } catch (error) {

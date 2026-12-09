@@ -2,22 +2,21 @@
  * GitHub Trending 爬虫脚本
  * 功能：抓取 GitHub Trending 候选项目并精选每日 9 个
  */
-const axios = require('axios');
 const cheerio = require('cheerio');
 const fs = require('fs');
 const path = require('path');
+const config = require('./config');
+const githubClient = require('./github/githubClient');
+const { buildCandidatePool, getRecentSearchWindow } = require('./discovery/candidatePool');
+const { scoreCandidates, selectDiscoveryRepositories } = require('./discovery/candidateScoring');
+const { readCandidateHistory } = require('./history/historyReader');
+const fileStore = require('./infrastructure/fileStore');
+const { mapWithConcurrency } = require('./infrastructure/retry');
+const { validateCandidatePool, validateDiscoverySelection, validateTrendingRepositories } = require('./validation/reportData');
+const { getTargetDate } = require('./infrastructure/cli');
 
 const CANDIDATE_LIMIT = 25;
 const DAILY_LIMIT = 8;
-
-const githubHeaders = {
-  'User-Agent': 'github-trending-report',
-  'Accept': 'application/vnd.github+json',
-  'X-GitHub-Api-Version': '2022-11-28'
-};
-if (process.env.GITHUB_TOKEN) {
-  githubHeaders.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-}
 
 function extractReadmeExcerpt(content) {
   return String(content || '')
@@ -32,21 +31,14 @@ function extractReadmeExcerpt(content) {
     .slice(0, 1200);
 }
 
-async function enrichRepository(repo) {
+async function enrichRepository(repo, client = githubClient) {
   try {
-    const metadataResponse = await axios.get(`https://api.github.com/repos/${repo.name}`, {
-      headers: githubHeaders
-    });
-    const metadata = metadataResponse.data || {};
+    const metadata = await client.fetchRepository(repo.name);
     const defaultBranch = metadata.default_branch || 'main';
     let readmeExcerpt = '';
 
     try {
-      const readmeResponse = await axios.get(
-        `https://raw.githubusercontent.com/${repo.name}/${encodeURIComponent(defaultBranch)}/README.md`,
-        { responseType: 'text', timeout: 10000 }
-      );
-      readmeExcerpt = extractReadmeExcerpt(readmeResponse.data);
+      readmeExcerpt = extractReadmeExcerpt(await client.fetchReadme(repo.name, defaultBranch));
     } catch (error) {
       console.warn(`未能读取 ${repo.name} 的 README:`, error.message);
     }
@@ -68,12 +60,8 @@ async function enrichRepository(repo) {
   }
 }
 
-async function enrichRepositories(repositories) {
-  const enriched = [];
-  for (const repo of repositories) {
-    enriched.push(await enrichRepository(repo));
-  }
-  return enriched;
+async function enrichRepositories(repositories, client = githubClient) {
+  return mapWithConcurrency(repositories, 4, repo => enrichRepository(repo, client));
 }
 
 function projectFamily(repo) {
@@ -146,27 +134,50 @@ function selectDailyRepositories(candidates, appearances = loadRecentAppearances
  * @returns {Promise<Array>} 包含前 10 个 Trending 项目信息的数组
  */
 async function fetchTrending() {
-  console.log('正在访问 GitHub Trending 页面...');
-  
-  const url = 'https://github.com/trending';
-  
-  // 设置请求头，模拟浏览器访问
-  const config = {
-    headers: {
-      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
-      'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-      'Accept-Language': 'en-US,en;q=0.5',
-      'Accept-Encoding': 'gzip, deflate',
-      'Connection': 'keep-alive',
-      'Upgrade-Insecure-Requests': '1'
-    }
-  };
+  const result = await fetchDiscoveryData(getTargetDate());
+  return result.selected;
+}
 
+async function optionalSource(name, operation) {
   try {
-    const response = await axios.get(url, config);
-    console.log('成功获取页面内容');
-    
-    const $ = cheerio.load(response.data);
+    return await operation();
+  } catch (error) {
+    console.warn(`${name} 候选来源不可用:`, error.message);
+    return [];
+  }
+}
+
+async function fetchDiscoveryData(targetDate, client = githubClient) {
+  console.log('正在收集多来源候选项目...');
+  const window = getRecentSearchWindow(targetDate, config.discovery.recentDays);
+  const [dailyPage, weekly, recentSearch] = await Promise.all([
+    client.fetchTrendingPage('daily'),
+    optionalSource('Weekly Trending', async () => parseTrendingPage(await client.fetchTrendingPage('weekly'))),
+    optionalSource('近期项目搜索', () => client.searchRecentRepositories(
+      window.startDate,
+      window.endDate,
+      config.discovery.recentLimit
+    ))
+  ]);
+
+  const daily = parseTrendingPage(dailyPage);
+  const candidates = validateCandidatePool(buildCandidatePool(daily, weekly, recentSearch, targetDate));
+  const history = readCandidateHistory(targetDate, config.discovery.historyDays);
+  const scoredCandidates = scoreCandidates(candidates, history);
+  const selected = selectDiscoveryRepositories(scoredCandidates, history, config.discovery.quotas);
+  const counts = selected.reduce((result, candidate) => {
+    result[candidate.section] = (result[candidate.section] || 0) + 1;
+    return result;
+  }, {});
+  console.log(`候选池共 ${candidates.length} 个项目，选出热门 ${counts.hot || 0}、新项目 ${counts.new || 0}、意外发现 ${counts.discovery || 0}`);
+  return {
+    candidates: scoredCandidates,
+    selected: validateDiscoverySelection(await enrichRepositories(selected, client))
+  };
+}
+
+function parseTrendingPage(page) {
+    const $ = cheerio.load(page);
     const repositories = [];
     
     // 选择 GitHub 上的仓库列表项
@@ -221,15 +232,7 @@ async function fetchTrending() {
       throw new Error('未从 GitHub Trending 页面解析到任何项目，页面结构可能已变化');
     }
     
-    console.log(`成功提取 ${repositories.length} 个候选仓库`);
-    const selected = selectDailyRepositories(repositories);
-    console.log(`已根据新鲜度与方向多样性精选 ${selected.length} 个项目`);
-    console.log('正在补全仓库资料与 README 摘要...');
-    return enrichRepositories(selected);
-  } catch (error) {
-    console.error('获取 Trending 数据时发生错误:', error.message);
-    throw error;
-  }
+    return repositories;
 }
 
 /**
@@ -240,15 +243,16 @@ async function fetchTrending() {
 function saveDataToFile(data, filename) {
   const filePath = path.join(__dirname, '../data', filename);
   
-  // 确保目录存在
-  const dir = path.dirname(filePath);
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-  
-  // 写入文件
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf8');
+  validateTrendingRepositories(data);
+  fileStore.writeJSONAtomic(filePath, data);
   console.log(`数据已保存到 ${filePath}`);
+}
+
+function saveCandidatePool(candidates, filename) {
+  const filePath = path.join(__dirname, '../data', filename);
+  validateCandidatePool(candidates);
+  fileStore.writeJSONAtomic(filePath, candidates);
+  console.log(`候选池已保存到 ${filePath}`);
 }
 
 /**
@@ -258,21 +262,17 @@ async function main() {
   try {
     console.log(`开始抓取 GitHub Trending 前 ${CANDIDATE_LIMIT} 名候选项目...`);
     
-    // 获取 Trending 数据
-    const trendingRepos = await fetchTrending();
+    const today = getTargetDate();
+    const discovery = await fetchDiscoveryData(today);
+    const trendingRepos = discovery.selected;
     
     // 打印到控制台
     console.log('\n=== GitHub Trending Top 10 ===');
     console.log(JSON.stringify(trendingRepos, null, 2));
     
-    // 获取今天的日期（本地时间，中国时区）
-    const now = new Date();
-    const year = now.getFullYear();
-    const month = String(now.getMonth() + 1).padStart(2, '0');
-    const day = String(now.getDate()).padStart(2, '0');
-    const today = `${year}-${month}-${day}`;
     const filename = `trending_${today}.json`;
     saveDataToFile(trendingRepos, filename);
+    saveCandidatePool(discovery.candidates, `candidates_${today}.json`);
     
     console.log('\n任务完成！');
   } catch (error) {
@@ -288,10 +288,13 @@ if (require.main === module) {
 
 module.exports = {
   fetchTrending,
+  fetchDiscoveryData,
   saveDataToFile,
   extractReadmeExcerpt,
   enrichRepository,
   enrichRepositories,
   selectDailyRepositories,
-  projectFamily
+  projectFamily,
+  parseTrendingPage,
+  saveCandidatePool
 };

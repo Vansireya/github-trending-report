@@ -36,6 +36,17 @@ const config = {
     retentionDays: 30
   },
 
+  discovery: {
+    recentDays: 14,
+    recentLimit: 30,
+    historyDays: 30,
+    quotas: {
+      hot: 3,
+      new: 3,
+      discovery: 2
+    }
+  },
+
   // 侧边栏显示配置
   sidebar: {
     // 侧边栏历史记录显示的最近天数

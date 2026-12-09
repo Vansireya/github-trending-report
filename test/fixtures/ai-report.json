@@ -1,0 +1,18 @@
+{
+  "title": "开发工具与自动化项目",
+  "opening": "今天的项目集中在开发体验与日常自动化。",
+  "score": 72,
+  "projects": [
+    {
+      "name": "owner/alpha",
+      "summary": "把常见开发步骤整理得更顺手。",
+      "explanation": "一个面向日常开发流程的工具。"
+    },
+    {
+      "name": "owner/beta",
+      "summary": "用小工具减少重复的手工操作。",
+      "explanation": "一个轻量的自动化项目。"
+    }
+  ],
+  "closing": "今天更值得关注的是能直接减少重复工作的项目。"
+}

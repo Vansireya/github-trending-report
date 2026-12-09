@@ -32,6 +32,9 @@ jobs:
       - name: 安装依赖
         run: npm ci
 
+      - name: 运行测试
+        run: npm test
+
       - name: 运行生成脚本
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -40,19 +43,25 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: npm start
 
+      - name: 上传运行记录
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-report-run-${{ github.run_id }}
+          path: output/runs/
+          if-no-files-found: warn
+          retention-days: 14
+
       - name: 提交并推送到仓库
+        if: success()
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           
-          # 1. 核心改进：使用 "." 包含所有变动（防止漏掉 package-lock.json 等文件）
-          git add .
+          git add data reports index.html
           
-          # 2. 提交到机器人本地
           git commit -m "auto: 🌟 自动生成今日简报并更新首页 [skip ci]" || echo "没有变化"
           
-          # 3. 此时本地是干净的，可以放心地拉取远程改动并合并
           git pull origin main --rebase
           
-          # 4. 推送到远程
           git push origin main
