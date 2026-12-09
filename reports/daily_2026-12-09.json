@@ -1,13 +1,13 @@
 {
-  "title": "本地推理引擎扎堆，Windows 底层实验冒头",
-  "opening": "今天最显眼的是两个本地推理引擎同时上榜：Magnitude 把模型拆到 GPU、内存和硬盘上跑，Basalt 则专门压榨 NVIDIA 新显卡。另一边，几个刚出生几天的 Windows 底层项目——虚拟 iPhone、Rust 写的显卡驱动——虽然还很早期，但方向够野。",
-  "score": 71,
+  "title": "本地推理引擎开始认真对待普通电脑",
+  "opening": "今天热榜上两个本地推理引擎同时冒头，Magnitude 把模型拆到 GPU、内存和硬盘上跑，Basalt 则死磕 Blackwell 显卡，方向不同但都在解决同一件事：让大模型不依赖云端。另外几个新项目也挺野，有在 Windows 里跑完整 iOS 的，还有用 Rust 从零写 NVIDIA 驱动的。",
+  "score": 73,
   "projects": [
     {
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": "13,264",
+      "stars": "13,294",
       "language": "Rust",
       "topics": [],
       "createdAt": null,
@@ -26,7 +26,7 @@
         "sourceCount": 2,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 13264,
+        "starGrowth": 13294,
         "starGrowthRate": 0,
         "qualityScore": 12,
         "creative": []
@@ -47,18 +47,18 @@
       ],
       "rank": 1,
       "readmeExcerpt": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: - **macOS:** Apple silicon · Intel - **Windows:** x64 - **Linux x64:** .deb · .rpm · .pkg.tar.zst - **Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. Why Magnitude? - **Use your whole machine:** streams experts from RAM and SSD, not just your GPU - **Tuned to your chip:** compiles and optimizes kernels per model on your exact hardware - **Works out of the box:** configures itself for your machine, no flags or manual tuning - **Built for concurrent agents:** flexing KV memory and shared prefix caches - **Works with your agent:** one click connects Pi, OpenCode, Hermes, Codex, and more - **Free, private, open source:** no token ",
-      "summary": "把大模型拆开塞进显卡、内存和硬盘，让普通 Mac 和 PC 也能跑，不用为显存不够发愁。",
-      "problem": "一个本地推理引擎，把模型的不同部分分别放在显卡、内存和固态硬盘里，按你的芯片自动编译优化。装好后能一键接到 Pi、Codex 等常用智能体上，也支持多个智能体同时跑。",
-      "explanation": "一个本地推理引擎，把模型的不同部分分别放在显卡、内存和固态硬盘里，按你的芯片自动编译优化。装好后能一键接到 Pi、Codex 等常用智能体上，也支持多个智能体同时跑。",
-      "example": "手头只有一台内存 16G 的 MacBook，想本地跑个开源模型写代码，不用再纠结显存够不够，装完直接用。",
-      "why": "它把“显存不够就跑不动”这个老门槛拆开了，而且覆盖 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，适配面比多数同类项目宽。",
-      "caveat": "是能用的成品，但模型拆到硬盘后速度会受影响；README 没给具体性能数字，实际体验得自己试。"
+      "summary": "把大模型拆开塞进你电脑的显卡、内存和硬盘里跑，Mac 和普通 PC 都能用，不用再为显存不够发愁。",
+      "problem": "一个本地推理引擎，核心思路是把模型的不同部分分散到 GPU、内存和固态硬盘上，按你的芯片自动编译优化。装好后一键连上你常用的 AI 助手工具，不用手动调参数。",
+      "explanation": "一个本地推理引擎，核心思路是把模型的不同部分分散到 GPU、内存和固态硬盘上，按你的芯片自动编译优化。装好后一键连上你常用的 AI 助手工具，不用手动调参数。",
+      "example": "你有一台 16GB 内存的 MacBook，想跑一个本地大模型写代码，以前显存不够直接放弃，现在它会把放不下的部分挪到内存和硬盘上，虽然慢一点但能跑起来。",
+      "why": "它把“显存不够”这个本地跑模型的最大门槛拆成了可调度的问题，而且覆盖 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU，适配面很宽。",
+      "caveat": "是成品安装包，但把模型分散到硬盘上意味着速度会明显下降，适合尝鲜和隐私敏感场景，不适合追求响应速度的日常使用。"
     },
     {
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "stars": "4,642",
+      "stars": "4,650",
       "language": "C++",
       "topics": [],
       "createdAt": null,
@@ -77,7 +77,7 @@
         "sourceCount": 2,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 4642,
+        "starGrowth": 4650,
         "starGrowthRate": 0,
         "qualityScore": 12,
         "creative": []
@@ -98,80 +98,82 @@
       ],
       "rank": 2,
       "readmeExcerpt": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. **Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms). - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64). - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64). - CUDA 13. - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not",
-      "summary": "专为NVIDIA新显卡调优的本地推理引擎。",
-      "problem": "面向 Blackwell 架构显卡的本地大模型推理引擎，显存放不下的专家层会放到系统内存，也能加更多显卡。服务端同时说 OpenAI 和 Anthropic 两种接口，现有工具能直接接。",
-      "explanation": "面向 Blackwell 架构显卡的本地大模型推理引擎，显存放不下的专家层会放到系统内存，也能加更多显卡。服务端同时说 OpenAI 和 Anthropic 两种接口，现有工具能直接接。",
-      "example": "刚买了 RTX 50 系显卡，想本地跑 Qwen 或 DeepSeek 这类模型，又不想自己折腾显存分配，可以直接用它起服务。",
-      "why": "它押注的是最新一代显卡，还把 DGX Spark 和 Arm 笔记本算进去，说明作者在认真跟进新硬件，而不是只做通用方案。",
-      "caveat": "门槛很硬：必须 Blackwell 显卡加 CUDA 13，老显卡完全用不了；项目还在找测试机器，成熟度有限。"
+      "summary": "专为英伟达新一代Blackwell显卡调优的本地大模型引擎。",
+      "problem": "用 C++ 写的本地推理引擎，针对 Blackwell 架构的显卡做了专门优化，支持一批主流开源模型。显存放不下的专家层会挪到系统内存，服务器接口兼容 OpenAI 和 Anthropic 的格式。",
+      "explanation": "用 C++ 写的本地推理引擎，针对 Blackwell 架构的显卡做了专门优化，支持一批主流开源模型。显存放不下的专家层会挪到系统内存，服务器接口兼容 OpenAI 和 Anthropic 的格式。",
+      "example": "你刚买了台带 Blackwell 显卡的机器，想本地跑一个混合专家模型，显存只有一部分够用，它会自动把剩下的部分放到内存里，你照常通过熟悉的接口调用。",
+      "why": "Blackwell 是新卡，专门为它调优的本地引擎还不多，而且它明确支持 DGX Spark 这类小机器，说明作者在认真覆盖新硬件。",
+      "caveat": "门槛很硬：必须 Blackwell 显卡加 CUDA 13，Linux 或 Windows x64，老显卡完全用不了。项目还在求人借算力测试，成熟度有限。"
     },
     {
-      "name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "No description",
-      "stars": "22,231",
-      "language": "Python",
-      "topics": [],
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "stars": "30,753",
+      "language": "Go",
+      "topics": [
+        "chart",
+        "charts",
+        "cncf",
+        "helm",
+        "kubernetes"
+      ],
       "createdAt": null,
       "updatedAt": null,
       "sources": [
         {
           "type": "trending-daily",
-          "rank": 21
-        },
-        {
-          "type": "trending-weekly",
-          "rank": 6
+          "rank": 2
         }
       ],
       "signals": {
-        "sourceCount": 2,
+        "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 22231,
+        "starGrowth": 30753,
         "starGrowthRate": 0,
-        "qualityScore": 4,
+        "qualityScore": 12,
         "creative": []
       },
-      "family": "other",
+      "family": "infrastructure",
       "scores": {
-        "hot": 63,
-        "new": 22,
-        "discovery": 22
+        "hot": 59,
+        "new": 30,
+        "discovery": 35
       },
       "section": "hot",
       "sectionLabel": "今天值得看",
-      "selectionScore": 63,
+      "selectionScore": 59,
       "selectionReasons": [
-        "Daily Trending 第 21 名",
-        "Weekly Trending 第 6 名",
-        "近 30 天首次发现"
+        "Daily Trending 第 2 名",
+        "近 30 天首次发现",
+        "较上次记录增长 30753 Star"
       ],
       "rank": 3,
-      "readmeExcerpt": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request. It runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls. ⬇ macOS (Apple Silicon) macOS 12+ · signed & notarized · auto-updates ⬇ Windows 10/11 (x64) builds are not yet code-signed, so SmartScreen will warn; signing is in progress Open the app, add a model ",
-      "summary": "资料不足，先保留观察。",
-      "problem": "",
-      "explanation": "",
-      "example": "",
-      "why": "",
-      "caveat": ""
+      "readmeExcerpt": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm Charts - Create reproducible builds of your Kubernetes applications - Intelligently manage your Kubernetes manifest files - Manage releases of Helm packages Helm in a Handbasket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your laptop, CI/CD, or wherever you want it to run. - Charts are Helm packages that contain at least two things: - A description of the package (`Chart.yaml`) - One or more templates, which contain Kubernetes manifest files - Charts can be stored on disk, or fetched from remote chart repositories (like Debian or RedHat packages) Helm Development and Stable Versions Helm v4 is the current stable release, developed on the `main` branch. Helm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026. Install Binary",
+      "summary": "Kubernetes的老牌包管理器。",
+      "problem": "Helm 把 Kubernetes 的一堆资源文件打包成 Chart，一条命令就能安装、升级、回滚整个应用。它负责渲染模板、跟集群通信，本地和 CI 环境都能跑。",
+      "explanation": "Helm 把 Kubernetes 的一堆资源文件打包成 Chart，一条命令就能安装、升级、回滚整个应用。它负责渲染模板、跟集群通信，本地和 CI 环境都能跑。",
+      "example": "你想在公司的 Kubernetes 集群里装一套监控系统，不用手写几十个配置文件，直接拉一个现成的 Chart 装上去，以后升级也是一条命令的事。",
+      "why": "v4 刚成为稳定版，v3 进入维护期，这个时间点重新出现在热榜上，说明不少团队正在做版本迁移的决策。",
+      "caveat": "是成熟的生产工具，但前提是你已经在用 Kubernetes。对个人开发者来说，学习曲线不低，而且 v3 到 v4 的迁移需要留意兼容性。"
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": "968",
+      "stars": "1,001",
       "language": "Python",
       "topics": [
         "algorithmic-trading",
         "claude"
       ],
       "createdAt": "2026-12-08T10:52:45Z",
-      "updatedAt": "2026-12-09T02:55:18Z",
+      "updatedAt": "2026-12-09T03:11:05Z",
       "sources": [
         {
           "type": "recent-search",
-          "rank": 29
+          "rank": 27
         }
       ],
       "signals": {
@@ -180,7 +182,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 968,
+        "starGrowth": 1001,
         "starGrowthRate": 0,
         "qualityScore": 19,
         "creative": []
@@ -197,22 +199,22 @@
       "selectionReasons": [
         "创建约 1 天",
         "近 30 天首次发现",
-        "较上次记录增长 968 Star"
+        "较上次记录增长 1001 Star"
       ],
       "rank": 4,
       "readmeExcerpt": "**🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets -",
-      "summary": "一份把量化交易从入门到回测串起来的免费课程，每页都配好Claude随时问。",
-      "problem": "仓库里是一套七阶段学习地图加 30 天计划，整理了 44 个来自论文的交易策略，每个都讲清思路、规则和失效场景，还附 13 个能离线跑的 Python 回测。",
-      "explanation": "仓库里是一套七阶段学习地图加 30 天计划，整理了 44 个来自论文的交易策略，每个都讲清思路、规则和失效场景，还附 13 个能离线跑的 Python 回测。",
-      "example": "完全不懂量化，想用一个月摸清夏普比率、回测陷阱这些概念，照着学习地图一页页看，遇到不懂的直接问旁边的 Claude。",
-      "why": "它把“策略原文、可运行回测、AI 辅助”放在同一个仓库里，比单纯堆链接的 awesome 列表多走了一步。",
-      "caveat": "是学习资料不是交易系统，回测跑通不等于能赚钱；创建才一天，内容完整度还没经过时间检验。"
+      "summary": "一份把量化交易从入门到实战串起来的中文课程。",
+      "problem": "不是单纯的链接合集，而是七阶段学习地图加 30 天计划，包含 44 个策略的通俗拆解和 13 个能离线跑的 Python 回测。还专门讲了怎么用 Claude 做交易研究和设风控护栏。",
+      "explanation": "不是单纯的链接合集，而是七阶段学习地图加 30 天计划，包含 44 个策略的通俗拆解和 13 个能离线跑的 Python 回测。还专门讲了怎么用 Claude 做交易研究和设风控护栏。",
+      "example": "你想学量化交易但不知道从哪下手，跟着它的 30 天计划走，每天读一个策略、跑一个回测，遇到不懂的直接在页面里问 Claude。",
+      "why": "把课程、可运行代码和 AI 助手缝在一起，比纯资源列表多了一层“边学边问”的体验，对想入门量化的人门槛友好很多。",
+      "caveat": "创建才一天，内容质量和回测代码的可靠性还没经过时间检验。交易策略本身有亏损风险，课程不能替代实盘判断。"
     },
     {
       "name": "atomsprout/vphone-windows",
       "url": "https://github.com/atomsprout/vphone-windows",
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "stars": "1,306",
+      "stars": "1,309",
       "language": "PowerShell",
       "topics": [
         "arm64",
@@ -225,7 +227,7 @@
         "tcg"
       ],
       "createdAt": "2026-12-06T02:37:02Z",
-      "updatedAt": "2026-12-09T02:51:46Z",
+      "updatedAt": "2026-12-09T03:10:23Z",
       "sources": [
         {
           "type": "recent-search",
@@ -238,7 +240,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 1306,
+        "starGrowth": 1309,
         "starGrowthRate": 0,
         "qualityScore": 21,
         "creative": []
@@ -255,22 +257,22 @@
       "selectionReasons": [
         "创建约 3 天",
         "近 30 天首次发现",
-        "较上次记录增长 1306 Star"
+        "较上次记录增长 1309 Star"
       ],
       "rank": 5,
       "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.6, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b",
-      "summary": "在Windows上开一个窗口跑完整iOS，手机画面由显卡渲染。",
-      "problem": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，CPU 用 QEMU 翻译指令，图形走 Metal 转 Vulkan 再到 Windows 显卡驱动，全程不依赖 WSL 或 Linux 虚拟机。",
-      "explanation": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，CPU 用 QEMU 翻译指令，图形走 Metal 转 Vulkan 再到 Windows 显卡驱动，全程不依赖 WSL 或 Linux 虚拟机。",
-      "example": "想在电脑上同时看 iPhone 16 和折叠屏两种尺寸的 iOS 界面，开两个窗口就行，不用摆一堆真机。",
-      "why": "把苹果图形栈一路翻译到 Windows 显卡上，这个链路本身就有意思，而且作者明确说只是可行性验证，姿态诚实。",
-      "caveat": "0.5.6 早期版本，只在一台机器上测过，速度不快，手机镜像还得自己制作，离日常使用很远。"
+      "summary": "在Windows上开一个窗口跑完整iOS，把虚拟iPhone当成普通应用用。",
+      "problem": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，用软件模拟 arm64 指令，再把苹果图形接口翻译成 Vulkan 交给显卡渲染。不依赖 WSL 或虚拟机，是原生 Windows 程序。",
+      "explanation": "把 Linux 上的虚拟 iPhone 方案移植到 Windows，用软件模拟 arm64 指令，再把苹果图形接口翻译成 Vulkan 交给显卡渲染。不依赖 WSL 或虚拟机，是原生 Windows 程序。",
+      "example": "你想在电脑上同时看几个 iOS 应用长什么样，不用买真机，开一个窗口就是一台虚拟 iPhone，还能折叠展开模拟不同机型。",
+      "why": "把 iOS 模拟从 Linux 搬到 Windows 原生环境，而且绕开了 WSL，这个思路本身就有意思，说明跨平台模拟的链路在被打通。",
+      "caveat": "作者自己标注是 0.5.6 早期可行性验证，只在一台机器上测过几小时，速度不快，手机镜像还得自己制作，离日常使用很远。"
     },
     {
       "name": "nvdriver/nvdriver-windows",
       "url": "https://github.com/nvdriver/nvdriver-windows",
       "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-      "stars": "940",
+      "stars": "946",
       "language": "Rust",
       "topics": [
         "driver",
@@ -283,7 +285,7 @@
         "windows"
       ],
       "createdAt": "2026-12-03T00:52:13Z",
-      "updatedAt": "2026-12-09T02:55:24Z",
+      "updatedAt": "2026-12-09T03:11:10Z",
       "sources": [
         {
           "type": "recent-search",
@@ -296,7 +298,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 940,
+        "starGrowth": 946,
         "starGrowthRate": 0,
         "qualityScore": 21,
         "creative": []
@@ -313,16 +315,16 @@
       "selectionReasons": [
         "创建约 6 天",
         "近 30 天首次发现",
-        "较上次记录增长 940 Star"
+        "较上次记录增长 946 Star"
       ],
       "rank": 6,
       "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr",
-      "summary": "想用纯Rust从零写一个Windows显卡驱动，覆盖CUDA、桌面和游戏。",
-      "problem": "基于 Linux 版 nvdriver 的硬件研究，目标是做一个不依赖官方代码、100% Rust 的 Windows 显卡驱动，接上 Windows 显示驱动模型，支持多显示器、HDR 和高刷新率。",
-      "explanation": "基于 Linux 版 nvdriver 的硬件研究，目标是做一个不依赖官方代码、100% Rust 的 Windows 显卡驱动，接上 Windows 显示驱动模型，支持多显示器、HDR 和高刷新率。",
-      "example": "如果做成，未来可能有人不用装官方驱动包，就能让 NVIDIA 显卡在 Windows 上正常显示和跑 CUDA。",
-      "why": "Linux 版已经证明纯 Rust 内核驱动能跑通真实硬件，这个 Windows 分支是在验证同一套思路能不能搬到另一个平台。",
-      "caveat": "明确处于架构规划阶段，还不能安装，离日常使用非常远；显卡驱动本身也是容错极低的领域。"
+      "summary": "用 Rust 从零重写英伟达 Windows 显卡驱动，目标是桌面、游戏和 CUDA 全都能跑。",
+      "problem": "基于 Linux 版 nvdriver 的硬件研究，在 Windows 上实现显示驱动模型的内核部分，直接对接系统图形组件。全部用 Rust 写，不依赖英伟达官方代码。",
+      "explanation": "基于 Linux 版 nvdriver 的硬件研究，在 Windows 上实现显示驱动模型的内核部分，直接对接系统图形组件。全部用 Rust 写，不依赖英伟达官方代码。",
+      "example": "如果做成，你换显卡驱动就像装一个普通开源软件，不用再面对官方驱动那些捆绑组件和版本兼容问题。",
+      "why": "Linux 版已经证明干净重写的 Rust 驱动能跑满硬件，现在把同样的路子搬到 Windows，是对闭源驱动生态的一次认真挑战。",
+      "caveat": "项目状态是早期架构和规划阶段，明确说了还不能安装、不能日常使用。这是长期实验，不是现在能碰的东西。"
     },
     {
       "name": "Wangdev0/ebti",
@@ -377,18 +379,18 @@
       ],
       "rank": 7,
       "readmeExcerpt": "Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. Try it Node 22 or newer. The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. What the demo says SOL is shown in SOL, not lamports. USDC is shown in USDC. ETH is shown in ETH. A stock with no decimals stays as the number in the file. Set `decimals` on the asset when you know them. The record underneath The sentence comes from one JSON record. `id` is a hash of that record. The sample below is the first Solana swap. | Field | In the sentence | | `account` | Who | | `action` | swapped, bought, sold, minted, moved, listed | | `a",
-      "summary": "把 Solana 交易、链上铸造和券商表格读成同一句话，每条记录还带可重算的证明，防止被改。",
-      "problem": "一个命令行工具，把不同来源的市场事件统一成“谁、做了什么、什么资产、什么时间”的句子，底层是带哈希的 JSON 记录，改动任何一行都会让证明对不上。",
-      "explanation": "一个命令行工具，把不同来源的市场事件统一成“谁、做了什么、什么资产、什么时间”的句子，底层是带哈希的 JSON 记录，改动任何一行都会让证明对不上。",
-      "example": "手上有交易所导出文件和链上记录，想快速核对某笔交易有没有被篡改，跑一下 verify 就知道所有记录是否对得上。",
-      "why": "它不追求大而全，而是把“可验证”做进每条记录里，这种轻量但较真的设计在行情工具里不多见。",
-      "caveat": "需要 Node 22 以上，主要面向命令行用户；资产精度要自己设置，设错会显示成原始数字。"
+      "summary": "把Solana、RobinhoodChain和表格文件里的交易记录，统一写成一句人话。",
+      "problem": "读入不同来源的市场事件，输出统一格式的一句话记录，比如谁在什么时间用什么换了什么。每条记录带哈希证明，改一个字段证明就对不上，可以用命令验证。",
+      "explanation": "读入不同来源的市场事件，输出统一格式的一句话记录，比如谁在什么时间用什么换了什么。每条记录带哈希证明，改一个字段证明就对不上，可以用命令验证。",
+      "example": "你手上有交易所导出的 CSV 和链上交易记录，想核对某笔交易，它会把两边都写成同一句话，你一眼就能看出谁对谁错。",
+      "why": "把链上数据和传统文件放进同一个可验证的记录格式里，这个思路比单纯做数据聚合多走了一步，对账和审计场景很实用。",
+      "caveat": "是命令行工具，需要 Node 22 以上，面向有一定技术基础的用户。项目才九天，支持的链和文件格式还比较有限。"
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "description": "去你妈的限速，百度网盘不限速下载！",
-      "stars": "1,495",
+      "stars": "1,498",
       "language": "Go",
       "topics": [
         "baidu",
@@ -399,7 +401,7 @@
         "baidupan"
       ],
       "createdAt": "2026-11-30T11:52:19Z",
-      "updatedAt": "2026-12-09T02:55:18Z",
+      "updatedAt": "2026-12-09T03:07:22Z",
       "sources": [
         {
           "type": "recent-search",
@@ -412,7 +414,7 @@
         "sourceCount": 1,
         "firstSeen": true,
         "previousAppearances": 0,
-        "starGrowth": 1495,
+        "starGrowth": 1498,
         "starGrowthRate": 0,
         "qualityScore": 21,
         "creative": []
@@ -428,17 +430,17 @@
       "selectionScore": 56,
       "selectionReasons": [
         "近 30 天首次发现",
-        "较上次记录增长 1495 Star"
+        "较上次记录增长 1498 Star"
       ],
       "rank": 8,
       "readmeExcerpt": "fuck_baidunetdisk Baidu Netdisk client accelerated download tool Unlimited acceleration tickets · Unlimited acceleration time Project · Releases · License 简体中文 | English | 日本語 > [!WARNING] > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it. Disclaimer > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files. 1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners. 2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid down",
-      "summary": "冲着百度网盘限速来的加速工具，号称不限时长，但装证书改代理，风险得自己掂量。",
-      "problem": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口来绕过限速，运行时会结束并重启百度网盘客户端，用 Go 写成。",
-      "explanation": "通过安装本地证书、修改客户端代理或系统 hosts、监听本地端口来绕过限速，运行时会结束并重启百度网盘客户端，用 Go 写成。",
-      "example": "下载大文件被限速卡住，想试试能不能跑满带宽，就得先接受它改系统网络设置这一套操作。",
-      "why": "名字和诉求都很直白，反映的是限速这件事长期没被官方解决；技术上它走的是中间人代理路线，不是简单改配置。",
-      "caveat": "高权限高风险：装证书、改 hosts、动客户端进程，README 自己也反复警告；非官方项目，随时可能失效。"
+      "summary": "绕过百度网盘限速的本地加速工具，装个证书改个代理，下载就不再被卡脖子。",
+      "problem": "在本地装一个证书、修改客户端代理或系统 hosts，拦截并加速百度网盘的下载流量，同时会重启客户端进程。用 Go 写，提供各平台安装包。",
+      "explanation": "在本地装一个证书、修改客户端代理或系统 hosts，拦截并加速百度网盘的下载流量，同时会重启客户端进程。用 Go 写，提供各平台安装包。",
+      "example": "你从百度网盘下一个大文件，官方客户端限速到几十 KB，用这个工具后能跑满带宽，不用买会员。",
+      "why": "限速是很多人的日常痛点，这个项目直接动手解决，而且把高风险操作和免责声明写得很清楚，态度比藏着掖着的好。",
+      "caveat": "需要安装本地证书、改代理、监听端口，属于高权限操作，有安全和隐私风险。非官方工具，可能随百度客户端更新失效，也可能违反服务条款。"
     }
   ],
-  "closing": "今天真正有分量的是本地推理这条线，两个引擎都在解决“硬件不够怎么办”。其余几个新项目想法大胆但都还早，看个方向就好，别急着上手。"
+  "closing": "今天最值得看的是本地推理这条线：Magnitude 和 Basalt 从两个方向拆显存墙，说明“在自己电脑上跑模型”正在从极客玩具变成正经工程问题。其余几个新项目野心不小但都还早，看看思路就好。"
 }

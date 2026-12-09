@@ -3,7 +3,7 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "stars": "13,264",
+    "stars": "13,294",
     "language": "Rust",
     "topics": [],
     "createdAt": null,
@@ -22,7 +22,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 13264,
+      "starGrowth": 13294,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -48,7 +48,7 @@
     "name": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": "4,642",
+    "stars": "4,650",
     "language": "C++",
     "topics": [],
     "createdAt": null,
@@ -67,7 +67,7 @@
       "sourceCount": 2,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 4642,
+      "starGrowth": 4650,
       "starGrowthRate": 0,
       "qualityScore": 12,
       "creative": []
@@ -90,66 +90,68 @@
     "readmeExcerpt": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. **Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms). - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64). - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64). - CUDA 13. - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not"
   },
   {
-    "name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "description": "No description",
-    "stars": "22,231",
-    "language": "Python",
-    "topics": [],
+    "name": "helm/helm",
+    "url": "https://github.com/helm/helm",
+    "description": "The Kubernetes Package Manager",
+    "stars": "30,753",
+    "language": "Go",
+    "topics": [
+      "chart",
+      "charts",
+      "cncf",
+      "helm",
+      "kubernetes"
+    ],
     "createdAt": null,
     "updatedAt": null,
     "sources": [
       {
         "type": "trending-daily",
-        "rank": 21
-      },
-      {
-        "type": "trending-weekly",
-        "rank": 6
+        "rank": 2
       }
     ],
     "signals": {
-      "sourceCount": 2,
+      "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 22231,
+      "starGrowth": 30753,
       "starGrowthRate": 0,
-      "qualityScore": 4,
+      "qualityScore": 12,
       "creative": []
     },
-    "family": "other",
+    "family": "infrastructure",
     "scores": {
-      "hot": 63,
-      "new": 22,
-      "discovery": 22
+      "hot": 59,
+      "new": 30,
+      "discovery": 35
     },
     "section": "hot",
     "sectionLabel": "今天值得看",
-    "selectionScore": 63,
+    "selectionScore": 59,
     "selectionReasons": [
-      "Daily Trending 第 21 名",
-      "Weekly Trending 第 6 名",
-      "近 30 天首次发现"
+      "Daily Trending 第 2 名",
+      "近 30 天首次发现",
+      "较上次记录增长 30753 Star"
     ],
     "rank": 3,
-    "readmeExcerpt": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request. It runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls. ⬇ macOS (Apple Silicon) macOS 12+ · signed & notarized · auto-updates ⬇ Windows 10/11 (x64) builds are not yet code-signed, so SmartScreen will warn; signing is in progress Open the app, add a model "
+    "readmeExcerpt": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm Charts - Create reproducible builds of your Kubernetes applications - Intelligently manage your Kubernetes manifest files - Manage releases of Helm packages Helm in a Handbasket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your laptop, CI/CD, or wherever you want it to run. - Charts are Helm packages that contain at least two things: - A description of the package (`Chart.yaml`) - One or more templates, which contain Kubernetes manifest files - Charts can be stored on disk, or fetched from remote chart repositories (like Debian or RedHat packages) Helm Development and Stable Versions Helm v4 is the current stable release, developed on the `main` branch. Helm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026. Install Binary"
   },
   {
     "name": "RitOnchain/awesome-claude-trading",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "description": "Curated list of awesome Claude trading resources.",
-    "stars": "968",
+    "stars": "1,001",
     "language": "Python",
     "topics": [
       "algorithmic-trading",
       "claude"
     ],
     "createdAt": "2026-12-08T10:52:45Z",
-    "updatedAt": "2026-12-09T02:55:18Z",
+    "updatedAt": "2026-12-09T03:11:05Z",
     "sources": [
       {
         "type": "recent-search",
-        "rank": 29
+        "rank": 27
       }
     ],
     "signals": {
@@ -158,7 +160,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 968,
+      "starGrowth": 1001,
       "starGrowthRate": 0,
       "qualityScore": 19,
       "creative": []
@@ -175,7 +177,7 @@
     "selectionReasons": [
       "创建约 1 天",
       "近 30 天首次发现",
-      "较上次记录增长 968 Star"
+      "较上次记录增长 1001 Star"
     ],
     "rank": 4,
     "readmeExcerpt": "**🗺️ Learning map** &nbsp;·&nbsp; **📈 Strategies** &nbsp;·&nbsp; **🧪 Code** &nbsp;·&nbsp; **🤖 Claude** &nbsp;·&nbsp; **🧯 Backtesting** &nbsp;·&nbsp; **🪙 On-chain** &nbsp;·&nbsp; **🎯 Interviews** ⭐ If this helps you, star the repo so others can find it, and follow @RitOnchain for a new free resource almost every day. ⚡ What is this? A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page. - 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next - 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper - 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline) - 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails - 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up - 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets -"
@@ -184,7 +186,7 @@
     "name": "atomsprout/vphone-windows",
     "url": "https://github.com/atomsprout/vphone-windows",
     "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "stars": "1,306",
+    "stars": "1,309",
     "language": "PowerShell",
     "topics": [
       "arm64",
@@ -197,7 +199,7 @@
       "tcg"
     ],
     "createdAt": "2026-12-06T02:37:02Z",
-    "updatedAt": "2026-12-09T02:51:46Z",
+    "updatedAt": "2026-12-09T03:10:23Z",
     "sources": [
       {
         "type": "recent-search",
@@ -210,7 +212,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1306,
+      "starGrowth": 1309,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -227,7 +229,7 @@
     "selectionReasons": [
       "创建约 3 天",
       "近 30 天首次发现",
-      "较上次记录增长 1306 Star"
+      "较上次记录增长 1309 Star"
     ],
     "rank": 5,
     "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.6, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b"
@@ -236,7 +238,7 @@
     "name": "nvdriver/nvdriver-windows",
     "url": "https://github.com/nvdriver/nvdriver-windows",
     "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-    "stars": "940",
+    "stars": "946",
     "language": "Rust",
     "topics": [
       "driver",
@@ -249,7 +251,7 @@
       "windows"
     ],
     "createdAt": "2026-12-03T00:52:13Z",
-    "updatedAt": "2026-12-09T02:55:24Z",
+    "updatedAt": "2026-12-09T03:11:10Z",
     "sources": [
       {
         "type": "recent-search",
@@ -262,7 +264,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 940,
+      "starGrowth": 946,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -279,7 +281,7 @@
     "selectionReasons": [
       "创建约 6 天",
       "近 30 天首次发现",
-      "较上次记录增长 940 Star"
+      "较上次记录增长 946 Star"
     ],
     "rank": 6,
     "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr"
@@ -342,7 +344,7 @@
     "name": "Futureppo/fuck_baidunetdisk",
     "url": "https://github.com/Futureppo/fuck_baidunetdisk",
     "description": "去你妈的限速，百度网盘不限速下载！",
-    "stars": "1,495",
+    "stars": "1,498",
     "language": "Go",
     "topics": [
       "baidu",
@@ -353,7 +355,7 @@
       "baidupan"
     ],
     "createdAt": "2026-11-30T11:52:19Z",
-    "updatedAt": "2026-12-09T02:55:18Z",
+    "updatedAt": "2026-12-09T03:07:22Z",
     "sources": [
       {
         "type": "recent-search",
@@ -366,7 +368,7 @@
       "sourceCount": 1,
       "firstSeen": true,
       "previousAppearances": 0,
-      "starGrowth": 1495,
+      "starGrowth": 1498,
       "starGrowthRate": 0,
       "qualityScore": 21,
       "creative": []
@@ -382,7 +384,7 @@
     "selectionScore": 56,
     "selectionReasons": [
       "近 30 天首次发现",
-      "较上次记录增长 1495 Star"
+      "较上次记录增长 1498 Star"
     ],
     "rank": 8,
     "readmeExcerpt": "fuck_baidunetdisk Baidu Netdisk client accelerated download tool Unlimited acceleration tickets · Unlimited acceleration time Project · Releases · License 简体中文 | English | 日本語 > [!WARNING] > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it. Disclaimer > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files. 1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners. 2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid down"
