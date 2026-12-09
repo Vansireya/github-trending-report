@@ -1,0 +1,399 @@
+[
+  {
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars": "13,223",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 11
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 13223,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 72,
+      "new": 30,
+      "discovery": 30
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 72,
+    "selectionReasons": [
+      "Daily Trending 第 11 名",
+      "Weekly Trending 第 7 名",
+      "近 30 天首次发现"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: - **macOS:** Apple silicon · Intel - **Windows:** x64 - **Linux x64:** .deb · .rpm · .pkg.tar.zst - **Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. Why Magnitude? - **Use your whole machine:** streams experts from RAM and SSD, not just your GPU - **Tuned to your chip:** compiles and optimizes kernels per model on your exact hardware - **Works out of the box:** configures itself for your machine, no flags or manual tuning - **Built for concurrent agents:** flexing KV memory and shared prefix caches - **Works with your agent:** one click connects Pi, OpenCode, Hermes, Codex, and more - **Free, private, open source:** no token "
+  },
+  {
+    "name": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "stars": "4,631",
+    "language": "C++",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 17
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 4631,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 68,
+      "new": 30,
+      "discovery": 30
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 68,
+    "selectionReasons": [
+      "Daily Trending 第 17 名",
+      "Weekly Trending 第 4 名",
+      "近 30 天首次发现"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. **Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms). - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64). - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64). - CUDA 13. - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "description": "No description",
+    "stars": "22,219",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 21
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 22219,
+      "starGrowthRate": 0,
+      "qualityScore": 4,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 63,
+      "new": 22,
+      "discovery": 22
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 63,
+    "selectionReasons": [
+      "Daily Trending 第 21 名",
+      "Weekly Trending 第 6 名",
+      "近 30 天首次发现"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request. It runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls. ⬇ macOS (Apple Silicon) macOS 12+ · signed & notarized · auto-updates ⬇ Windows 10/11 (x64) builds are not yet code-signed, so SmartScreen will warn; signing is in progress Open the app, add a model "
+  },
+  {
+    "name": "atomsprout/vphone-windows",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "stars": "1,300",
+    "language": "PowerShell",
+    "topics": [
+      "arm64",
+      "emulator",
+      "ios",
+      "iphone",
+      "metal",
+      "qemu",
+      "reverse-engineering",
+      "tcg"
+    ],
+    "createdAt": "2026-12-06T02:37:02Z",
+    "updatedAt": "2026-12-09T02:24:22Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 13
+      }
+    ],
+    "signals": {
+      "ageDays": 3,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1300,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 81,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 81,
+    "selectionReasons": [
+      "创建约 3 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1300 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.6, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b"
+  },
+  {
+    "name": "nvdriver/nvdriver-windows",
+    "url": "https://github.com/nvdriver/nvdriver-windows",
+    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "stars": "935",
+    "language": "Rust",
+    "topics": [
+      "driver",
+      "gpu",
+      "no-std",
+      "nvdriver",
+      "open-source",
+      "rust",
+      "wddm",
+      "windows"
+    ],
+    "createdAt": "2026-12-03T00:52:13Z",
+    "updatedAt": "2026-12-09T02:22:17Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 29
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 935,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 15,
+      "new": 76,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 76,
+    "selectionReasons": [
+      "创建约 6 天",
+      "近 30 天首次发现",
+      "较上次记录增长 935 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "nvdriver-windows — The Official Unofficial NVIDIA Windows Driver > **Platform:** This is the **Windows** driver repository. For Linux, see **`nvdriver/nvdriver`**. **A 100% Rust, clean-room, open-source, high-performance Windows GPU driver for CUDA, Desktop, and Gaming — built on the architecture and hardware research of `nvdriver/nvdriver`.** > **Project Status: Early Architecture & Planning** > `nvdriver-windows` is in its initial design and foundation phase. It is **not** yet installable or ready for daily-driver desktop, gaming, or CUDA use. Vision & Goals `nvdriver/nvdriver` proved that a clean-room `#![no_std]` Rust kernel driver can achieve full hardware parity — and unlock artificial software limits — on real NVIDIA silicon on Linux. **`nvdriver-windows`** builds on that foundation with one ambitious goal: **deliver a complete, fast, 100% Rust, open-source NVIDIA driver for Windows covering CUDA, Desktop, and Gaming.** Core Objectives 1. **Full CUDA, Desktop & Gaming Driver** - **Desktop:** Native Windows Display Driver Model (WDDM) kernel miniport interfacing with `dxgkrnl.sys`, targeting smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refr"
+  },
+  {
+    "name": "Futureppo/fuck_baidunetdisk",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "stars": "1,486",
+    "language": "Go",
+    "topics": [
+      "baidu",
+      "baidu-api",
+      "baidu-netdisk",
+      "baidu-pan",
+      "baidunetdisk",
+      "baidupan"
+    ],
+    "createdAt": "2026-11-30T11:52:19Z",
+    "updatedAt": "2026-12-09T02:24:28Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "ageDays": 9,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1486,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 72,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 72,
+    "selectionReasons": [
+      "创建约 9 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1486 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "fuck_baidunetdisk Baidu Netdisk client accelerated download tool Unlimited acceleration tickets · Unlimited acceleration time Project · Releases · License 简体中文 | English | 日本語 > [!WARNING] > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it. Disclaimer > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files. 1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners. 2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid down"
+  },
+  {
+    "name": "Wangdev0/ebti",
+    "url": "https://github.com/Wangdev0/ebti",
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "stars": "1,153",
+    "language": "TypeScript",
+    "topics": [
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum",
+      "market-data",
+      "open-source",
+      "solana"
+    ],
+    "createdAt": "2026-11-30T16:12:36Z",
+    "updatedAt": "2026-12-08T11:10:45Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 23
+      }
+    ],
+    "signals": {
+      "ageDays": 9,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1153,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 72,
+      "discovery": 65
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 65,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 1153 Star",
+      "轻量工具"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. Try it Node 22 or newer. The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. What the demo says SOL is shown in SOL, not lamports. USDC is shown in USDC. ETH is shown in ETH. A stock with no decimals stays as the number in the file. Set `decimals` on the asset when you know them. The record underneath The sentence comes from one JSON record. `id` is a hash of that record. The sample below is the first Solana swap. | Field | In the sentence | | `account` | Who | | `action` | swapped, bought, sold, minted, moved, listed | | `a"
+  },
+  {
+    "name": "Henglie/Evihcra",
+    "url": "https://github.com/Henglie/Evihcra",
+    "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+    "stars": "934",
+    "language": "C++",
+    "topics": [
+      "7z",
+      "anti-compression",
+      "archiver",
+      "cli",
+      "compression",
+      "cpp",
+      "deflate",
+      "educational"
+    ],
+    "createdAt": "2026-11-28T11:45:22Z",
+    "updatedAt": "2026-12-09T02:08:08Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 30
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 934,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 69,
+      "discovery": 65
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 65,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 934 Star",
+      "轻量工具"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "简体中文 · 日本語 · 한국어 · English · Français · Русский · العربية · Türkçe 不压缩包 · Evihcra 把文件压得更大，还能正常解压。 不塞无效数据，使用标准归档格式。纯本地运行，原生 Windows 界面，支持命令行。 📥 下载 - GitHub Releases：v0.1.3 - Windows x64 / x86 / ARM64、Linux x64 CLI、macOS Universal、Android 测试包；完整包均由 Evihcra 自己编码，前五包约 **10 MiB**。Android 三架构 APK 本身超过 10 MiB，完整包约 **24 MiB**；附 `SHA256SUMS.txt`。构建状态见 Actions。 - 百度网盘下载：https://pan.baidu.com/s/1EH207Hm-uszWzZke2Tq7gg?pwd=0000 - 夸克网盘下载：https://pan.quark.cn/s/886145399d4d ✨ 它能做什么 - 把文件或文件夹生成 **比原始数据更大的压缩包**，让普通解压软件（如：winrar、7z、360解压、winzip、好压、快压）正常还原原文件。 - 输入目标比例（例如 `300%`）或目标体积（例如 `10 MiB`），先预估产物大小和实际可达结果，再生成文件。 - 勾选“最大化”，让当前编码模板尽量发挥“低效率”：DEFLATE 每字节一个块、每块用 RFC 1951 允许的最宽动态表头，原始流约 **28950%**（GZIP 多 Member 串联约 **31000%**）；XZ 每字节一个带 SHA-256 校验的 4 过滤器独立 Stream，约 **11200%**；7z LZMA2 每字节一个 LZMA 编码块，约 **1200%**；Bloatli 11 级渐近可达 **96250%**；BZip2 每字节 6 组多米诺链码表，约 **522300%**（详见 压缩率上下限数学证明）。 - 流式读写与加密，默认不设输入、输出大小或块数上限；大 ZIP 自动使用 ZIP64。 - 创建 ZIP、7z、gzip、zlib、XZ，以及目录用的 TAR 组合格式。 - 使用 ZIP AES-256、ZipCrypto 或 7z AES-256 保护内容。 - CLI 提供预估、生成、JSON 输出和严格误差容限，便于脚本与 AI 调用。 - docx / xlsx / pptx 可以重编码内部 ZIP，保留文档部件内容，继续以原文档格式打开。 - 界面和 CLI 支持中、日、韩、英、法、俄、阿、土八语言；阿拉伯语提供 RTL 布局。 可以拿来研究编码开销、构造归档测试样本、做哈夫曼编码实验，也可以只是拖几个文件进"
+  }
+]

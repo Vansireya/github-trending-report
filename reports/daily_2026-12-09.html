@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=0.72">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
+    } catch (error) {
+      document.documentElement.dataset.theme = 'cream';
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
+  <title>GitHub 简报 - 2026年12月9日星期三</title>
+  <script src="../data/ranking_data.js"></script>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=f2176dca">
+</head>
+<body data-report-base-path="" data-report-date="2026-12-09">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-09">2026年12月9日星期三</time><span class="daily-thread">本地跑大模型与几个不按常理出牌的小工具</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>71</strong><small>/100</small></div>
+          <div class="theme-picker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">☼</button>
+            <div class="theme-menu" id="themeMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油</button><button type="button" role="menuitemradio" data-theme-choice="sage">浅绿</button><button type="button" role="menuitemradio" data-theme-choice="blue">雾蓝</button><button type="button" role="menuitemradio" data-theme-choice="pink">淡粉</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--hot" aria-labelledby="section-hot">
+  <header class="project-section-heading">
+    <div class="project-section-tab"><h2 id="section-hot">今天值得看</h2><span>3</span></div>
+    <p>先看这三个</p>
+  </header>
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 magnitudedev/magnitude" data-project-name="magnitudedev/magnitude" data-project-url="https://github.com/magnitudedev/magnitude" data-project-summary="把大模型拆开摊到显卡、内存和硬盘上跑，普通 Mac 和 PC 也能带得动，不用先换机器。" data-project-stars="13,223" data-language="Rust">
+  <div class="project-card-header">
+    <div class="rank-badge">1</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude</a>
+        <span class="star-pill" aria-label="13,223 stars">★ 13,223</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 magnitudedev/magnitude" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--hot">今日热榜</span>
+  <p class="project-summary">把大模型拆开摊到显卡、内存和硬盘上跑，普通 Mac 和 PC 也能带得动，不用先换机器。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-magnitudedev-magnitude">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">01</span>
+        <div><a class="detail-project-name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude</a><p>把大模型拆开摊到显卡、内存和硬盘上跑，普通 Mac 和 PC 也能带得动，不用先换机器。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>一个本地推理引擎，模型放不下显存时，会把部分内容分流到内存和固态硬盘，并按你的芯片现场编译优化。装好后能一键接到 Pi、OpenCode、Codex 等常用智能体上。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>手头只有一台内存不算大的笔记本，想本地跑个开源模型写代码或整理资料，不用折腾一堆参数，装完直接用。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“显存不够就跑不了”这道坎绕开了，还同时覆盖苹果、英伟达、AMD、Intel 和纯 CPU，方向比单卡优化更通用。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是能用的成品，但分流到硬盘后速度会明显下降，适合尝鲜和轻量任务，别指望替代大显存机器。</p></section>
+      <div class="detail-sheet-footer"><span>★ 13,223 · Rust</span><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 jesdga95/basalt" data-project-name="jesdga95/basalt" data-project-url="https://github.com/jesdga95/basalt" data-project-summary="专为英伟达新架构显卡写的本地推理引擎，显存装不下的部分自动挪到内存，还。" data-project-stars="4,631" data-language="C++">
+  <div class="project-card-header">
+    <div class="rank-badge">2</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">basalt</a>
+        <span class="star-pill" aria-label="4,631 stars">★ 4,631</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 jesdga95/basalt" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--hot">今日热榜</span>
+  <p class="project-summary">专为英伟达新架构显卡写的本地推理引擎，显存装不下的部分自动挪到内存，还。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-jesdga95-basalt">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">02</span>
+        <div><a class="detail-project-name" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">basalt</a><p>专为英伟达新架构显卡写的本地推理引擎，显存装不下的部分自动挪到内存，还。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>面向 Blackwell 显卡的本地大模型运行器，支持 Linux、Windows 和 DGX Spark 这类小机器。显存放不下的专家层放系统内存，服务端说 OpenAI 和 Anthropic 的接口。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>刚入手一张新卡或一台 DGX Spark，想跑 Qwen、DeepSeek 这类开源模型，又不想自己拼推理环境。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>新卡刚上市时软件往往跟不上，它直接对准新架构做适配，还主动求测试算力，说明生态还在早期补位阶段。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>门槛很硬：必须是 Blackwell 显卡加 CUDA 13，老卡和普通电脑完全用不上，属于特定硬件的先行工具。</p></section>
+      <div class="detail-sheet-footer"><span>★ 4,631 · C++</span><a href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 andrewyng/openworker" data-project-name="andrewyng/openworker" data-project-url="https://github.com/andrewyng/openworker" data-project-summary="一个桌面AI助手，能查资料、写东西、审代码，还能按你设的权限决定哪些动。" data-project-stars="22,219" data-language="Python">
+  <div class="project-card-header">
+    <div class="rank-badge">3</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">openworker</a>
+        <span class="star-pill" aria-label="22,219 stars">★ 22,219</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 andrewyng/openworker" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--hot">今日热榜</span>
+  <p class="project-summary">一个桌面AI助手，能查资料、写东西、审代码，还能按你设的权限决定哪些动。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-andrewyng-openworker">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">03</span>
+        <div><a class="detail-project-name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">openworker</a><p>一个桌面AI助手，能查资料、写东西、审代码，还能按你设的权限决定哪些动。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>桌面应用加一套开发工具包，模型可以用云端也可以本地跑。智能体执行命令时可放进沙箱，敏感操作需要你点头。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>让它整理一个文件夹、起草一份简报，或者先审一遍待合并的代码改动，再决定要不要放行。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把“权限审批”做进日常 AI 助手，比单纯堆功能更贴近真实办公场景，也回应了让 AI 动你电脑的顾虑。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>Windows 版还没代码签名，安装会被系统警告；简介信息有限，成熟度还得实际用过才知道。</p></section>
+      <div class="detail-sheet-footer"><span>★ 22,219 · Python</span><a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--new" aria-labelledby="section-new">
+  <header class="project-section-heading">
+    <div class="project-section-tab"><h2 id="section-new">新来的</h2><span>3</span></div>
+    <p>刚出现的新面孔</p>
+  </header>
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 atomsprout/vphone-windows" data-project-name="atomsprout/vphone-windows" data-project-url="https://github.com/atomsprout/vphone-windows" data-project-summary="在Windows上开一个窗口跑完整iOS，画面由显卡渲染，像用一台虚拟iPhone。" data-project-stars="1,300" data-language="PowerShell">
+  <div class="project-card-header">
+    <div class="rank-badge">4</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">vphone-windows</a>
+        <span class="star-pill" aria-label="1,300 stars">★ 1,300</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>PowerShell</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 atomsprout/vphone-windows" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--new">新项目</span>
+  <p class="project-summary">在Windows上开一个窗口跑完整iOS，画面由显卡渲染，像用一台虚拟iPhone。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-atomsprout-vphone-windows">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">04</span>
+        <div><a class="detail-project-name" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">vphone-windows</a><p>在Windows上开一个窗口跑完整iOS，画面由显卡渲染，像用一台虚拟iPhone。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>把 Linux 上的虚拟 iPhone 方案搬到 Windows，用 QEMU 翻译指令、把苹果图形接口转到 Vulkan 上，不依赖 WSL 或虚拟机。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想在电脑上同时看 iPhone 16 和折叠屏两种形态的界面，或者研究 iOS 应用在桌面窗口里的表现。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把 iOS 当普通窗口程序跑，思路少见；而且明确标注只是可行性验证，这种坦白反而让人想看看它走到哪一步。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>0.5.6 早期版本，只在一台机器上验证过，速度不快，手机镜像还得自己做，离日常使用很远。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,300 · PowerShell</span><a href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 nvdriver/nvdriver-windows" data-project-name="nvdriver/nvdriver-windows" data-project-url="https://github.com/nvdriver/nvdriver-windows" data-project-summary="用Rust从零写的英伟达Windows驱动，目标是覆盖CUDA、桌面和游戏，目前还。" data-project-stars="935" data-language="Rust">
+  <div class="project-card-header">
+    <div class="rank-badge">5</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/nvdriver/nvdriver-windows" target="_blank" rel="noopener noreferrer">nvdriver-windows</a>
+        <span class="star-pill" aria-label="935 stars">★ 935</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 nvdriver/nvdriver-windows" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--new">新项目</span>
+  <p class="project-summary">用Rust从零写的英伟达Windows驱动，目标是覆盖CUDA、桌面和游戏，目前还。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-nvdriver-nvdriver-windows">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">05</span>
+        <div><a class="detail-project-name" href="https://github.com/nvdriver/nvdriver-windows" target="_blank" rel="noopener noreferrer">nvdriver-windows</a><p>用Rust从零写的英伟达Windows驱动，目标是覆盖CUDA、桌面和游戏，目前还。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>基于 Linux 版同项目的硬件研究，重写 Windows 显示驱动，计划对接系统显示框架，支持多屏、HDR 和高刷新率。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>对显卡驱动底层好奇的人，可以看一个开源驱动怎么从零规划桌面显示和计算两条线。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>显卡驱动长期是闭源黑盒，用 Rust 重写并公开设计，哪怕只是规划阶段，也有观察价值。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>明确处于早期架构阶段，还不能安装，更不能日常打游戏或跑 CUDA，现在只能当技术路线图看。</p></section>
+      <div class="detail-sheet-footer"><span>★ 935 · Rust</span><a href="https://github.com/nvdriver/nvdriver-windows" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 Futureppo/fuck_baidunetdisk" data-project-name="Futureppo/fuck_baidunetdisk" data-project-url="https://github.com/Futureppo/fuck_baidunetdisk" data-project-summary="给百度网盘客户端做本地加速的小工具，号称不限速，但安装证书、改代理这些操作风险不低。" data-project-stars="1,486" data-language="Go">
+  <div class="project-card-header">
+    <div class="rank-badge">6</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Futureppo/fuck_baidunetdisk" target="_blank" rel="noopener noreferrer">fuck_baidunetdisk</a>
+        <span class="star-pill" aria-label="1,486 stars">★ 1,486</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Go</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Futureppo/fuck_baidunetdisk" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--new">新项目</span>
+  <p class="project-summary">给百度网盘客户端做本地加速的小工具，号称不限速，但安装证书、改代理这些操作风险不低。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-futureppo-fuck-baidunetdisk">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">06</span>
+        <div><a class="detail-project-name" href="https://github.com/Futureppo/fuck_baidunetdisk" target="_blank" rel="noopener noreferrer">fuck_baidunetdisk</a><p>给百度网盘客户端做本地加速的小工具，号称不限速，但安装证书、改代理这些操作风险不低。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>通过本地证书、代理或 hosts 改写，拦截并加速网盘客户端的下载流量，会监听本地端口并重启客户端进程。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>下载大文件时嫌限速太慢，愿意自己承担风险，在个人电脑上试一下加速效果。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“限速”这个老痛点摆上台面，README 也把高风险操作写得很直白，态度比藏着掖着强。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>需要装本地证书、改系统设置，属于高权限操作，且是非官方项目，账号和系统安全风险要自己掂量。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,486 · Go</span><a href="https://github.com/Futureppo/fuck_baidunetdisk" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--discovery" aria-labelledby="section-discovery">
+  <header class="project-section-heading">
+    <div class="project-section-tab"><h2 id="section-discovery">私心推荐</h2><span>2</span></div>
+    <p>不只看热度</p>
+  </header>
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 Wangdev0/ebti" data-project-name="Wangdev0/ebti" data-project-url="https://github.com/Wangdev0/ebti" data-project-summary="把不同链上的交易和表格里的买卖记录，统一写成一句人话，还能验证记录有没有被改过。" data-project-stars="1,153" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="rank-badge">7</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">ebti</a>
+        <span class="star-pill" aria-label="1,153 stars">★ 1,153</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Wangdev0/ebti" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--discovery">编辑推荐</span>
+  <p class="project-summary">把不同链上的交易和表格里的买卖记录，统一写成一句人话，还能验证记录有没有被改过。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-wangdev0-ebti">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">07</span>
+        <div><a class="detail-project-name" href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">ebti</a><p>把不同链上的交易和表格里的买卖记录，统一写成一句人话，还能验证记录有没有被改过。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>读入 Solana、Robinhood Chain 和文件数据，归一成“谁、做了什么、什么资产、什么时间”的记录，每条带可重算的证明。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>手里有交易所导出的表格和链上记录，想合成一份能核对、不怕被改的流水账。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把跨来源的市场事件压成同一句话再加校验，比单纯做数据看板更接近“可审计”这件事。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>偏开发者工具，要 Node 22 以上，命令行操作；普通投资者上手需要一点技术底子。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,153 · TypeScript</span><a href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 Henglie/Evihcra" data-project-name="Henglie/Evihcra" data-project-url="https://github.com/Henglie/Evihcra" data-project-summary="反着来的压缩工具：把文件压得更大，还能被普通解压软件正常还原，纯属技术趣味。" data-project-stars="934" data-language="C++">
+  <div class="project-card-header">
+    <div class="rank-badge">8</div>
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Henglie/Evihcra" target="_blank" rel="noopener noreferrer">Evihcra</a>
+        <span class="star-pill" aria-label="934 stars">★ 934</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Henglie/Evihcra" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <span class="editorial-tag editorial-tag--discovery">编辑推荐</span>
+  <p class="project-summary">反着来的压缩工具：把文件压得更大，还能被普通解压软件正常还原，纯属技术趣味。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-henglie-evihcra">
+      <div class="detail-sheet-heading">
+        <span class="detail-rank">08</span>
+        <div><a class="detail-project-name" href="https://github.com/Henglie/Evihcra" target="_blank" rel="noopener noreferrer">Evihcra</a><p>反着来的压缩工具：把文件压得更大，还能被普通解压软件正常还原，纯属技术趣味。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>用标准归档格式，通过低效编码把产物撑大，可指定目标比例或体积，支持 ZIP、7z、gzip、XZ 等，带图形界面和命令行。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想造一个体积夸张但能正常解压的测试包，或者拿来做编码开销和哈夫曼编码的教学演示。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把压缩格式的规则反过来用，还给出压缩率上限的数学说明，属于少见但讲得清楚的极客玩具。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是实验性趣味工具，不是日常压缩软件；生成超大文件会占空间，别拿重要数据随手试。</p></section>
+      <div class="detail-sheet-footer"><span>★ 934 · C++</span><a href="https://github.com/Henglie/Evihcra" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <section class="discoveries-panel" aria-label="近期新发现"><span>板边发现</span><ol id="discoveryList"><li>加载中…</li></ol></section>
+        </aside>
+      </div>
+
+      <details class="date-picker-details"><summary>按日期查找</summary>
+    <div class="date-filter-container">
+      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
+        <option value="">年</option><option value="2026">2026</option>
+      </select>
+      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
+        <option value="">月</option>
+      </select>
+      <select id="daySelect" class="date-select">
+        <option value="">日</option>
+      </select>
+      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
+    </div>
+    <div id="availableDatesData" style="display:none;">["2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09"]</div>
+  </details>
+      <img class="board-holiday-photo" src="../src/templates/assets/corner-holiday.png" alt="" aria-hidden="true">
+      <img class="board-extra-photo" src="../src/templates/assets/corner-rain.png" alt="" aria-hidden="true">
+      <img class="board-corner-photo" src="../src/templates/assets/corner-reading.png" alt="" aria-hidden="true">
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
+      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
+      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+    </section>
+  </div>
+
+  <footer class="site-footer"><span>私人开源剪报 · 每日自动更新</span><a href="https://github.com/Vansireya/github-trending-report" target="_blank" rel="noopener noreferrer">源码 ↗</a></footer>
+  <script src="../src/templates/script-v2.js?v=6dc5e14f"></script>
+</body>
+</html>
