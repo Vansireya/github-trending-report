@@ -23,7 +23,7 @@
 
 - Scraped repository name, URL, stars, language, and ranking are authoritative. AI output may add editorial fields but must not replace scraped facts.
 - Discovery selection must retain `section`, numeric scores, signals, sources, and human-readable selection reasons. Do not fabricate novelty or growth when history is unavailable.
-- Section labels shown to readers are `今天值得看`, `新来的`, and `私心推荐`; keep the stored section keys `hot`, `new`, and `discovery` stable. Homepage summary lengths are part of the rendering contract and must stay synchronized between the AI prompt, validation, CSS line clamps, and tests.
+- Keep the stored section keys `hot`, `new`, and `discovery` stable, but do not render section labels, counts, or project rank numbers on the homepage. The desktop homepage uses compact `3 + 3 + 2` rows. Homepage summary lengths are part of the rendering contract and must stay synchronized between the AI prompt, validation, CSS line clamps, and tests.
 - Parse `--date` through `src/infrastructure/cli.js`; use `YYYY-MM-DD` and do not duplicate date parsing in entry points.
 - Generated artifacts include `data/candidates_*.json`, `data/trending_*.json`, `data/ranking_data.js`, `data/history_dates.json`, `reports/daily_*`, and `index.html`. Rebuild them with project commands instead of hand-editing repeated content.
 - Never log or persist API keys, tokens, authorization headers, or `.env` contents.

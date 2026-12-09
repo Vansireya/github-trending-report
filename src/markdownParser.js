@@ -154,7 +154,12 @@ function convertMarkdownToHTML(markdown, repositories = []) {
       result = result.replace(p.original, p.remainingContent);
       continue;
     }
-    const summary = decodeHTMLEntities(repository.summary || p.data.summary || '');
+    let summary = decodeHTMLEntities(repository.summary || p.data.summary || '');
+    const sourceDescription = String(repository.description || '').trim();
+    if (/资料不足|信息不足|no description/i.test(summary) && sourceDescription && !/^(?:no description|暂无描述)$/i.test(sourceDescription)) {
+      p.data.summary = sourceDescription;
+      summary = sourceDescription;
+    }
     if (/资料不足|信息不足|no description/i.test(summary)) {
       result = result.replace(p.original, p.remainingContent);
       continue;
@@ -214,22 +219,14 @@ function convertMarkdownToHTML(markdown, repositories = []) {
 }
 
 function buildProjectSections(projects) {
-  const definitions = [
-    ['hot', '今天值得看', '先看这三个'],
-    ['new', '新来的', '刚出现的新面孔'],
-    ['discovery', '私心推荐', '不只看热度']
-  ];
+  const cards = [...projects];
+  const rows = [cards.slice(0, 3), cards.slice(3, 6), cards.slice(6, 8)];
 
-  return definitions.map(([section, title, note]) => {
-    const cards = projects.filter(project => project.section === section);
+  return rows.map((row, index) => {
+    const cards = row;
     if (cards.length === 0) return '';
-    const sectionNote = section === 'hot' && cards.length !== 3 ? `先看这${cards.length === 2 ? '两' : cards.length}个` : note;
     const content = cards.map(project => project.cardHTML).join('\n');
-    return `<section class="project-section project-section--${section} project-section--count-${cards.length}" aria-labelledby="section-${section}">
-  <header class="project-section-heading">
-    <div class="project-section-tab"><h2 id="section-${section}">${title}</h2><span>${cards.length}</span></div>
-    <p>${sectionNote}</p>
-  </header>
+    return `<section class="project-section project-section--row-${index + 1} project-section--count-${cards.length}" aria-label="精选项目第 ${index + 1} 行">
   <div class="project-section-grid">${content}</div>
 </section>`;
   }).join('\n');
@@ -306,7 +303,6 @@ function generateProjectCard(projectData) {
   return `
 <article class="project-card${layoutClass}${sectionClass}" tabindex="0" role="button" aria-label="展开阅读 ${name}" data-project-name="${name}" data-project-url="${url}" data-project-summary="${summary}" data-project-stars="${stars}" data-language="${language}">
   <div class="project-card-header">
-    <div class="rank-badge">${rank || 'NEW'}</div>
     <div class="project-identity">
       <div class="project-title-line">
         <a class="project-name" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a>

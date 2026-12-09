@@ -69,6 +69,10 @@ test('uses section-specific homepage summary lengths', () => {
 });
 
 test('rejects homepage summaries that cannot fit their assigned card', () => {
+  assert.throws(
+    () => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '资料不足，先保留观察' }]),
+    /没有可展示的首页摘要/
+  );
   assert.doesNotThrow(() => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]));
   assert.equal(fitSummaryToCard('长'.repeat(56), { section: 'hot', rank: 2 }).length, 36);
   assert.equal(

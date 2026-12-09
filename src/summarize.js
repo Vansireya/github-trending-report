@@ -83,7 +83,7 @@ async function generateDailyReport(openai, trendingData) {
 
 事实约束：
 1. 只能使用输入中的仓库名称、简介、README 摘要、主题、语言、Star 和排名，不得虚构作者背景、性能、功能或采用情况。
-2. 优先从 README 摘要提取具体功能。确实信息不足时，summary 写“资料不足，先保留观察”，其余说明字段留空；不要把缺失信息扩写成废话。
+2. 优先从 README 摘要提取具体功能。只要输入里还有简介、README 摘要或主题，就必须据此写出具体 summary，不得写“资料不足”。只有这些字段全部为空时，才写“资料不足，先保留观察”，其余说明字段留空；不要把缺失信息扩写成废话。
 3. 不寒暄，不写“大家好”“各位打工人”“欢迎收看”“话不多说”“开整”“上菜”等串场话术。
 4. 标题直接写主题本身，不以“今日”“GitHub 狠活”“GitHub 热榜”“GitHub 日报”等栏目名开头，并禁止使用“狠活”“炸裂”“颠覆”等营销词。
 5. 语气像朋友看完项目后，顺手告诉读者“它有什么意思”：轻快、自然、有一点好奇心，可以用“想……？”“像……一样”“顺手”“不用折腾”等日常表达，但不要卖萌或硬玩梗。少用“帮助”“增强”“实现”“赋能”“用于……”“围绕……构建”“一个近期受到关注的……”等产品目录腔。
@@ -173,7 +173,9 @@ function fitSummaryToCard(summary, repository) {
 
 function validateCardCopyLengths(projects) {
   projects.forEach(project => {
-    if (project.summary === '资料不足，先保留观察') return;
+    if (/资料不足|信息不足|no description/i.test(project.summary)) {
+      throw new Error(`${project.name} 没有可展示的首页摘要`);
+    }
     const range = getSummaryLengthRange(project);
     if (!range) return;
     const length = countDisplayCharacters(project.summary);

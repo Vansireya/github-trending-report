@@ -44,6 +44,14 @@ function qualityScore(candidate) {
   return score;
 }
 
+function hasEditorialSource(candidate) {
+  const description = String(candidate.description || '').trim();
+  return Boolean(
+    (description && !/^(?:no description|暂无描述)$/i.test(description)) ||
+    (candidate.topics || []).length > 0
+  );
+}
+
 function creativeSignals(candidate) {
   const text = `${candidate.name} ${candidate.description} ${(candidate.topics || []).join(' ')}`.toLowerCase();
   const rules = [
@@ -132,9 +140,10 @@ function reasonsFor(candidate, section) {
 }
 
 function selectDiscoveryRepositories(candidates, historyPools, quotas = { hot: 3, new: 3, discovery: 2 }) {
-  const scored = candidates.every(candidate => candidate.scores && candidate.signals)
+  const scoredCandidates = candidates.every(candidate => candidate.scores && candidate.signals)
     ? candidates
     : scoreCandidates(candidates, historyPools);
+  const scored = scoredCandidates.filter(hasEditorialSource);
   const selected = [];
   const selectedNames = new Set();
   const familyCounts = new Map();
@@ -174,12 +183,17 @@ function selectDiscoveryRepositories(candidates, historyPools, quotas = { hot: 3
     });
   });
 
+  if (scoredCandidates.length >= targetTotal && selected.length < targetTotal) {
+    throw new Error(`只有 ${selected.length} 个候选项目具备可展示资料，需要 ${targetTotal} 个`);
+  }
+
   return selected.slice(0, targetTotal).map((candidate, index) => ({ ...candidate, rank: index + 1 }));
 }
 
 module.exports = {
   buildHistoryIndex,
   creativeSignals,
+  hasEditorialSource,
   parseStars,
   scoreCandidate,
   scoreCandidates,

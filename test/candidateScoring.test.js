@@ -58,3 +58,32 @@ test('selectDiscoveryRepositories applies the 3/3/2 editorial quotas', () => {
   assert.ok(selected.every(item => item.selectionReasons.length > 0));
   assert.deepEqual(selected.map(item => item.rank), [1, 2, 3, 4, 5, 6, 7, 8]);
 });
+
+test('selectDiscoveryRepositories replaces candidates without editorial source material', () => {
+  const candidates = [
+    candidate('hot/empty', 'trending-daily', { rank: 1, description: 'No description', language: 'Unknown' }),
+    candidate('hot/one', 'trending-daily', { rank: 2 }),
+    candidate('hot/two', 'trending-daily', { rank: 3 }),
+    candidate('hot/three', 'trending-weekly', { rank: 1 }),
+    candidate('new/one', 'recent-search', { ageDays: 1 }),
+    candidate('new/two', 'recent-search', { ageDays: 2 }),
+    candidate('new/three', 'recent-search', { ageDays: 3 }),
+    candidate('odd/one', 'recent-search', { ageDays: 8, description: 'A playful local-first canvas' }),
+    candidate('odd/two', 'recent-search', { ageDays: 9, description: 'An experimental offline creative tool' })
+  ];
+  const selected = selectDiscoveryRepositories(candidates, [], { hot: 3, new: 3, discovery: 2 });
+
+  assert.equal(selected.length, 8);
+  assert.ok(selected.every(item => item.name !== 'hot/empty'));
+});
+
+test('selectDiscoveryRepositories fails instead of publishing an incomplete grid', () => {
+  const candidates = Array.from({ length: 8 }, (_, index) =>
+    candidate(`empty/${index}`, 'trending-daily', { description: 'No description' })
+  );
+
+  assert.throws(
+    () => selectDiscoveryRepositories(candidates, [], { hot: 3, new: 3, discovery: 2 }),
+    /具备可展示资料/
+  );
+});

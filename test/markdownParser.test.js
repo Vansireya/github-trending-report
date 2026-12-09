@@ -28,23 +28,21 @@ test('converts the current paragraph report format into a project card', () => {
   assert.match(html, /总结仍应保留/);
 });
 
-test('groups sectioned projects into the three editorial panels', () => {
-  const entries = [
-    ['alpha/one', 'hot', 1],
-    ['beta/two', 'new', 4],
-    ['gamma/three', 'discovery', 7]
-  ];
+test('groups sectioned projects into compact 3-3-2 rows without labels or ranks', () => {
+  const entries = Array.from({ length: 8 }, (_, index) => [
+    `owner/repo-${index + 1}`,
+    index < 3 ? 'hot' : index < 6 ? 'new' : 'discovery',
+    index + 1
+  ]);
   const markdown = entries.map(([name]) => `### ${name}\n\n**一句话概括**：项目摘要\n`).join('\n');
   const repositories = entries.map(([name, section, rank]) => ({ name, section, rank, stars: '100' }));
   const html = markdownParser.convertMarkdownToHTML(markdown, repositories);
 
-  assert.match(html, /project-section--hot/);
-  assert.match(html, /今天值得看/);
-  assert.match(html, /project-section--new/);
-  assert.match(html, /新来的/);
-  assert.match(html, /project-section--discovery/);
-  assert.match(html, /私心推荐/);
-  assert.doesNotMatch(html, /editorial-tag/);
+  assert.match(html, /project-section--row-1/);
+  assert.match(html, /project-section--row-2/);
+  assert.match(html, /project-section--row-3/);
+  assert.equal((html.match(/<article class="project-card/g) || []).length, 8);
+  assert.doesNotMatch(html, /今天值得看|新来的|私心推荐|rank-badge|editorial-tag/);
 });
 
 test('omits projects whose summary has no useful information', () => {
@@ -57,7 +55,7 @@ test('omits projects whose summary has no useful information', () => {
   assert.doesNotMatch(html, /project-card|资料不足/);
 });
 
-test('updates the hot section count after omitting an unusable project', () => {
+test('keeps compact row counts after omitting an unusable project', () => {
   const markdown = ['one', 'two', 'three'].map(name => `### owner/${name}\n\n**一句话概括**：${name === 'three' ? '资料不足，先保留观察。' : '有效摘要'}\n`).join('\n');
   const repositories = ['one', 'two', 'three'].map((name, index) => ({
     name: `owner/${name}`,
@@ -68,7 +66,7 @@ test('updates the hot section count after omitting an unusable project', () => {
   const html = markdownParser.convertMarkdownToHTML(markdown, repositories);
 
   assert.match(html, /project-section--count-2/);
-  assert.match(html, /先看这两个/);
+  assert.doesNotMatch(html, /先看这两个/);
 });
 
 test('converts the legacy list report format into a project card', () => {
@@ -132,7 +130,7 @@ test('shows the authoritative scraped star count beside the project name', () =>
 **推荐指数**：★★★★☆
 `, [{ name: 'owner/repo', rank: 2, language: 'TypeScript', stars: '9,999', forks: '42', periodStars: '321' }]);
 
-  assert.match(html, /class="rank-badge">2<\/div>/);
+  assert.doesNotMatch(html, /rank-badge/);
   assert.match(html, />repo<\/a>/);
   assert.doesNotMatch(html, />owner\/repo<\/a>/);
   assert.match(html, /TypeScript/);
@@ -196,7 +194,7 @@ test('matches legacy short project names to scraped repository facts', () => {
 **一句话概括**：项目摘要
 `, [{ name: 'owner/repo', rank: 3, stars: '321' }]);
 
-  assert.match(html, /class="rank-badge">3<\/div>/);
+  assert.doesNotMatch(html, /rank-badge/);
   assert.match(html, /project-card--featured/);
 });
 
