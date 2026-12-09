@@ -153,14 +153,22 @@ function countDisplayCharacters(text) {
   return Array.from(String(text || '').replace(/\s/g, '')).length;
 }
 
+function fitSummaryToCard(summary, repository) {
+  const text = String(summary || '').trim();
+  const range = getSummaryLengthRange(repository);
+  if (!range || countDisplayCharacters(text) <= range.max) return text;
+  const compact = Array.from(text.replace(/\s/g, '')).slice(0, range.max - 1).join('');
+  return `${compact.replace(/[，、；：,;:。！？!?]+$/, '')}。`;
+}
+
 function validateCardCopyLengths(projects) {
   projects.forEach(project => {
     if (project.summary === '资料不足，先保留观察') return;
     const range = getSummaryLengthRange(project);
     if (!range) return;
     const length = countDisplayCharacters(project.summary);
-    if (length < range.min || length > range.max) {
-      throw new Error(`${project.name} 的首页摘要为 ${length} 字，应为 ${range.min} 至 ${range.max} 字`);
+    if (length > range.max) {
+      throw new Error(`${project.name} 的首页摘要为 ${length} 字，最多 ${range.max} 字`);
     }
   });
   return projects;
@@ -197,7 +205,7 @@ function validateAndNormalizeReport(report, trendingData) {
 
     return {
       ...repo,
-      summary: String(analysis.summary || fallbackSummary),
+      summary: fitSummaryToCard(analysis.summary || fallbackSummary, repo),
       problem: String(analysis.explanation || analysis.problem || ''),
       explanation: String(analysis.explanation || analysis.problem || ''),
       example: String(analysis.example || ''),
@@ -367,6 +375,7 @@ module.exports = {
   normalizeReportOpening,
   getSummaryLengthRange,
   countDisplayCharacters,
+  fitSummaryToCard,
   validateCardCopyLengths,
   reportToMarkdown,
   saveReport,

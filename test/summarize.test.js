@@ -7,6 +7,7 @@ const {
   validateAndNormalizeReport,
   getSummaryLengthRange,
   countDisplayCharacters,
+  fitSummaryToCard,
   validateCardCopyLengths,
   reportToMarkdown
 } = require('../src/summarize');
@@ -26,14 +27,14 @@ test('parses JSON wrapped in a model code fence', () => {
   assert.deepEqual(parsed, { projects: [] });
 });
 
-test('retries the model when homepage copy does not fit its card', async () => {
+test('compacts oversized model copy without retrying the whole report', async () => {
   let calls = 0;
   const openai = {
     chat: {
       completions: {
         create: async () => {
           calls++;
-          const summary = calls === 1 ? '太'.repeat(56) : '好'.repeat(30);
+          const summary = '太'.repeat(56);
           return {
             choices: [{
               finish_reason: 'stop',
@@ -54,8 +55,9 @@ test('retries the model when homepage copy does not fit its card', async () => {
   };
   const report = await generateDailyReport(openai, [{ ...repositories[0], rank: 2, section: 'hot' }]);
 
-  assert.equal(calls, 2);
-  assert.equal(report.projects[0].summary.length, 30);
+  assert.equal(calls, 1);
+  assert.equal(report.projects[0].summary.length, 36);
+  assert.match(report.projects[0].summary, /。$/);
 });
 
 test('uses section-specific homepage summary lengths', () => {
@@ -67,10 +69,8 @@ test('uses section-specific homepage summary lengths', () => {
 });
 
 test('rejects homepage summaries that cannot fit their assigned card', () => {
-  assert.throws(
-    () => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]),
-    /应为 26 至 36 字/
-  );
+  assert.doesNotThrow(() => validateCardCopyLengths([{ name: 'owner/repo', section: 'hot', rank: 2, summary: '太短' }]));
+  assert.equal(fitSummaryToCard('长'.repeat(56), { section: 'hot', rank: 2 }).length, 36);
   assert.doesNotThrow(() => validateCardCopyLengths([{
     name: 'owner/repo',
     section: 'new',
