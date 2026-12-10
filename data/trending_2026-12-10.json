@@ -1,0 +1,386 @@
+[
+  {
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "stars": "15,587",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 3
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 1782,
+      "starGrowthRate": 0.129,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 79,
+      "new": 11,
+      "discovery": 6
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 79,
+    "selectionReasons": [
+      "Daily Trending 第 1 名",
+      "Weekly Trending 第 3 名",
+      "较上次记录增长 1782 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: - **macOS:** Apple silicon · Intel - **Windows:** x64 - **Linux x64:** .deb · .rpm · .pkg.tar.zst - **Linux ARM64:** .deb · .rpm > [!NOTE] > **Updating from Desktop 0.3.21 or 0.3.22?** In-app updates fail on those two versions. Download and run the latest installer above (or from magnitude.dev/download) — it upgrades in-place and keeps your models, chats, and settings. Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. Why Magnitude? - **Use your whole machine:** streams experts from RAM and SSD, not just your GPU - **Tuned to your chip:** compiles and optimizes kernels per model on your exact hardware - **Works out of the box:** configures itself for your"
+  },
+  {
+    "name": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "stars": "68,958",
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai-memory",
+      "memory"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 68958,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 57,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 57,
+    "selectionReasons": [
+      "Daily Trending 第 4 名",
+      "近 30 天首次发现",
+      "较上次记录增长 68958 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. > 🆕 **Vectorize is now Hindsight AI**: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at github.com/hindsightai. Read the announcement → **Contents** - Memory Performance & Accuracy - Quick Start — server · clients · platforms · embedded - Adding Hindsight to Your Agent — LLM Wrapper · integrations · coding agents · MCP - Core Concepts — memory types · retain / recall / reflect · observations · mental models & pages · decision models · banks - Use Cases - Running in Production - Resources Memory Performance & Accuracy Hindsight is the most accurate agent memory system ever tested according to benchmark performance. It has achieved state-of-the-art perf"
+  },
+  {
+    "name": "ethanplusai/sellbird",
+    "url": "https://github.com/ethanplusai/sellbird",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "stars": "10,152",
+    "language": "Python",
+    "topics": [
+      "ai-agent",
+      "autonomous-agent",
+      "claude",
+      "claude-code",
+      "codex",
+      "cold-email",
+      "email-verification",
+      "grok"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 10152,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 52,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 52,
+    "selectionReasons": [
+      "Daily Trending 第 9 名",
+      "近 30 天首次发现",
+      "较上次记录增长 10152 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. > **Harvey is now Sellbird.** Same project, same history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. **New releases, features and the roadmap go out first on X: follow @sellbirdagent.** Coming soon: a hosted version of Sellbird, at sellbird.ai. Inside your agent New in 0.5: Sellbird lives where you already work, in Claude Code, Claude desktop and Codex. Run `sellbird connect` once (or press **Connect** in the dashboard), then ask your agent **\"What needs me?\"** or **\"What did you do overnight?\"**. It answers with a card in the chat: what Sellbird did, what waits for your OK, how each campaign is doing. One click opens the full app beside the chat, already signed in. Your agent can read everything, draft, plan and explain. Approving, sending, buying and resuming are always your clicks, i"
+  },
+  {
+    "name": "51bodila/quant-trading-math",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "stars": "1,592",
+    "language": "Python",
+    "topics": [
+      "algorithmic-trading",
+      "black-scholes",
+      "python",
+      "quant",
+      "quant-interview",
+      "quantitative-finance"
+    ],
+    "createdAt": "2026-12-09T22:03:13Z",
+    "updatedAt": "2026-12-10T10:25:04Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "ageDays": 1,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1592,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 84,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 84,
+    "selectionReasons": [
+      "创建约 1 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1592 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "⚡ What is this? **The entire math behind quant trading bots, in one repo.** 10 levels, 50 formulas. For every formula you get: - 🧠 **What it means**, in one plain sentence - 💰 **Where it makes money**, with the arithmetic worked step by step - 🎯 **How interviews test it**, with the answer hidden until you click - 🐍 **A tested Python function** you can import into any trading system, backtester or bot Every number on the sheet is reproduced by a unit test. **205 tests, 148 functions, numpy + scipy only.** 🚀 Install Every level is also a submodule: `qm.probability`, `qm.statistics`, `qm.linear_algebra`, `qm.optimization`, `qm.time_series`, `qm.stochastic`, `qm.derivatives`, `qm.risk`, `qm.microstructure`, `qm.research`. 🗺️ The 10 levels | Level | What it answers | The 5 formulas | Code | | **1 · Probability** | *the language of uncertainty* | Bayes' rule · linearity of expectation · variance · total expectation · key distributions | `level01_probability.py` | | **2 · Statistics** | *is it real or is it noise?* | standard error · t-stat of a Sharpe · OLS · correlation and R² · multiple testing | `level02_statistics.py` | | **3 · Linear algebra** | *how everything moves together*"
+  },
+  {
+    "name": "QwinkleTee/fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "stars": "1,770",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": "2026-12-06T10:15:16Z",
+    "updatedAt": "2026-12-10T10:22:08Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "ageDays": 4,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 728,
+      "starGrowthRate": 0.699,
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "infrastructure",
+    "scores": {
+      "hot": 9,
+      "new": 71,
+      "discovery": 35
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 71,
+    "selectionReasons": [
+      "创建约 4 天",
+      "较上次记录增长 728 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "fastsh **Run AI coding agents on Windows at Linux speed — in one standalone `.exe`.** Why AI Agents Are Slow on Windows AI coding agents are significantly slower on Windows than on Linux for two direct technical reasons: 1. **Every command starts a new shell process.** Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add **~150 ms+** of delay before any command executes, repeated for every single command. 2. **Agents keep waiting after a command finishes.** Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (`25–60 s`). How `fastsh` Fixes These Problems Instead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: **`fastsh`**. Because `fastsh` stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating `25–60 s` pipe-hang stalls and seconds of repeated"
+  },
+  {
+    "name": "atomsprout/vphone-windows",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "stars": "1,685",
+    "language": "Swift",
+    "topics": [
+      "arm64",
+      "emulator",
+      "ios",
+      "iphone",
+      "metal",
+      "qemu",
+      "reverse-engineering",
+      "tcg"
+    ],
+    "createdAt": "2026-12-06T02:37:02Z",
+    "updatedAt": "2026-12-10T10:22:46Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "ageDays": 4,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 283,
+      "starGrowthRate": 0.202,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 9,
+      "new": 62,
+      "discovery": 32
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 62,
+    "selectionReasons": [
+      "创建约 4 天",
+      "较上次记录增长 283 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "vphone-windows **English** | 简体中文 **Site** · **Documentation** · **How it works** · **FAQ** · **Videos: iPhone Duo, iPhone 16** Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen rendered by the host GPU. iPhone 16 (top) and iPhone Duo, folded and unfolded (bottom). More on the site . > **Status: 0.5.9, early proof of feasibility.** It boots and is usable on one machine. There is > an installer for the emulator, but you still make the phone image yourself. It is not fast and > has had only a few hours of testing. See What works and > Known limits before expecting anything. What it is vphone-windows is a native Windows port of the vphone-linux stack. Nothing runs inside WSL or a Linux VM at run time. | Layer | What does it | Windows work in this repo | | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs | | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) | | Window and input | SDL3 window opened b"
+  },
+  {
+    "name": "Wangdev0/ebti",
+    "url": "https://github.com/Wangdev0/ebti",
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "stars": "1,153",
+    "language": "TypeScript",
+    "topics": [
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum",
+      "market-data",
+      "open-source",
+      "solana"
+    ],
+    "createdAt": "2026-11-30T16:12:36Z",
+    "updatedAt": "2026-12-09T08:32:40Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 28
+      }
+    ],
+    "signals": {
+      "ageDays": 10,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 8,
+      "new": 47,
+      "discovery": 41
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 41,
+    "selectionReasons": [
+      "轻量工具"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "Ebti One story for every market. Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence. A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read: > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC. Each line still has a proof. Change the record, and the proof no longer matches. Try it Node 22 or newer. The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.` Your own files: `show` is the story. `report` is the short count plus the story. `verify` checks that nobody edited a row. `query` prints the raw records when you want the data. What the demo says SOL is shown in SOL, not lamports. USDC is shown in USDC. ETH is shown in ETH. A stock with no decimals stays as the number in the file. Set `decimals` on the asset when you know them. The record underneath The sentence comes from one JSON record. `id` is a hash of that record. The sample below is the first Solana swap. | Field | In the sentence | | `account` | Who | | `action` | swapped, bought, sold, minted, moved, listed | | `a"
+  },
+  {
+    "name": "zhojyu/nedo",
+    "url": "https://github.com/zhojyu/nedo",
+    "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "stars": "1,802",
+    "language": "Python",
+    "topics": [
+      "neural-network",
+      "optimization",
+      "simulation",
+      "solver"
+    ],
+    "createdAt": "2026-11-27T10:40:59Z",
+    "updatedAt": "2026-12-10T10:14:53Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "ageDays": 13,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 225,
+      "starGrowthRate": 0.143,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 9,
+      "new": 47,
+      "discovery": 32
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 32,
+    "selectionReasons": [
+      "较上次记录增长 225 Star"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "Neural Deformable Optimizer Jingyu Zhou\\*, Chenyang Zhou\\*, Junjie Cao†, Miles Macklin, Anka He Chen† \\* Equal contribution † Corresponding authors Project Page | Paper | X (Twitter) | Video (YouTube) | Video (BiliBili) This repository provides a standalone implementation of Neural Deformable Optimizer (NeDO). We are also actively integrating NeDO into Newton as `SolverNeDO`, expanding the \"D\" from *Deformable* to *Dynamics* with experimental support for rigid bodies, articulations, and more. See PR #8. - **2026-12-08** We released the training code. - **2026-12-06** We released the simplified implementation and posted about it on X (Twitter). - **2026-12-04** We released the paper and video. Installation Tested Environment: Linux with an NVIDIA GPU (CUDA 12). Optional dependencies for rendering videos: Inference Pretrained Checkpoint The pretrained checkpoint (`checkpoints/2026-12-05.pt`) was trained fully self-supervised for 500,000 steps on 15 single-layer garments and 56 human motion sequences, taking ~~98 minutes~~ **48 minutes and 47 seconds** on a single NVIDIA RTX 4090. Additional checkpoints will be released in the future. Examples Download nedo-examples.zip and unpack it "
+  }
+]
