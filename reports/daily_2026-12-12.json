@@ -1,0 +1,459 @@
+{
+  "title": "AI 助手钻进聊天软件，浏览器里跑起安卓",
+  "opening": "今天最显眼的是把 AI 塞进日常聊天工具这条线：LangBot 一次接通 Slack、飞书、微信等十来个平台，让机器人在群里答问题、跑流程。另一个值得看的是 wasmdroid，把整台安卓手机搬进浏览器标签页，打开网页就能装 APK。",
+  "score": 71,
+  "projects": [
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": "23,557",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 3
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 2417,
+        "starGrowthRate": 0.114,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 76,
+        "new": 10,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 76,
+      "selectionReasons": [
+        "Daily Trending 第 3 名",
+        "Weekly Trending 第 4 名",
+        "较上次记录增长 2417 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap What LangBot Can Do - **Look after your community**: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform AI bot in 5 minutes and connect DeepSeek to WeChat, Discord, and Telegram. - **Help your team**: Connect to Slack, Lark, DingTalk or WeCom so teammates can search internal docs, summarize discussions or handle routine requests inside chat. Already built an agent in Dify? Connect it straight to your channels by following run a Dify Agent in Discord, Telegram, and Slack. - **Automate routine tasks**: Run scheduled reminders, event sign-ups and alert forwarding as workflows triggered by time or platform events. You can connect existing n8n fl",
+      "summary": "把 AI 机器人接进 Slack、飞书、微信、QQ 等聊天软件，让它在群里答疑、整理讨论、跑定时提醒，团队不用另开一个工具。",
+      "problem": "自托管的聊天机器人平台，支持工作流、知识库和插件编排，可对接 DeepSeek、Dify、n8n、Ollama 等模型与服务。部署后机器人按平台事件或时间触发任务，回答社区提问或处理例行请求。",
+      "explanation": "自托管的聊天机器人平台，支持工作流、知识库和插件编排，可对接 DeepSeek、Dify、n8n、Ollama 等模型与服务。部署后机器人按平台事件或时间触发任务，回答社区提问或处理例行请求。",
+      "example": "新手在 Discord 群里问“从哪开始”，机器人翻出社区文档直接回复；团队在飞书里让它总结当天讨论并转发告警。",
+      "why": "它把多平台接入、知识库和流程编排收进一个自托管项目，省去为每个聊天软件单独写机器人的重复工作。",
+      "caveat": "属于可自部署的成品，但要自己准备服务器、模型密钥和各平台机器人凭证，接入门槛不算低。"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": "37,432",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 1
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 10
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 1769,
+        "starGrowthRate": 0.05,
+        "qualityScore": 12,
+        "creative": [
+          "轻量工具"
+        ]
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 72,
+        "new": 8,
+        "discovery": 15
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 72,
+      "selectionReasons": [
+        "Daily Trending 第 1 名",
+        "Weekly Trending 第 10 名",
+        "较上次记录增长 1769 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Context Mode **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** **37K GitHub stars · 1.1M npm downloads** (read 2026-12-12, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources > The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works **Contents:** Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community Why A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. - **The plugin is free forever.** Use it at home a",
+      "summary": "给写代码的 AI 助手加一层本地缓存，把命令输出和网页内容存到本机数据库，只把需要的那段交给助手，省下大量上下文空间。",
+      "problem": "插件在本地沙箱里执行工具调用，完整结果写进 SQLite 索引，助手按需检索片段。支持 Claude Code、Codex、Gemini CLI 等十余种编码代理，数据不出本机。",
+      "explanation": "插件在本地沙箱里执行工具调用，完整结果写进 SQLite 索引，助手按需检索片段。支持 Claude Code、Codex、Gemini CLI 等十余种编码代理，数据不出本机。",
+      "example": "让助手读一个几百行的日志文件，它只取回匹配的那几行，而不是把整份日志塞进对话，长任务不容易中途失忆。",
+      "why": "编码代理的瓶颈越来越在上下文长度，这个思路把“全量塞入”换成“按需检索”，而且本地运行、无遥测。",
+      "caveat": "是免费本地插件，但托管版 Gateway 是另一项订阅服务；效果依赖检索质量，复杂任务仍需实测。"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": "93,234",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 7
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 16
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 1244,
+        "starGrowthRate": 0.014,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 60,
+        "new": 7,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 60,
+      "selectionReasons": [
+        "Daily Trending 第 7 名",
+        "Weekly Trending 第 16 名",
+        "较上次记录增长 1244 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "World Monitor 简体中文 | 日本語 | Русский **Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at www.worldmonitor.app, so please don't present a fork as the official site. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It | Surface | Get it | Docs | | **Web app** | worldmonitor.app and the tech, finance, commodity, happy and energy variants | Getting Started | | **Desktop app** (Tauri) | Windows, macOS and Linux downloads above | Desktop App | | **Terminal dashboard** | `npx worldmonitor` | Terminal Dashboard | | **CLI** | `npm install -g worldmonitor` or `brew install worldmonitor` | Command-Line Client | | **SDKs** | `pip install worldmonitor-sdk` · `npm install worldmonitor` · `gem install worldmonitor` · `go get github.com/koala73/worldmonitor/sdk/go` · `cargo add worldmonitor` | SDKs | | **MCP server** | `https://worldmonitor.app/mcp` | MCP Overview | The terminal dashboard runs the same liv",
+      "summary": "把地缘冲突、航运要道、市场和各国风险汇总成一块实时看板，网页、桌面、终端都能打开，还提供接口给其他程序调用。",
+      "problem": "用 AI 聚合新闻并做基础设施追踪，输出统一的情境感知界面。除网页和桌面应用外，还有命令行客户端、多语言 SDK 和 MCP 服务，方便接入自己的工具链。",
+      "explanation": "用 AI 聚合新闻并做基础设施追踪，输出统一的情境感知界面。除网页和桌面应用外，还有命令行客户端、多语言 SDK 和 MCP 服务，方便接入自己的工具链。",
+      "example": "关注某条海峡的航运动态时，打开看板就能看到相关新闻、风险提示和市场变化，不用在十几个网站间来回切。",
+      "why": "它把分散的情报源做成可编程的数据入口，而不是又一个新闻聚合页，MCP 和 SDK 让自动化分析有了落点。",
+      "caveat": "是成品应用，但信息准确性取决于聚合来源；名称和站点有官方声明，需注意别把分支当成官网。"
+    },
+    {
+      "name": "Aditya1404Sal/wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "stars": "1,414",
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel"
+      ],
+      "createdAt": "2026-12-06T06:16:11Z",
+      "updatedAt": "2026-12-12T13:14:36Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 12
+        }
+      ],
+      "signals": {
+        "ageDays": 6,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1414,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 16,
+        "new": 76,
+        "discovery": 56
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 76,
+      "selectionReasons": [
+        "创建约 6 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1414 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "wasmdroid is an independent open-source project. It is not affiliated with, endorsed or sponsored by Google LLC, the LineageOS project or microG. Android and Google Play are trademarks of Google LLC. See Legal. For the wasmdroid mascot, where it is modelled on the Android robot: The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android 17 (LineageOS 24) running entirely in a browser tab: https://wasmdroid.dev On a computer and on a phone-sized window, dark or light as your GitHub theme The app drawer · Aurora Store · A website in Fennec through a private relay · Add files · the root terminal · the private relay guide Built on unkernel by Pooya Parsa (@pi0): the Linux kernel compiled to WebAssembly. The Android port lives in the fork in `./unkernel` (branch `wasmdroid/v3`). What you can do - Start Android 17 in a tab: the phone is ready to touch about 2.6 s after Start. - Use the phone on a stage with its controls beside it. The settings have two groups: Phone (CPUs 4 or 8, Screen 1080p or 1440p, Theme Auto, Dark or Light) and Internet (wasmdroid's relay or a priva",
+      "summary": "在浏览器标签页里跑起一整台安卓手机，打开网页、拖入安装包就能用，不用装模拟器也不用云手机。",
+      "problem": "把 Linux 内核编译成 WebAssembly，再在其上运行 LineageOS 24 的安卓移植版。启动约两秒多，可调 CPU 核数和分辨率，内置应用商店、浏览器和终端。",
+      "explanation": "把 Linux 内核编译成 WebAssembly，再在其上运行 LineageOS 24 的安卓移植版。启动约两秒多，可调 CPU 核数和分辨率，内置应用商店、浏览器和终端。",
+      "example": "临时想试一个安卓应用，不必在电脑上装模拟器，打开网页把安装包拖进去就能点开用。",
+      "why": "把内核级虚拟化压进浏览器是少见的路子，六天就攒到一千多星，说明“零安装试安卓”确实戳中了需求。",
+      "caveat": "是实验性项目，与谷歌和 LineageOS 均无关联；浏览器兼容性、性能和长期维护都还要观察。"
+    },
+    {
+      "name": "VRonGitHub/RustCord",
+      "url": "https://github.com/VRonGitHub/RustCord",
+      "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+      "stars": "851",
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "discord",
+        "discord-client",
+        "egui",
+        "electron-alternative",
+        "lightweight",
+        "linux",
+        "macos"
+      ],
+      "createdAt": "2026-12-02T18:00:25Z",
+      "updatedAt": "2026-12-12T12:52:30Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 30
+        }
+      ],
+      "signals": {
+        "ageDays": 10,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 851,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 15,
+        "new": 70,
+        "discovery": 56
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 70,
+      "selectionReasons": [
+        "创建约 10 天",
+        "近 30 天首次发现",
+        "较上次记录增长 851 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "RustCord **A lightweight, native Discord client for Windows, Linux and macOS, written in Rust.** No Electron, no browser engine: one small program that looks and feels like Discord. 📦 Downloads • ⚡ Highlights • ✨ Showcase • 📊 Benchmarks • 🛠️ Quick Start • 📋 Features • 🧩 Rencord • 🏗️ Architecture • ❓ FAQ -0078d6) > [!WARNING] > RustCord is unofficial and not made or endorsed by Discord. Third-party clients are against > Discord's Terms of Service and could get your account flagged. Use it at your own risk. 📦 Downloads Everything is on the Releases page. Only download RustCord from there. Releases after 0.4.47 can't be changed once published and come with GitHub's release attestation, so with the GitHub CLI you can check that a file is exactly the one published here: `gh release verify-asset v -R VRonGitHub/RustCord`. **Windows:** run **`RustCordSetup- .exe`**. Windows 10 (1903 or newer) or Windows 11; no administrator rights needed. - The installer isn't code-signed, so SmartScreen may warn the first time: **More info → Run anyway**. - Check your download against its `.sha256` file with `(Get-FileHash -Algorithm SHA256 .\\RustCordSetup- .exe).Hash`. - Updating is running a new",
+      "summary": "用 Rust 重写的 Discord 桌面客户端，不套浏览器内核，装完就是一个轻量小程序，界面尽量贴近原版。",
+      "problem": "基于 egui 构建原生界面，覆盖 Windows、Linux 和 macOS。项目主打摆脱 Electron 的体积和内存开销，安装包无需管理员权限，并提供校验文件。",
+      "explanation": "基于 egui 构建原生界面，覆盖 Windows、Linux 和 macOS。项目主打摆脱 Electron 的体积和内存开销，安装包无需管理员权限，并提供校验文件。",
+      "example": "在旧笔记本上开 Discord 嫌卡，换这个客户端后聊天和语音界面照常，内存占用明显轻一些。",
+      "why": "第三方客户端这条老路因为“去 Electron”重新有人做，Rust 加原生渲染的组合值得看看实际手感。",
+      "caveat": "明确写着非官方，且第三方客户端违反 Discord 服务条款，账号有被标记的风险，需自行权衡。"
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "description": "我将如闪电般空降！",
+      "stars": "1,398",
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-12-05T08:21:46Z",
+      "updatedAt": "2026-12-12T13:06:19Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 14
+        }
+      ],
+      "signals": {
+        "ageDays": 7,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1398,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 16,
+        "new": 69,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 69,
+      "selectionReasons": [
+        "创建约 7 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1398 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "我将如闪电般空降 (BiliFlashDrop) 恰饭？桌子都给你掀了 (/= _ =)/~┴┴ 基于众包标注的 B 站精准空降扩展，自动跳过赞助广告、片头片尾与一键三连提醒，直达高能时刻。 快速安装 · 核心功能 · 节点与隐私 · 问题反馈 · 致谢与声明 Logo based on @munadikieh 简介 **BiliFlashDrop（我将如闪电般空降）** 移植自开源项目 SponsorBlock，在保留原版成熟交互与界面习惯的基础上，针对中文视频网站进行了深度适配。 所有跳过与空降片段均来自社区用户的众包标注——你既可以享受“无中断”的流畅观影体验，也可以随时提交自己的标注，为空降指挥部添砖加瓦。 > [!TIP] > **立即体验**：安装插件后，可前往示例视频（BV1bY4y1v7Mb）实测精准空降效果。 核心功能 - **多类型片段自动处理**：支持跳过赞助广告（恰饭）、开场/结尾动画、一键三连提醒等片段，或直接空降到高能时刻。 - **搬运视频联动 SponsorBlock**：支持绑定原视频信息，自动从原版 SponsorBlock 数据库拉取对应片段。 - **灵活的跳过规则引擎**：内置可定制的跳过策略，按需控制不同类别片段的自动跳过、手动提示或仅高亮行为。 - **快捷键与贡献统计**：支持自定义操作快捷键，并提供个人贡献统计面板，记录你为空降指挥部节省的时间。 - **WebDAV 云端备份**：支持将同步设置、本地 UP 主片头规则与自定义提示音备份至坚果云、Nextcloud、Alist、NAS 等 WebDAV 服务并预览恢复，默认不上传匿名 User ID。 - **中文体验深度优化**：专注简体中文与繁体中文界面及本地使用习惯。 安装 | 浏览器 | 支持版本 | 安装方式 | | **Chrome / Chromium 系** | 102+ | 前往 Chrome Web Store | | **Microsoft Edge** | 102+ | 前往 Microsoft Edge Add-ons | | **Firefox** | 桌面端 140+ / Android 142+ | 前往 Firefox Add-ons，或从 GitHub Release 下载经 Mozilla 签名的 `FirefoxExtension.xpi` 直接安装 | | **Safari（实验性）** | macOS | 从 GitHub Release 下载 `Safari-macOS-universal.dmg` | Chrome / Edge 手动安装（.crx）步骤 1. 从 GitHub Release 下载 `ChromeExtension.crx`。 2. 打开浏览器扩展管理页面（`chrome://extensio",
+      "summary": "把 SponsorBlock 那套众包跳过搬到了 B 站，自动跳过恰饭广告、片头片尾和三连提醒，直接落到正片。",
+      "problem": "依赖社区用户标注片段，支持按类别设置自动跳过、手动提示或仅高亮。还能关联搬运视频从原版数据库拉取片段，并提供快捷键、贡献统计和 WebDAV 备份。",
+      "explanation": "依赖社区用户标注片段，支持按类别设置自动跳过、手动提示或仅高亮。还能关联搬运视频从原版数据库拉取片段，并提供快捷键、贡献统计和 WebDAV 备份。",
+      "example": "看一个十分钟的视频，开头三十秒广告和结尾求三连被自动略过，进度条直接跳到内容开始处。",
+      "why": "众包标注加规则引擎的组合在中文视频站上一直缺位，这次移植把成熟交互和本地化体验一起带了过来。",
+      "caveat": "是浏览器扩展成品，效果完全取决于社区标注覆盖度；冷门视频可能没有可用片段。"
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "stars": "1,079",
+      "language": "TypeScript",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "createdAt": "2026-11-30T07:59:14Z",
+      "updatedAt": "2026-12-12T11:54:36Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 22
+        }
+      ],
+      "signals": {
+        "ageDays": 12,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1079,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 67,
+        "discovery": 56
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 56,
+      "selectionReasons": [
+        "近 30 天首次发现",
+        "较上次记录增长 1079 Star"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "img-auto-parallax An ` ` drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. **🌈 Playground & Documentation →** Powered by vgpu by Vercel. Requirements - **HTTPS.** WebGPU and device motion events require a secure context. Serve the page over `https://`, or use `localhost` during development. Over plain `http://`, every element renders as a normal ` `. - **WebGL fallback.** Live depth estimation requires WebGPU. On devices without a WebGPU adapter, provide a precompiled depth map with `src-depth` and the default image layer renders with WebGL. Depth of field and separate foreground/background layers require WebGPU. - **Gyro permission.** iOS Safari requires a user gesture before sharing device motion. Tapping an image prompts automatically. To prompt from your own UI, call `getGyroPermission()` and `requestGyroPermission()` inside a click handler. With `trigger=\"auto\"`, touch devices fall back to scroll position until valid tilt readings arrive (respecting reduced motion). Development Sponsors License MIT. The bundled model is licensed under Apache-2.0. See `models/NOTICE.md`.",
+      "summary": "一个替换图片标签就能用的网页组件，让普通照片在设备上自动生成景深和视差，手指一动画面就有立体感。",
+      "problem": "在本地用 WebGPU 估算深度，配合陀螺仪或滚动位置做视差。没有 WebGPU 的设备可传入预生成深度图走 WebGL 回退，iOS 需用户点击授权陀螺仪。",
+      "explanation": "在本地用 WebGPU 估算深度，配合陀螺仪或滚动位置做视差。没有 WebGPU 的设备可传入预生成深度图走 WebGL 回退，iOS 需用户点击授权陀螺仪。",
+      "example": "做个人相册网页时，把风景照换成这个组件，手机上轻轻倾斜就能看到前景和背景错开，像立体卡片。",
+      "why": "把深度估计和视差封装成一个标签，几乎零改动就能给静态图片加动效，对做展示页的人很顺手。",
+      "caveat": "是 MIT 许可的组件，但实时深度依赖 WebGPU，且必须 HTTPS 环境，老设备只能退化成普通图片。"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": "9,128",
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 12
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 9128,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "security",
+      "scores": {
+        "hot": 49,
+        "new": 30,
+        "discovery": 44
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 44,
+      "selectionReasons": [
+        "近 30 天首次发现",
+        "较上次记录增长 9128 Star",
+        "隐私与本地运行"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 > **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 **下载** HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。 - **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。 - **iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - **Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - **macOS**：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - **Web**：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316 快速上手 1. 在「发现」选择内容分类，浏览站点，或搜索作品、标签、链接与番号。 2. 打开作品阅读或播放；将作品加入「收藏」，需要离线时选择下载。 3. 从主页「继续看 → 全部」接着看，在「收藏 → 更新」查看新章节。 需要登录或代理的站点，可在「我的 → 站点」与「我的 → 网络」中设置。 功能概览 | 功能 | 使用体验 | | 跨站检索 | 按二次元、三次元和媒体类型筛选，多站搜索；粘贴链接或番号直达作品。 | | 阅读与观看 | 吃瓜图文与视频；漫画滚动、翻页与双页阅读；视频选集、倍速和续播；小说书签、标注与朗读。 | | 收藏与追更 | 分组整理收藏，保留阅读进度，查看新章节，订阅作者、频道与关键词。 | | 在线游戏 | 免下载安装包游玩网页游戏，可切换全屏与虚拟按键。 | | 离线与导出 | 下载漫画、视频、音声、小说、帖子与文章附件和游戏资源；导入导出 CBZ，将已完成的图集章节导出 PDF。 | | 榜单与反搜 | 浏览本子、里番与 JAV 榜单，用图片查找作品线索。 | | 作品资料 | 浏览、搜索与筛选作品资料，查看榜单",
+      "summary": "跨平台的成人内容聚合客户端，把图集、视频、音声、小说和游戏收进一个应用，支持跨站搜索、追更和离线下载。",
+      "problem": "按分类浏览站点或搜索作品，提供阅读器、播放器、收藏分组和更新提醒，可下载内容离线看并导出 CBZ 或 PDF。内容来自第三方站点，应用本身不托管。",
+      "explanation": "按分类浏览站点或搜索作品，提供阅读器、播放器、收藏分组和更新提醒，可下载内容离线看并导出 CBZ 或 PDF。内容来自第三方站点，应用本身不托管。",
+      "example": "追一部连载漫画时，在收藏里看到新章节提示，点开接着上次进度读，没网时用已下载的副本。",
+      "why": "这类聚合客户端通常体验粗糙，它把阅读进度、追更和离线管理做成了完整产品形态，工程完成度值得一看。",
+      "caveat": "仅限成年人且需符合当地法律；目前只有安卓手机版经过实测，其他平台仍是原型，各端之间也不同步。"
+    }
+  ],
+  "closing": "今天两条线很清楚：一边是把 AI 塞进你已经在用的聊天窗口，一边是浏览器里跑整台设备。前者更实用，后者更有想象力，但都还处在“能用，别全信”的阶段。"
+}
