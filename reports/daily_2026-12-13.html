@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=0.72">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
+    } catch (error) {
+      document.documentElement.dataset.theme = 'cream';
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
+  <title>GitHub 简报 - 2026年12月13日星期日</title>
+  <script src="../data/ranking_data.js"></script>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=77c3a4e0">
+</head>
+<body data-report-base-path="" data-report-date="2026-12-13">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-13">2026年12月13日星期日</time><span class="daily-thread">给编码代理减负与把安卓塞进浏览器</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>72</strong><small>/100</small></div>
+          <div class="theme-picker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">☼</button>
+            <div class="theme-menu" id="themeMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油</button><button type="button" role="menuitemradio" data-theme-choice="sage">浅绿</button><button type="button" role="menuitemradio" data-theme-choice="blue">雾蓝</button><button type="button" role="menuitemradio" data-theme-choice="pink">淡粉</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--row-1 project-section--count-3" aria-label="精选项目第 1 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 mksglu/context-mode" data-project-name="mksglu/context-mode" data-project-url="https://github.com/mksglu/context-mode" data-project-summary="一个本地插件，把编码代理读文件、跑命令产生的大段输出挡在对话上下文之外，只把需要的那部分递回去，省下大量字节。" data-project-stars="38,354" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a>
+        <span class="star-pill" aria-label="38,354 stars">★ 38,354</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 mksglu/context-mode" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个本地插件，把编码代理读文件、跑命令产生的大段输出挡在对话上下文之外，只把需要的那部分递回去，省下大量字节。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-mksglu-context-mode">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a><p>一个本地插件，把编码代理读文件、跑命令产生的大段输出挡在对话上下文之外，只把需要的那部分递回去，省下大量字节。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>编码代理每读一个文件、跑一条命令，结果都会塞进它的上下文窗口。这个插件把这些活放到本地沙箱里跑，完整输出存进本机数据库，代理按需取用，号称上下文字节减少 99%。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>让代理翻一个几千行的日志找报错，以前整份日志都进上下文，现在只把匹配的那几行交回去，对话不容易被撑爆。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它同时支持 Claude Code、Codex、Gemini CLI 等十来个代理，说明“上下文管理”正在从各家自己解决变成可插拔的公共层。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>插件本身免费开源，但配套的托管网关是另一项订阅服务；本地版功能边界要看清楚再决定是否依赖。</p></section>
+      <div class="detail-sheet-footer"><span>★ 38,354 · JavaScript</span><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 koala73/worldmonitor" data-project-name="koala73/worldmonitor" data-project-url="https://github.com/koala73/worldmonitor" data-project-summary="一个实时全球情报看板，把地缘政治、冲突、航运要道、市场和国别风险汇到同一屏，还提供接口和代理接入方式。" data-project-stars="93,780" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a>
+        <span class="star-pill" aria-label="93,780 stars">★ 93,780</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 koala73/worldmonitor" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个实时全球情报看板，把地缘政治、冲突、航运要道、市场和国别风险汇到同一屏，还提供接口和代理接入方式。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-koala73-worldmonitor">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a><p>一个实时全球情报看板，把地缘政治、冲突、航运要道、市场和国别风险汇到同一屏，还提供接口和代理接入方式。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它聚合新闻和基础设施信息，做成网页、桌面端、终端面板和命令行多种入口，另有 MCP 服务让 AI 代理直接查询这些数据。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想快速看一眼某条海峡最近有没有航运异常，打开看板比在十几个新闻站之间来回切要省事。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把情报看板同时做成人类界面和机器接口，是这类监测工具少见的做法，代理和人都能读同一份数据。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>信息聚合类项目，数据来源和更新频率决定可信度；官方也提醒别把分支当成官网。</p></section>
+      <div class="detail-sheet-footer"><span>★ 93,780 · TypeScript</span><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 KeygraphHQ/shannon" data-project-name="KeygraphHQ/shannon" data-project-url="https://github.com/KeygraphHQ/shannon" data-project-summary="一个自主运行的 AI 渗透测试工具，读你的源码找攻击路径，并真的执行漏洞利用来证明问题存在，而不是只列报告。" data-project-stars="53,098" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a>
+        <span class="star-pill" aria-label="53,098 stars">★ 53,098</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 KeygraphHQ/shannon" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个自主运行的 AI 渗透测试工具，读你的源码找攻击路径，并真的执行漏洞利用来证明问题存在，而不是只列报告。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-keygraphhq-shannon">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a><p>一个自主运行的 AI 渗透测试工具，读你的源码找攻击路径，并真的执行漏洞利用来证明问题存在，而不是只列报告。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它面向 Web 应用和接口，从源码分析入手定位可能的攻击路径，然后在授权范围内实际发起利用，验证成功才写进报告，也能接进 CI 流程。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>上线前让它在测试环境跑一遍，把“理论上可能有问题”变成“这里确实能被利用”的具体证据。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>“没有利用成功就不出报告”这条原则，正好戳中安全扫描工具误报多、没人看的痛点。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>它会真的发起攻击，必须严格限定范围和授权环境；项目自己也说明不能替代人工渗透测试。</p></section>
+      <div class="detail-sheet-footer"><span>★ 53,098 · TypeScript</span><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-2 project-section--count-3" aria-label="精选项目第 2 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 anomalyco/blood" data-project-name="anomalyco/blood" data-project-url="https://github.com/anomalyco/blood" data-project-summary="一门主打完全无 unsafe 代码的系统编程语言，带类型化副作用和值语义，编译器还在自举路上。" data-project-stars="1,298" data-language="">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer">blood</a>
+        <span class="star-pill" aria-label="1,298 stars">★ 1,298</span>
+      </div>
+      <div class="project-tags">
+
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 anomalyco/blood" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一门主打完全无 unsafe 代码的系统编程语言，带类型化副作用和值语义，编译器还在自举路上。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-anomalyco-blood">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer">blood</a><p>一门主打完全无 unsafe 代码的系统编程语言，带类型化副作用和值语义，编译器还在自举路上。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它想在不牺牲系统级能力的前提下，从语言层面排除不安全内存操作，并用类型系统追踪副作用。目前完整编译器和标准库源码还没放出，先用几个命令行小工具做展示。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>项目提供了搜索、找文件、看磁盘占用、处理 JSON 的替代工具，可以先用这些小工具感受这门语言写出来的程序。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>创建一天就上千星，说明“安全系统语言”仍是热点；但先发工具、后放编译器，这个顺序本身值得留意。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>编译器尚未开源，性能对比来自项目自述；现在更像预热中的实验项目，不适合直接押注。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,298</span><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 Aditya1404Sal/wasmdroid" data-project-name="Aditya1404Sal/wasmdroid" data-project-url="https://github.com/Aditya1404Sal/wasmdroid" data-project-summary="在浏览器标签页里跑完整安卓系统，选好版本、拖进一个安装包就能用，不用装模拟器也不用连云端手机。" data-project-stars="1,500" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Aditya1404Sal/wasmdroid" target="_blank" rel="noopener noreferrer">wasmdroid</a>
+        <span class="star-pill" aria-label="1,500 stars">★ 1,500</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Aditya1404Sal/wasmdroid" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">在浏览器标签页里跑完整安卓系统，选好版本、拖进一个安装包就能用，不用装模拟器也不用连云端手机。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-aditya1404sal-wasmdroid">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/Aditya1404Sal/wasmdroid" target="_blank" rel="noopener noreferrer">wasmdroid</a><p>在浏览器标签页里跑完整安卓系统，选好版本、拖进一个安装包就能用，不用装模拟器也不用连云端手机。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把 Linux 内核编译成 WebAssembly，再在上面跑 LineageOS 的安卓移植版，每个安卓版本有独立的存档和数据，启动后几秒就能操作。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>临时想试一个只有安卓版的 App，又不想在电脑上装模拟器，打开网页拖进安装包就能点两下看看。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把整台“手机”塞进一个标签页，是 WebAssembly 能力边界的一次直观展示，比跑分数字更有说服力。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>依赖浏览器对 WebAssembly 和图形能力的支持，性能与兼容性因设备而异；项目与谷歌、LineageOS 均无关联。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,500 · JavaScript</span><a href="https://github.com/Aditya1404Sal/wasmdroid" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 BilibiliSponsorBlock/plugin" data-project-name="BilibiliSponsorBlock/plugin" data-project-url="https://github.com/BilibiliSponsorBlock/plugin" data-project-summary="把 SponsorBlock 那套众包跳过广告的思路搬到 B 站，自动跳过恰饭片段、片头片尾和一键三连提醒。" data-project-stars="1,488" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/BilibiliSponsorBlock/plugin" target="_blank" rel="noopener noreferrer">plugin</a>
+        <span class="star-pill" aria-label="1,488 stars">★ 1,488</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 BilibiliSponsorBlock/plugin" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">把 SponsorBlock 那套众包跳过广告的思路搬到 B 站，自动跳过恰饭片段、片头片尾和一键三连提醒。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-bilibilisponsorblock-plugin">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/BilibiliSponsorBlock/plugin" target="_blank" rel="noopener noreferrer">plugin</a><p>把 SponsorBlock 那套众包跳过广告的思路搬到 B 站，自动跳过恰饭片段、片头片尾和一键三连提醒。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>所有跳过片段来自社区用户标注，插件按你设定的规则自动跳过、提示或只高亮；还支持从原版 SponsorBlock 拉取搬运视频的片段数据。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>看一个十分钟的视频，开头三十秒恰饭和结尾求三连都被自动略过，直接落到正片。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>众包标注加规则引擎的组合在中文视频站上少见，搬运视频联动原数据库这个设计尤其顺手。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>效果完全取决于社区标注覆盖度，冷门视频可能没有数据；Safari 版仍标注为实验性。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,488 · TypeScript</span><a href="https://github.com/BilibiliSponsorBlock/plugin" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-3 project-section--count-2" aria-label="精选项目第 3 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 abhinavxd/libredesk" data-project-name="abhinavxd/libredesk" data-project-url="https://github.com/abhinavxd/libredesk" data-project-summary="一个自托管的客服工单系统，邮件、网页实时聊天和 WhatsApp 汇进同一个收件箱，打包成单个可执行文件。" data-project-stars="3,804" data-language="Go">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a>
+        <span class="star-pill" aria-label="3,804 stars">★ 3,804</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Go</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 abhinavxd/libredesk" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个自托管的客服工单系统，邮件、网页实时聊天和 WhatsApp 汇进同一个收件箱，打包成单个可执行文件。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-abhinavxd-libredesk">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a><p>一个自托管的客服工单系统，邮件、网页实时聊天和 WhatsApp 汇进同一个收件箱，打包成单个可执行文件。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把多渠道对话集中处理，带知识库、AI 助手起草回复、自动分配和响应时限管理，部署时不用拼一堆服务。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>小团队想自己管客服消息又不想按月付 SaaS 费用，在一台服务器上跑起来就能接邮件和网页聊天。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>单文件分发对自托管场景很友好，加上内置 AI 助手，是轻量替代商业客服工具里比较完整的一个。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>自托管意味着服务器、备份和安全都得自己负责；AI 功能依赖你接入的模型服务。</p></section>
+      <div class="detail-sheet-footer"><span>★ 3,804 · Go</span><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 antfu/img-auto-parallax" data-project-name="antfu/img-auto-parallax" data-project-url="https://github.com/antfu/img-auto-parallax" data-project-summary="一个可以直接替换普通图片标签的网页组件，在设备上估算照片深度，让静态照片随手机倾斜产生视差和景深。" data-project-stars="1,084" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener noreferrer">img-auto-parallax</a>
+        <span class="star-pill" aria-label="1,084 stars">★ 1,084</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 antfu/img-auto-parallax" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个可以直接替换普通图片标签的网页组件，在设备上估算照片深度，让静态照片随手机倾斜产生视差和景深。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-antfu-img-auto-parallax">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener noreferrer">img-auto-parallax</a><p>一个可以直接替换普通图片标签的网页组件，在设备上估算照片深度，让静态照片随手机倾斜产生视差和景深。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用浏览器里的图形能力在本地估算深度图，再结合陀螺仪或滚动位置做位移，不需要上传照片到服务器。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>个人相册网页里放几张风景照，手机稍微倾斜，前景和背景错开一点，照片就有了立体感。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把深度估算和视差效果封装成一个标签就能用的组件，降低了这类效果的门槛，思路很讨巧。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>实时深度估算需要较新的浏览器图形接口，老设备只能退回普通图片；iOS 上还需用户点一下授权陀螺仪。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,084 · TypeScript</span><a href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天两条线很清楚：一边是给 AI 代理做减法和接管的工具，一边是把重系统塞进轻载体的尝试。前者更实用，后者更让人想点开看看。</p></div></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <section class="discoveries-panel" aria-label="近期新发现"><span>板边发现</span><ol id="discoveryList"><li>加载中…</li></ol></section>
+        </aside>
+      </div>
+
+      <details class="date-picker-details"><summary>按日期查找</summary>
+    <div class="date-filter-container">
+      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
+        <option value="">年</option><option value="2026">2026</option>
+      </select>
+      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
+        <option value="">月</option>
+      </select>
+      <select id="daySelect" class="date-select">
+        <option value="">日</option>
+      </select>
+      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
+    </div>
+    <div id="availableDatesData" style="display:none;">["2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13"]</div>
+  </details>
+      <img class="board-holiday-photo" src="../src/templates/assets/corner-holiday.png" alt="" aria-hidden="true">
+      <img class="board-extra-photo" src="../src/templates/assets/corner-rain.png" alt="" aria-hidden="true">
+      <img class="board-corner-photo" src="../src/templates/assets/corner-reading.png" alt="" aria-hidden="true">
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
+      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
+      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+    </section>
+  </div>
+
+  <footer class="site-footer"><span>私人开源剪报 · 每日自动更新</span><a href="https://github.com/Vansireya/github-trending-report" target="_blank" rel="noopener noreferrer">源码 ↗</a></footer>
+  <script src="../src/templates/script-v2.js?v=ae819283"></script>
+</body>
+</html>

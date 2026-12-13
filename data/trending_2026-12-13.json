@@ -1,0 +1,408 @@
+[
+  {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "stars": "38,354",
+    "language": "JavaScript",
+    "topics": [
+      "antigravity",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "codex",
+      "codex-cli"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 922,
+      "starGrowthRate": 0.025,
+      "qualityScore": 12,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 71,
+      "new": 3,
+      "discovery": 9
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 71,
+    "selectionReasons": [
+      "Daily Trending 第 1 名",
+      "Weekly Trending 第 4 名",
+      "较上次记录增长 922 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Context Mode **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** **38K GitHub stars · 1.1M npm downloads** (read 2026-12-13, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources > The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works **Contents:** Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community Why A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. - **The plugin is free forever.** Use it at home a"
+  },
+  {
+    "name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "stars": "93,780",
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "ai",
+      "dashboard",
+      "gemini-cli-extension",
+      "geopolitics",
+      "mcp",
+      "mcp-server",
+      "monitoring"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 5
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 546,
+      "starGrowthRate": 0.006,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "infrastructure",
+    "scores": {
+      "hot": 62,
+      "new": 2,
+      "discovery": 0
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 62,
+    "selectionReasons": [
+      "Daily Trending 第 5 名",
+      "Weekly Trending 第 9 名",
+      "较上次记录增长 546 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "World Monitor 简体中文 | 日本語 | Русский **Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at www.worldmonitor.app, so please don't present a fork as the official site. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It | Surface | Get it | Docs | | **Web app** | worldmonitor.app and the tech, finance, commodity, happy and energy variants | Getting Started | | **Desktop app** (Tauri) | Windows, macOS and Linux downloads above | Desktop App | | **Terminal dashboard** | `npx worldmonitor` | Terminal Dashboard | | **CLI** | `npm install -g worldmonitor` or `brew install worldmonitor` | Command-Line Client | | **SDKs** | `pip install worldmonitor-sdk` · `npm install worldmonitor` · `gem install worldmonitor` · `go get github.com/koala73/worldmonitor/sdk/go` · `cargo add worldmonitor` | SDKs | | **MCP server** | `https://worldmonitor.app/mcp` | MCP Overview | The terminal dashboard runs the same liv"
+  },
+  {
+    "name": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "stars": "53,098",
+    "language": "TypeScript",
+    "topics": [
+      "ai-penetration-testing",
+      "ai-security",
+      "api-security",
+      "appsec",
+      "ci-cd",
+      "cybersecurity",
+      "devsecops",
+      "ethical-hacking"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 53098,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 55,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 55,
+    "selectionReasons": [
+      "Daily Trending 第 6 名",
+      "近 30 天首次发现",
+      "较上次记录增长 53098 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "> [!NOTE] > **Git worktrees, run limits and OpenAI cyber access checks:** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.** **This repository is Shannon: the full open-source agent, run locally from your command line.** Launch Shannon The interactive launcher will guide you through setup and your first pentest. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [!TIP] > **AI agents and LLMs:** start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file. Table of Contents - Table of Contents - What is Shannon? - Why Shannon Exists - Why \"Shannon\"? - Not a replacement for human pentesters - Shannon in Action - Quick Start - Prerequisites - Run Shannon - Key Capabilities - CI/CD Integrations - GitHub Actions - Editions - Architecture - Documentation - Safety, Scope, and Limitations - License - Acknowledgements - About Keygraph - Communi"
+  },
+  {
+    "name": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "stars": "1,298",
+    "language": "Unknown",
+    "topics": [
+      "algebraic-effects",
+      "blood",
+      "cli",
+      "compiler",
+      "programming-language",
+      "refinement-types",
+      "systems-programming"
+    ],
+    "createdAt": "2026-12-12T01:26:58Z",
+    "updatedAt": "2026-12-13T11:05:31Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 20
+      }
+    ],
+    "signals": {
+      "ageDays": 1,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1298,
+      "starGrowthRate": 0,
+      "qualityScore": 17,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 80,
+      "discovery": 61
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 80,
+    "selectionReasons": [
+      "创建约 1 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1298 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "Blood A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler. > **The full Blood compiler and standard library source drops next week.** > **★ Star** or **Watch → Releases** to get notified when the compiler lands. > > Website, docs & benchmarks: **blood-lang.org** Try Blood today — live native CLI tools While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org): | Tool | Drop-in for | Headline benchmark | Install | | **`bgrep`** | `rg` / `grep` | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \\| sh` | | **`bfd`** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \\| sh` | | **`bdu`** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \\| sh` | | **`bjq`** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bj"
+  },
+  {
+    "name": "Aditya1404Sal/wasmdroid",
+    "url": "https://github.com/Aditya1404Sal/wasmdroid",
+    "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+    "stars": "1,500",
+    "language": "JavaScript",
+    "topics": [
+      "android",
+      "android-emulator",
+      "apk",
+      "arm64",
+      "browser",
+      "jit",
+      "lineageos",
+      "linux-kernel"
+    ],
+    "createdAt": "2026-12-06T06:16:11Z",
+    "updatedAt": "2026-12-13T11:05:53Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 10
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 86,
+      "starGrowthRate": 0.061,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "infrastructure",
+    "scores": {
+      "hot": 9,
+      "new": 53,
+      "discovery": 32
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 53,
+    "selectionReasons": [
+      "创建约 7 天",
+      "较上次记录增长 86 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "wasmdroid is an independent open-source project. It is not affiliated with, endorsed or sponsored by Google LLC, the LineageOS project or microG. Android and Google Play are trademarks of Google LLC. See Legal. For the wasmdroid mascot, where it is modelled on the Android robot: The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab: https://wasmdroid.dev On a computer and on a phone-sized window, dark or light as your GitHub theme The app drawer · Aurora Store · A website in Fennec through a private relay · Add files · the root terminal · the private relay guide Built on unkernel by Pooya Parsa (@pi0): the Linux kernel compiled to WebAssembly. The Android port lives in the fork in `./unkernel` (branch `wasmdroid/v3`). What you can do - Choose Android 15, 16 or 17, then start it in a tab: the phone is ready to touch about 2.6 s after Start. - Each version keeps its own saved phone and its own data. Save and switch saves your phone, then opens another version; it gets that version's fi"
+  },
+  {
+    "name": "BilibiliSponsorBlock/plugin",
+    "url": "https://github.com/BilibiliSponsorBlock/plugin",
+    "description": "我将如闪电般空降！",
+    "stars": "1,488",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": "2026-12-05T08:21:46Z",
+    "updatedAt": "2026-12-13T10:59:39Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 11
+      }
+    ],
+    "signals": {
+      "ageDays": 8,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 90,
+      "starGrowthRate": 0.064,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 9,
+      "new": 46,
+      "discovery": 26
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 46,
+    "selectionReasons": [
+      "创建约 8 天",
+      "较上次记录增长 90 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "我将如闪电般空降 (BiliFlashDrop) 恰饭？桌子都给你掀了 (/= _ =)/~┴┴ 基于众包标注的 B 站精准空降扩展，自动跳过赞助广告、片头片尾与一键三连提醒，直达高能时刻。 快速安装 · 核心功能 · 节点与隐私 · 问题反馈 · 致谢与声明 Logo based on @munadikieh 简介 **BiliFlashDrop（我将如闪电般空降）** 移植自开源项目 SponsorBlock，在保留原版成熟交互与界面习惯的基础上，针对中文视频网站进行了深度适配。 所有跳过与空降片段均来自社区用户的众包标注——你既可以享受“无中断”的流畅观影体验，也可以随时提交自己的标注，为空降指挥部添砖加瓦。 > [!TIP] > **立即体验**：安装插件后，可前往示例视频（BV1bY4y1v7Mb）实测精准空降效果。 核心功能 - **多类型片段自动处理**：支持跳过赞助广告（恰饭）、开场/结尾动画、一键三连提醒等片段，或直接空降到高能时刻。 - **搬运视频联动 SponsorBlock**：支持绑定原视频信息，自动从原版 SponsorBlock 数据库拉取对应片段。 - **灵活的跳过规则引擎**：内置可定制的跳过策略，按需控制不同类别片段的自动跳过、手动提示或仅高亮行为。 - **快捷键与贡献统计**：支持自定义操作快捷键，并提供个人贡献统计面板，记录你为空降指挥部节省的时间。 - **WebDAV 云端备份**：支持将同步设置、本地 UP 主片头规则与自定义提示音备份至坚果云、Nextcloud、Alist、NAS 等 WebDAV 服务并预览恢复，默认不上传匿名 User ID。 - **中文体验深度优化**：专注简体中文与繁体中文界面及本地使用习惯。 安装 | 浏览器 | 支持版本 | 安装方式 | | **Chrome / Chromium 系** | 102+ | 前往 Chrome Web Store | | **Microsoft Edge** | 102+ | 前往 Microsoft Edge Add-ons | | **Firefox** | 桌面端 140+ / Android 142+ | 前往 Firefox Add-ons，或从 GitHub Release 下载经 Mozilla 签名的 `FirefoxExtension.xpi` 直接安装 | | **Safari（实验性）** | macOS | 从 GitHub Release 下载 `Safari-macOS-universal.dmg` | Chrome / Edge 手动安装（.crx）步骤 1. 从 GitHub Release 下载 `ChromeExtension.crx`。 2. 打开浏览器扩展管理页面（`chrome://extensio"
+  },
+  {
+    "name": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "stars": "3,804",
+    "language": "Go",
+    "topics": [
+      "ai-agent",
+      "chat-widget",
+      "customer-service",
+      "customer-success",
+      "customer-support",
+      "customer-support-automation",
+      "golang",
+      "helpcenter"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 12
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 3804,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 47,
+      "new": 30,
+      "discovery": 44
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 44,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 3804 Star",
+      "隐私与本地运行"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the **live demo**. Features Inbox and channels - **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place. - **Live chat:** Add a real-time chat widget to your website. - **WhatsApp:** Connect a number through the Meta Cloud API. - **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - **Help center:** Publish a searchable, multilingual knowledge base. - **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed. - **Agent copilot:** Draft replies, summarize conversations, and find answers without leaving the inbox. Workflow and reporting - **Automations:** Tag, assign, and route conversations using rules you define. - **Macros:** Send saved replies and apply conversation actions in one step. - **Auto assignment:** Distribute incoming conversations by agent capacity or your own criteria. - **SLA management:** Set response targets and get notified about conversations at risk "
+  },
+  {
+    "name": "antfu/img-auto-parallax",
+    "url": "https://github.com/antfu/img-auto-parallax",
+    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+    "stars": "1,084",
+    "language": "TypeScript",
+    "topics": [
+      "depth-estimation",
+      "photo-gallery",
+      "vgpu",
+      "webcomponents",
+      "webgl",
+      "webgpu"
+    ],
+    "createdAt": "2026-11-30T07:59:14Z",
+    "updatedAt": "2026-12-13T08:50:52Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 24
+      }
+    ],
+    "signals": {
+      "ageDays": 13,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 5,
+      "starGrowthRate": 0.005,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 8,
+      "new": 43,
+      "discovery": 32
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 32,
+    "selectionReasons": [
+      "较上次记录增长 5 Star"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "img-auto-parallax An ` ` drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. **🌈 Playground & Documentation →** Powered by vgpu by Vercel. Requirements - **HTTPS.** WebGPU and device motion events require a secure context. Serve the page over `https://`, or use `localhost` during development. Over plain `http://`, every element renders as a normal ` `. - **WebGL fallback.** Live depth estimation requires WebGPU. On devices without a WebGPU adapter, provide a precompiled depth map with `src-depth` and the default image layer renders with WebGL. Depth of field and separate foreground/background layers require WebGPU. - **Gyro permission.** iOS Safari requires a user gesture before sharing device motion. Tapping an image prompts automatically. To prompt from your own UI, call `getGyroPermission()` and `requestGyroPermission()` inside a click handler. With `trigger=\"auto\"`, touch devices fall back to scroll position until valid tilt readings arrive (respecting reduced motion). Development Sponsors License MIT. The bundled model is licensed under Apache-2.0. See `models/NOTICE.md`."
+  }
+]
