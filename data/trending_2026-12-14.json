@@ -1,0 +1,384 @@
+[
+  {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "stars": "39,861",
+    "language": "JavaScript",
+    "topics": [
+      "antigravity",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "codex",
+      "codex-cli"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 2
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 1507,
+      "starGrowthRate": 0.039,
+      "qualityScore": 12,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 65,
+      "new": -2,
+      "discovery": 3
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 65,
+    "selectionReasons": [
+      "Daily Trending 第 2 名",
+      "Weekly Trending 第 2 名",
+      "较上次记录增长 1507 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Context Mode **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** **39K GitHub stars · 1.1M npm downloads** (read 2026-12-14, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources > The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gateway works **Contents:** Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community Why A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for. - **The plugin is free forever.** Use it at home a"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "stars": "102,618",
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation",
+      "claude-code",
+      "ffmpeg"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 102618,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 60,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 60,
+    "selectionReasons": [
+      "Daily Trending 第 1 名",
+      "近 30 天首次发现",
+      "较上次记录增长 102618 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required. Four ways to use it | | Best for | Start | | **HyperFrames Studio in your browser** | Anyone, no code, nothing to install. Describe a video or drop in your footage, and the built-in HyperFrames agent makes and edits it. Sign in with a free HeyGen account. | Try it free in your browser | | **HyperFrames Studio app** | The same editor as an app on your computer. Edit by typing or pointing, with the built-in ag"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "stars": "12,269",
+    "language": "Rust",
+    "topics": [
+      "game-engine",
+      "gamedev",
+      "linux",
+      "minecraft",
+      "minecraft-java",
+      "reimplementation",
+      "rust",
+      "voxel"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 12269,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 57,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 57,
+    "selectionReasons": [
+      "Daily Trending 第 4 名",
+      "近 30 天首次发现",
+      "较上次记录增长 12269 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · Discord *Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are. - **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can host a server too. - **Mods:** Horizon's own mod system, with mods like zoom and a minimap, and shader packs. Browse the catalogue or make a mod. - **Beyond vanilla:** terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights. - **Dedicated server:** Server software for high performance, low memory usage, and near instant startup. See the server benchmark. What you need - **Your own copy of Minecr"
+  },
+  {
+    "name": "petergpt/cpp-3d-styles",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "stars": "1,486",
+    "language": "C++",
+    "topics": [],
+    "createdAt": "2026-12-11T16:31:45Z",
+    "updatedAt": "2026-12-14T11:53:23Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 12
+      }
+    ],
+    "signals": {
+      "ageDays": 3,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1486,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 75,
+      "discovery": 59
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 75,
+    "selectionReasons": [
+      "创建约 3 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1486 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "C++ 3D Styles **Browse all 630 styles on ChatGPT Sites** · Explore 15 longer films · Watch the 20-second demo Coding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one movement and keep everything else in the shot. Each style comes with a six-second film, a short recipe for the look and the C++ that made it. Inside the films **Night Shift · 13 short films** runs for 23 minutes and 44 seconds. In one film a conductor has to keep the orchestra together while somebody unwraps a sweet. In another, a dog chases a ball through five paintings. Pick a film to download the MP4, find a shot in the edit and see the C++ that draws it and plays the score. **Twelve Steps from the Sea** follows Mei back to Hong Kong at ninety with a map she drew at seven. The sea has moved. Explore all 20 shots, the camera moves and the score. You can render the night market with sound on a Mac or Linux machine. **Parkour** reconstructs a five-shot sequence from WWDC24. The picture turns from full colour to clay and architectural linework while the camera keeps moving. Build both"
+  },
+  {
+    "name": "Rover1218/PixelPerch",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "stars": "908",
+    "language": "Rust",
+    "topics": [
+      "customization",
+      "desktop-app",
+      "direct2d",
+      "dock",
+      "dynamic-island",
+      "notch",
+      "notch-app",
+      "open-source"
+    ],
+    "createdAt": "2026-12-07T09:36:26Z",
+    "updatedAt": "2026-12-14T11:42:35Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 29
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 908,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 75,
+      "discovery": 65
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 75,
+    "selectionReasons": [
+      "创建约 7 天",
+      "近 30 天首次发现",
+      "较上次记录增长 908 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "PixelPerch **A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.** ⬇ Download PixelPerch-Setup.exe PixelPerch sits at the top of your screen as a small pill with the time. Point at it and it opens: music, search, clipboard history, notes, reminders, quick settings and more. If you like, it also replaces the taskbar with a glass dock. - **Light.** The download is about 2 MB. It usually takes 15 to 40 MB of memory and next to no processor time. - **Private.** No account and no tracking. What it keeps stays in one folder on your PC. - **Out of the way.** It hides for games and fullscreen videos, and shrinks to a thin line over maximised windows. Contents Install · The island · The dock · File preview · Updates · Uninstall · What goes online · Your data · Questions · Build it yourself · Licence Install You need Windows 11. There are two ways, and both are free. Pick one, not both: only one copy runs at a time, and each has its own settings. From the Microsoft Store Open PixelPerch in the Microsoft Store and click **Get** or **Install**. Windows shows no warning, and the Store keeps it up to date. With the setup file 1. Download PixelPerch-Setup.exe and op"
+  },
+  {
+    "name": "huami1314/WCLab",
+    "url": "https://github.com/huami1314/WCLab",
+    "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+    "stars": "909",
+    "language": "Swift",
+    "topics": [],
+    "createdAt": "2026-12-06T09:03:55Z",
+    "updatedAt": "2026-12-14T11:00:33Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 28
+      }
+    ],
+    "signals": {
+      "ageDays": 8,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 909,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 67,
+      "discovery": 50
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 67,
+    "selectionReasons": [
+      "创建约 8 天",
+      "近 30 天首次发现",
+      "较上次记录增长 909 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "WCLab **简体中文** · English · 繁體中文 · Tiếng Việt 微信实验室：在 iPhone 上直接开关微信的灰度实验。不注入、不重签微信，也不需要越狱，改的是微信本地的实验缓存。由 huami1314 开发。 功能 | 分类 | 说明 | | 精选实验 | 液态玻璃、首页右上角搜索、双击未读、半屏相册、图片堆叠、朋友圈个人页改版等，按分类开关 | | 远程清单 | 分类和功能来自 WCABTestConfig 的 `WCLabFeatures.json`，启动时自动同步，没网时用 App 内置的默认清单 | | 灰度配置 | 导入 WCCC 加密配置、Base64 或明文 JSON，支持从其它 App 分享进来；导出当前配置；批量写入时可以单独排除某些功能 | | 键值 | 查看当前账号的全部实验键值，搜索、新增、修改、还原 | | 备份 | 每次写入前自动备份，最多保留 15 份；手动备份、还原、清空 | | 热更新 | 查看微信热更新版本，备份、恢复、清空 | | 多开与多账号 | 分身各自一个容器，可以切换；多账号时可以一次写入全部账号，也可以只改一个 | | 逃逸通道 | hotd0g（默认，无需 App Group）/ worse_query 可切换，另一条自动兜底 | 一个功能可能要同时改好几个键，开关时整组写入、整组还原。关掉开关会恢复成第一次修改前的原始状态，原本没有的键会被删除。 写入前请先彻底退出微信，写完再启动。微信启动后可能把内存里的实验表写回去，覆盖这次的修改，所以默认开启“写入后锁定缓存”。确认功能生效后可以解锁，让微信恢复正常同步。 逃逸通道 侧载版有两条通道，在“关于 → 沙盒设置 → 利用链”里切换，**默认 hotd0g**，另一条仍会自动兜底。 | 通道 | 原理 | 需要 App Group | 可达范围 | | `hotd0g`（默认） | 让 `siriactionsd` 解析伪造的 File Provider 书签，拿它签发的 sandbox extension | 不需要 | `/private/var/mobile/{Containers,Media}`，微信容器就在这里 | | `worse_query` | App Group 容器 + `Library/Caches` 软链 + 容器查询 | 需要一个可用 Group | 容器、部分系统路径；从 iOS 27.3 beta 2 起被修 | hotd0g 不需要 App Group，所以**自签名 / 没有 Group 的证书也能用**；代价是它靠 iCloud Drive 的 File Provider 书签做引导，设备上要能用到 iCloud Drive。`worse_query` 需要签名里至少有一个可用的 App Gro"
+  },
+  {
+    "name": "copymuse/iReloc",
+    "url": "https://github.com/copymuse/iReloc",
+    "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
+    "stars": "999",
+    "language": "Swift",
+    "topics": [],
+    "createdAt": "2026-12-02T15:02:45Z",
+    "updatedAt": "2026-12-14T11:54:13Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 24
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 999,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 61,
+      "discovery": 50
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 50,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 999 Star"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "iReloc 面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具 基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入 中文 · English · 日本語 · العربية · 官方网站 iReloc.com ↗ 更新说明 > [!IMPORTANT] > **项目来源与致谢**：原项目 Reukix/Reloc 现已停止更新与维护，本项目是在原项目基础上进行的二次修改与优化，在此向原作者表示诚挚感谢。 > > **防盗卖提醒与免责声明**：本项目始终免费开源，**仅限用于开发调试与技术研究**。请勿向任何个人或渠道付费购买，谨防倒卖；严禁将本项目用于任何灰黑产、违法违规或违反目标平台服务条款的用途，因违规使用产生的一切后果由使用者自行承担。 基于原项目的主要改进与优化： - **防盗卖与合规声明**：新增防盗卖提醒与免责声明。 - **修复 IPA 包 MFi-v3 凭据明文泄露问题**：移除 `.ipa` 包内的明文 `MFi/` 密钥目录，改为加密内嵌保护凭据。 - **AI 驱动的 UI 与交互体验全方位优化**：通过 AI 对所有页面的 UI 与交互体验进行了全面修改，界面更清晰、交互更友好。 - **定位防回弹与后台保活优化**：消除位置热更新与软重连期间的空帧断流，强化远距离高置信度 NMEA 输出、平滑微漂移、`CLBackgroundActivitySession` 权限守卫及更完整的 `gs-loc` 防回弹规则。 - **全语种文案优化**：将界面提示与状态文案改写为更直观易懂的用户指引，并在画中画悬浮窗中增加系统设置路径提示。 简介 **iReloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories` 在本机创建虚拟外设连接与 iAP2 端点，完成 iAP2 链路同步、MFi-v3 鉴权及 NMEA-0183（`$GPGGA` / `$GPRMC`）报文流式下发，使系统以标准外设 GPS 身份接收实时坐标。 **无需实体外设、无需电脑、无需设备配对文件、无需代理回环、VPN 或依赖 Wi-Fi**，蜂窝网络下同样可单机完成定位注入。 核心功能 | 模块 | 能力说明 | | **定位** | 地图点击选点、视野内实时搜索联想（Apple `MKLocalSearch` + OpenStreetMap Nominatim 兜底）、手动输入 WGS-84 / GCJ-02 坐标与海拔、自动查询真实地形海拔、多级反地理编码兜底、选点距真实位置测距与 >15 km 远距离预警、运行中浏览并热更新目标位置 | | **轨迹模拟** | 支持 **贴路规划**（多途经"
+  },
+  {
+    "name": "huladabang/luci-theme-maofan",
+    "url": "https://github.com/huladabang/luci-theme-maofan",
+    "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+    "stars": "868",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": "2026-12-02T13:34:33Z",
+    "updatedAt": "2026-12-14T10:48:10Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 30
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 868,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 61,
+      "discovery": 50
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 50,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 868 Star"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "MaoFan（猫点饭 OpenWrt 主题与家庭网络仪表盘） 专为 **OpenWrt / ImmortalWrt / iStoreOS（23.05 / 24.10 / 25.12+ ucode LuCI）** 打造的现代极简主题与家庭网络仪表盘。 设计目标：**克制、清晰、数据诚实、低闪存写入、全端自适应**，在不修改原有网络、防火墙、无线与加速配置的前提下，为 OpenWrt 带来接近商业旗舰路由器的日常管理体验。 界面预览 极简随机壁纸登录页（全屏必应 4K 超清风景 + 居中毛玻璃卡片） 家庭网络仪表盘（浅色模式） 家庭网络仪表盘（深色模式 + 桌面 68px 折叠图标栏） 零依赖 SVG 实时连接流向关系图（内嵌方向流光、点击节点聚焦钻取） 实时连接数明细弹窗（按终端聚合、协议与状态筛选） 终端详情抽屉 & 原地静态 IP 分配 / 手机端适配 | 终端详情 & 静态 IP 原地分配（自动联动指定网关） | 手机端自适应布局 | 一键安装 / 升级（推荐） 在路由器 SSH 中直接执行**一行命令**即可自动检测最新版、校验 SHA256、补齐缺失依赖、安装三件套并启用 MaoFan 主题（已安装旧版时自动无痛升级，**保留原有配置**）： 方式一：国内加速一行安装（推荐国内直连环境） 方式二：GitHub 官方直连一行安装 常用参数 系统兼容性 | 固件 / 版本 | 包管理器 | 兼容状态 | 说明 | | **OpenWrt 24.10** | `opkg` | 完全支持 | 推荐版本，原生 `opkg` 安装 | | **ImmortalWrt 24.10 / SNAPSHOT** | `opkg` | 完全支持 | 实机主力验证环境 | | **OpenWrt / ImmortalWrt 23.05** | `opkg` | 支持 | 需 ucode LuCI（23.05 默认已包含） | | **OpenWrt 25.12+ / Main** | `apk` | 兼容支持 | 一键脚本自动启用 `apk` 兼容安装与清单管理 | | **iStoreOS（基于 23.05 / 24.10）** | `opkg` | 支持 | 保留 iStore 侧栏入口与原生菜单 | | OpenWrt 21.02 / 22.03 / 旧版 Lua LEDE | `opkg` | 不支持 | 仅支持 ucode 模板引擎的现代 LuCI | > **零额外依赖开箱即用**：整套安装体积不足 0.5 MB。内置约 60 KB 纯 C 静态 `maofan-stun` 工具（全架构零库依赖，摆脱 `ucode-mod-socket` 冲突）；未安装 `nlbwmon` 时自动启用内核 `nf_conntrack_acct` 统计单设备实时速率与今日/近 7"
+  }
+]

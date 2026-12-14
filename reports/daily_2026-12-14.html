@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
+    } catch (error) {
+      document.documentElement.dataset.theme = 'cream';
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
+  <title>GitHub 简报 - 2026年12月14日星期一</title>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=bfcdcb80">
+</head>
+<body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-14">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-14">2026年12月14日星期一</time><span class="daily-thread">AI 视频编辑与编码代理的上下文瘦身</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>72</strong><small>/100</small></div>
+          <div class="theme-picker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
+            <div class="theme-menu" id="themeMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--row-1 project-section--count-3" aria-label="精选项目第 1 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 mksglu/context-mode" data-project-name="mksglu/context-mode" data-project-url="https://github.com/mksglu/context-mode" data-project-summary="一个本地插件，把编码代理读文件、跑命令产生的大量输出挪出上下文窗口，只按需取回相关片段，让长任务少被无关内容挤爆。" data-project-stars="39,861" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a>
+        <span class="star-pill" aria-label="39,861 stars">★ 39,861</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 mksglu/context-mode" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个本地插件，把编码代理读文件、跑命令产生的大量输出挪出上下文窗口，只按需取回相关片段，让长任务少被无关内容挤爆。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-mksglu-context-mode">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a><p>一个本地插件，把编码代理读文件、跑命令产生的大量输出挪出上下文窗口，只按需取回相关片段，让长任务少被无关内容挤爆。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把工具输出放进本地沙箱，完整内容存进 SQLite 索引，代理需要时再搜索取回。支持 Claude Code、Codex、Gemini CLI 等十余种代理，数据留在本机，无遥测。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>让代理翻一个几千行的日志找报错时，它不用把整份日志塞进对话，而是先搜索再取回那几行，省下的空间留给真正的推理。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>上下文窗口是编码代理最现实的瓶颈，这个项目把“输出先落盘、按需检索”做成了通用插件，而不是绑定某一家代理。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品插件，但需要代理支持钩子机制；README 里的“99% 更少字节”是特定场景的测量，实际收益取决于任务类型。</p></section>
+      <div class="detail-sheet-footer"><span>★ 39,861 · JavaScript</span><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 heygen-com/hyperframes" data-project-name="heygen-com/hyperframes" data-project-url="https://github.com/heygen-com/hyperframes" data-project-summary="HeyGen开源的AI视频编辑器，用HTML、CSS和动画描述画面，再渲染成MP4，既能自己剪素材。" data-project-stars="102,618" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a>
+        <span class="star-pill" aria-label="102,618 stars">★ 102,618</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 heygen-com/hyperframes" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">HeyGen开源的AI视频编辑器，用HTML、CSS和动画描述画面，再渲染成MP4，既能自己剪素材。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-heygen-com-hyperframes">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a><p>HeyGen开源的AI视频编辑器，用HTML、CSS和动画描述画面，再渲染成MP4，既能自己剪素材。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>底层是把 HTML、CSS、JavaScript 和可定位的动画帧转成确定性的 MP4，不需要 React。可以用命令行、浏览器里的 Studio，或通过 Claude Code、Codex 等代理的 skill 来改标题、切镜头、换字幕。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想给产品做个 30 秒介绍片，直接描述画面和节奏，生成后觉得标题太小，就让代理只改那一处，其余镜头不动。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把视频工程变成可读可改的代码，是“代理能直接操作创作产物”的一个具体样本，比单纯生成一段视频更接近真实工作流。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品框架，Apache 2.0 开源；浏览器 Studio 需要登录 HeyGen 账号，复杂成片仍要懂一点 HTML 和动画概念。</p></section>
+      <div class="detail-sheet-footer"><span>★ 102,618 · TypeScript</span><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 horizon-rust/horizon" data-project-name="horizon-rust/horizon" data-project-url="https://github.com/horizon-rust/horizon" data-project-summary="用 Rust 从零重写的《我的世界》Java 版，能直接打开原有存档、连原版服务器，还自带模组系统和更远的视距。" data-project-stars="12,269" data-language="Rust">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a>
+        <span class="star-pill" aria-label="12,269 stars">★ 12,269</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 horizon-rust/horizon" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">用 Rust 从零重写的《我的世界》Java 版，能直接打开原有存档、连原版服务器，还自带模组系统和更远的视距。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-horizon-rust-horizon">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a><p>用 Rust 从零重写的《我的世界》Java 版，能直接打开原有存档、连原版服务器，还自带模组系统和更远的视距。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它复刻了生存、创造、硬核模式和各维度地形、生物、红石，存档原样可读。多人可连原版或 Horizon 服务器，也支持局域网和邀请码分享；另有独立服务端软件。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>老玩家想换个更流畅的客户端继续玩原来的世界，直接指向旧存档就能进，不用迁移数据。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>重写一个成熟游戏并兼容原版存档和服务器，工程量与兼容性难度都很高，值得看它怎么处理模组和渲染这类边界。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是实验性重实现，仍需自备正版 Java 版；README 的基准测试是在高端硬件上对比带优化模组的原版，不能直接外推。</p></section>
+      <div class="detail-sheet-footer"><span>★ 12,269 · Rust</span><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-2 project-section--count-3" aria-label="精选项目第 2 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 petergpt/cpp-3d-styles" data-project-name="petergpt/cpp-3d-styles" data-project-url="https://github.com/petergpt/cpp-3d-styles" data-project-summary="收集了 630 种 C++ 三维动画风格和 15 部较长短片，每种风格都附成品视频、风格说明和源码，可以照着改出自己的镜头。" data-project-stars="1,486" data-language="C++">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/petergpt/cpp-3d-styles" target="_blank" rel="noopener noreferrer">cpp-3d-styles</a>
+        <span class="star-pill" aria-label="1,486 stars">★ 1,486</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 petergpt/cpp-3d-styles" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">收集了 630 种 C++ 三维动画风格和 15 部较长短片，每种风格都附成品视频、风格说明和源码，可以照着改出自己的镜头。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-petergpt-cpp-3d-styles">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/petergpt/cpp-3d-styles" target="_blank" rel="noopener noreferrer">cpp-3d-styles</a><p>收集了 630 种 C++ 三维动画风格和 15 部较长短片，每种风格都附成品视频、风格说明和源码，可以照着改出自己的镜头。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>每个风格是一段六秒短片加一份“配方”和对应 C++ 代码，场景、灯光、动画都由代码描述，所以改一个动作的时间点不会影响其他镜头。较长影片还能下载 MP4 并定位到具体镜头看源码。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想做一个片头动画，先挑一个喜欢的风格，改改配色和节奏，就能渲染出属于自己的版本。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“用代码做三维动画”从概念变成了可浏览、可拆解的样本库，对想学这类工作流的人比教程更直接。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是风格样本集而非成品工具，需要能编译 C++ 并理解场景代码；部分影片的渲染依赖 Mac 或 Linux 环境。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,486 · C++</span><a href="https://github.com/petergpt/cpp-3d-styles" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 Rover1218/PixelPerch" data-project-name="Rover1218/PixelPerch" data-project-url="https://github.com/Rover1218/PixelPerch" data-project-summary="给 Windows 11 加一个顶部小药丸和玻璃质感任务栏，点开能看音乐、日历、剪贴板、笔记和提醒，安装包只有约 2 MB。" data-project-stars="908" data-language="Rust">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a>
+        <span class="star-pill" aria-label="908 stars">★ 908</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Rover1218/PixelPerch" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">给 Windows 11 加一个顶部小药丸和玻璃质感任务栏，点开能看音乐、日历、剪贴板、笔记和提醒，安装包只有约 2 MB。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-rover1218-pixelperch">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a><p>给 Windows 11 加一个顶部小药丸和玻璃质感任务栏，点开能看音乐、日历、剪贴板、笔记和提醒，安装包只有约 2 MB。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>小药丸常驻屏幕顶部显示时间，指向它展开音乐、搜索、剪贴板历史、笔记、提醒和快捷设置；也可以用它替换任务栏。数据存在本机一个文件夹里，无账号无追踪，全屏游戏和视频时会自动隐藏。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>打游戏时不想被任务栏打断，药丸缩成一条细线；想找刚才复制的链接，点开剪贴板历史就能翻到。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把手机上的灵动岛交互搬到桌面，还顺手做了任务栏替代，体积和内存占用都压得很低，是少见的轻量桌面改造。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品应用，仅支持 Windows 11；替换任务栏属于系统级改动，卸载或切换前最好先确认恢复方式。</p></section>
+      <div class="detail-sheet-footer"><span>★ 908 · Rust</span><a href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 huami1314/WCLab" data-project-name="huami1314/WCLab" data-project-url="https://github.com/huami1314/WCLab" data-project-summary="在 iPhone 上直接开关微信灰度实验功能，不注入、不重签、不越狱，改的是微信本地的实验缓存，还带备份和还原。" data-project-stars="909" data-language="Swift">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">WCLab</a>
+        <span class="star-pill" aria-label="909 stars">★ 909</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Swift</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 huami1314/WCLab" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">在 iPhone 上直接开关微信灰度实验功能，不注入、不重签、不越狱，改的是微信本地的实验缓存，还带备份和还原。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-huami1314-wclab">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">WCLab</a><p>在 iPhone 上直接开关微信灰度实验功能，不注入、不重签、不越狱，改的是微信本地的实验缓存，还带备份和还原。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它读取并修改微信本地的实验配置缓存，按分类开关液态玻璃、首页搜索、半屏相册等功能，支持导入导出配置、查看全部实验键值、多账号分别写入，每次写入前自动备份最多 15 份。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想提前试试微信还没全量推送的新界面，可以在彻底退出微信后写入配置，再启动看效果，不满意就还原备份。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>不越狱、不重签就能碰微信内部实验开关，路径相当取巧；它把整组写入、整组还原和备份做成了流程，比零散脚本稳。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是实验性工具，依赖微信版本和本地缓存结构；微信启动后可能覆盖修改，需要按说明锁定缓存，且仅限技术研究用途。</p></section>
+      <div class="detail-sheet-footer"><span>★ 909 · Swift</span><a href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-3 project-section--count-2" aria-label="精选项目第 3 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 copymuse/iReloc" data-project-name="copymuse/iReloc" data-project-url="https://github.com/copymuse/iReloc" data-project-summary="在 iPhone 和 iPad 本机模拟外设级定位，不用电脑、不用实体外设，点地图选点就能让系统以为设备在那个位置。" data-project-stars="999" data-language="Swift">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/copymuse/iReloc" target="_blank" rel="noopener noreferrer">iReloc</a>
+        <span class="star-pill" aria-label="999 stars">★ 999</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Swift</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 copymuse/iReloc" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">在 iPhone 和 iPad 本机模拟外设级定位，不用电脑、不用实体外设，点地图选点就能让系统以为设备在那个位置。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-copymuse-ireloc">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/copymuse/iReloc" target="_blank" rel="noopener noreferrer">iReloc</a><p>在 iPhone 和 iPad 本机模拟外设级定位，不用电脑、不用实体外设，点地图选点就能让系统以为设备在那个位置。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它通过系统的外设接口在本机创建虚拟 GPS 连接，完成鉴权和定位报文下发，系统会把它当标准外设定位接收。支持地图选点、坐标输入、贴路轨迹模拟和运行中热更新位置。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>开发定位相关功能时，想测试异地场景，直接在地图上点一个城市，应用读到的位置就变了，不用连电脑改。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把原本需要实体外设或电脑配合的定位模拟搬到了单机，还做了防回弹和后台保活，是这类工具里少见的完整实现。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是二次开发项目，原项目已停止维护；仅限开发调试与技术研究，滥用可能违反平台条款，且依赖系统接口，iOS 版本变化有失效风险。</p></section>
+      <div class="detail-sheet-footer"><span>★ 999 · Swift</span><a href="https://github.com/copymuse/iReloc" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 huladabang/luci-theme-maofan" data-project-name="huladabang/luci-theme-maofan" data-project-url="https://github.com/huladabang/luci-theme-maofan" data-project-summary="给 OpenWrt 路由器换一套极简主题和家庭网络仪表盘，能看实时连接流向、按终端分配静态 IP，安装体积不到 0.5 MB。" data-project-stars="868" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/huladabang/luci-theme-maofan" target="_blank" rel="noopener noreferrer">luci-theme-maofan</a>
+        <span class="star-pill" aria-label="868 stars">★ 868</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 huladabang/luci-theme-maofan" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">给 OpenWrt 路由器换一套极简主题和家庭网络仪表盘，能看实时连接流向、按终端分配静态 IP，安装体积不到 0.5 MB。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-huladabang-luci-theme-maofan">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/huladabang/luci-theme-maofan" target="_blank" rel="noopener noreferrer">luci-theme-maofan</a><p>给 OpenWrt 路由器换一套极简主题和家庭网络仪表盘，能看实时连接流向、按终端分配静态 IP，安装体积不到 0.5 MB。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它替换 LuCI 管理界面的外观，并加了一个家庭网络仪表盘：零依赖的 SVG 连接流向图、按终端聚合的连接明细、终端详情里直接分配静态 IP。不改动原有网络、防火墙和无线配置，一行命令安装升级。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>家里设备多了，想知道谁在占带宽，打开仪表盘就能看到各终端的实时速率和连接去向，顺手把某台设备固定成静态 IP。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>路由器管理界面长期偏工程化，这个主题把“数据诚实、低闪存写入、全端自适应”当设计目标，还自带统计工具避免依赖冲突。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品主题，仅支持 ucode 模板引擎的现代 LuCI，OpenWrt 21.02/22.03 和旧版 Lua LEDE 不兼容。</p></section>
+      <div class="detail-sheet-footer"><span>★ 868 · JavaScript</span><a href="https://github.com/huladabang/luci-theme-maofan" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天两个 AI 项目都在解决同一件事：让代理少被无关信息拖累、多产出可改的成品。其余几个小工具胜在把系统里不方便的地方做顺手了。</p></div></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <div class="photos">
+            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+          </div>
+        </aside>
+      </div>
+
+      <details class="date-picker-details"><summary>按日期查找</summary>
+    <div class="date-filter-container">
+      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
+        <option value="">年</option><option value="2026">2026</option>
+      </select>
+      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
+        <option value="">月</option>
+      </select>
+      <select id="daySelect" class="date-select">
+        <option value="">日</option>
+      </select>
+      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
+    </div>
+    <div id="availableDatesData" style="display:none;">["2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14"]</div>
+  </details>
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div>
+      <nav class="reading-nav"><button id="previousProject">← 上一个</button><span id="readingPages"></span><button id="nextProject">下一个 →</button></nav></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
+      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
+      <div id="libraryPages"></div>
+      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+    </section>
+  </div>
+
+  <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
+  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+</body>
+</html>
