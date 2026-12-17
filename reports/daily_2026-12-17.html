@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
+    } catch (error) {
+      document.documentElement.dataset.theme = 'cream';
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
+  <title>GitHub 简报 - 2026年12月17日星期四</title>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=bfcdcb80">
+</head>
+<body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-17">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-17">2026年12月17日星期四</time><span class="daily-thread">AI 编程助手开始长出插件、地图和 IDE</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>72</strong><small>/100</small></div>
+          <div class="theme-picker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
+            <div class="theme-menu" id="themeMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--row-1 project-section--count-3" aria-label="精选项目第 1 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 openai/plugins" data-project-name="openai/plugins" data-project-url="https://github.com/openai/plugins" data-project-summary="OpenAI官方整理的Codex插件示例集，覆盖Figma、Notion、iOS和网页开发等场景。" data-project-stars="10,304" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">plugins</a>
+        <span class="star-pill" aria-label="10,304 stars">★ 10,304</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 openai/plugins" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">OpenAI官方整理的Codex插件示例集，覆盖Figma、Notion、iOS和网页开发等场景。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-openai-plugins">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">plugins</a><p>OpenAI官方整理的Codex插件示例集，覆盖Figma、Notion、iOS和网页开发等场景。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>仓库里每个插件是一个独立目录，带一份 plugin.json 清单，还可以附带技能、命令、钩子和资源文件。默认市场文件指向 plugins/ 目录，API key 登录用户另有单独的市场文件。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想让 Codex 帮你把设计稿转成页面，可以照着 figma 插件的结构写一个自己的插件，再挂到本地市场里试用。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>官方把插件目录结构和市场机制直接摊开，等于给第三方插件生态定了个可参照的样板，比单看文档更直观。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>这是示例集合而非成品插件商店，README 只展示了目录约定和部分示例，实际可用性取决于你用的 Codex 版本。</p></section>
+      <div class="detail-sheet-footer"><span>★ 10,304 · JavaScript</span><a href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 shanraisshan/claude-code-best-practice" data-project-name="shanraisshan/claude-code-best-practice" data-project-url="https://github.com/shanraisshan/claude-code-best-practice" data-project-summary="一份把ClaudeCode各种用法整理成表格的实践手册，从子代理、命令到记忆和检查点都有对应位置。" data-project-stars="71,520" data-language="HTML">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">claude-code-best-practice</a>
+        <span class="star-pill" aria-label="71,520 stars">★ 71,520</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>HTML</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 shanraisshan/claude-code-best-practice" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一份把ClaudeCode各种用法整理成表格的实践手册，从子代理、命令到记忆和检查点都有对应位置。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-shanraisshan-claude-code-best-practice">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">claude-code-best-practice</a><p>一份把ClaudeCode各种用法整理成表格的实践手册，从子代理、命令到记忆和检查点都有对应位置。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>README 用表格列出子代理、命令、技能、工作流、钩子、MCP 服务器、插件、设置、状态栏、记忆和会话等概念，并标注各自对应的文件路径。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>刚用 Claude Code 的人可以照着表格，先配好 .claude/commands 里的常用命令，再逐步加上钩子和记忆规则。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把散落在文档和社区里的配置方式收拢成一张对照表，正好回应了“从随手写代码到工程化使用代理”这个当下热点。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>本质是文档型仓库，内容随 Claude Code 版本变化，部分条目只给了位置和链接，需要自己点进去看细节。</p></section>
+      <div class="detail-sheet-footer"><span>★ 71,520 · HTML</span><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 Zaneris/passenger" data-project-name="Zaneris/passenger" data-project-url="https://github.com/Zaneris/passenger" data-project-summary="一个免费开源的C#和.NET开发环境，自带调试器、性能分析和热重载，支持Windows、macOS和Linux。" data-project-stars="1,939" data-language="C#">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Zaneris/passenger" target="_blank" rel="noopener noreferrer">passenger</a>
+        <span class="star-pill" aria-label="1,939 stars">★ 1,939</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C#</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Zaneris/passenger" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个免费开源的C#和.NET开发环境，自带调试器、性能分析和热重载，支持Windows、macOS和Linux。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-zaneris-passenger">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/Zaneris/passenger" target="_blank" rel="noopener noreferrer">passenger</a><p>一个免费开源的C#和.NET开发环境，自带调试器、性能分析和热重载，支持Windows、macOS和Linux。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>基于 Avalonia 构建，编辑器由 Roslyn 驱动。调试时会记录程序运行过程，可以从任意停下的位置往回走，查看当时的变量值；还内置 CPU 和内存分析、XAML 预览以及数据库查询编辑。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>调试一个偶发崩溃的服务时，不用反复加日志重跑，直接回到异常发生前的调用栈看每一步的值。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把通常要付费 IDE 或插件才有的回退调试、性能分析打包进免费工具，还开放给编程助手调用，这个组合在 .NET 生态里不多见。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>目前是 0.5.x 版本，基于 .NET 11 和 C# 15，属于早期项目，稳定性和功能完整度还需要时间验证。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,939 · C#</span><a href="https://github.com/Zaneris/passenger" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-2 project-section--count-3" aria-label="精选项目第 2 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 papapitufo/atlas" data-project-name="papapitufo/atlas" data-project-url="https://github.com/papapitufo/atlas" data-project-summary="一个ClaudeCode插件，把代码库画成可以逐层点开的方框，还能按提交记录高亮改动。" data-project-stars="888" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">atlas</a>
+        <span class="star-pill" aria-label="888 stars">★ 888</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 papapitufo/atlas" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个ClaudeCode插件，把代码库画成可以逐层点开的方框，还能按提交记录高亮改动。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-papapitufo-atlas">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">atlas</a><p>一个ClaudeCode插件，把代码库画成可以逐层点开的方框，还能按提交记录高亮改动。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>在仓库里运行 /atlas 后，Claude 会按功能把代码分组，再补上真实的导入关系、数据库表和外部服务，生成一个可交互页面。双击方框就地展开，箭头标注通信方式，底部时间线可选中提交查看变化。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>接手一个没文档的老项目时，先打开这张图，从数据库表顺着箭头找到读写它的代码，再拖时间线看最近谁改了什么。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它没有停留在静态架构图，而是把真实依赖和 git 历史叠进同一张可展开的图里，这种“边看结构边看变化”的思路挺实用。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>依赖 Claude Code 运行，生成结果的质量取决于模型对代码的理解，且项目刚创建约十天，属于早期实验。</p></section>
+      <div class="detail-sheet-footer"><span>★ 888 · JavaScript</span><a href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 erick-hj010/vpngate-auto-sub" data-project-name="erick-hj010/vpngate-auto-sub" data-project-url="https://github.com/erick-hj010/vpngate-auto-sub" data-project-summary="一套把 VPN Gate 公开节点自动整理成订阅的脚本，能定时测速、按地区筛选并自动换班，适合想长期稳定使用免费节点的人。" data-project-stars="945" data-language="Python">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/erick-hj010/vpngate-auto-sub" target="_blank" rel="noopener noreferrer">vpngate-auto-sub</a>
+        <span class="star-pill" aria-label="945 stars">★ 945</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 erick-hj010/vpngate-auto-sub" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一套把 VPN Gate 公开节点自动整理成订阅的脚本，能定时测速、按地区筛选并自动换班，适合想长期稳定使用免费节点的人。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-erick-hj010-vpngate-auto-sub">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/erick-hj010/vpngate-auto-sub" target="_blank" rel="noopener noreferrer">vpngate-auto-sub</a><p>一套把 VPN Gate 公开节点自动整理成订阅的脚本，能定时测速、按地区筛选并自动换班，适合想长期稳定使用免费节点的人。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>仓库只含脚本和模板，不含节点数据。build_clash.py 拉取清单、验证 IP 并生成带自动测速组的订阅；harvest.py 跑在境外小机上定时实测全池、养池和换班；deploy_worker.py 可把前置服务推到 Cloudflare 免费账号。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>手头有一台境外小机的人，可以按 SKILL.md 部署网关形态，让手机只连一个固定入口，后台自动换节点。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“节点会失效”这个免费代理的老问题拆成测速、排位、换班几个可自动化的环节，还给了五种部署形态，思路比单纯列节点清单完整。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>属于技能包而非开箱即用产品，需要自己准备订阅、服务器或 Cloudflare 账号，且依赖公开志愿者节点，稳定性无法保证。</p></section>
+      <div class="detail-sheet-footer"><span>★ 945 · Python</span><a href="https://github.com/erick-hj010/vpngate-auto-sub" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 vercel-labs/tui" data-project-name="vercel-labs/tui" data-project-url="https://github.com/vercel-labs/tui" data-project-summary="一个用TypeScript写终端界面的库，同一份代码既能在Node.js上跑，也能编译成单个原生可执行文件。" data-project-stars="893" data-language="TypeScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/vercel-labs/tui" target="_blank" rel="noopener noreferrer">tui</a>
+        <span class="star-pill" aria-label="893 stars">★ 893</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>TypeScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 vercel-labs/tui" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个用TypeScript写终端界面的库，同一份代码既能在Node.js上跑，也能编译成单个原生可执行文件。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-vercel-labs-tui">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/vercel-labs/tui" target="_blank" rel="noopener noreferrer">tui</a><p>一个用TypeScript写终端界面的库，同一份代码既能在Node.js上跑，也能编译成单个原生可执行文件。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>核心是 runApp，传入一个根据状态绘制整屏的 view 函数，库负责处理按键、粘贴、鼠标、Unicode 宽度和屏幕差异刷新。命令行工具提供 build、run、check、doctor 等子命令。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>写一个带列表筛选和鼠标点击的终端工具，开发时用 npx tui run 直接跑，发布时编译成一个文件发给同事。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把终端界面开发和原生编译放在同一条工作流里，省掉了为不同平台打包的麻烦，对想尝试终端应用的人门槛不高。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>README 明确标注为实验项目，1.0 之前 API 会变，且需要 Node.js 24 以上和 clang 等原生工具链。</p></section>
+      <div class="detail-sheet-footer"><span>★ 893 · TypeScript</span><a href="https://github.com/vercel-labs/tui" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-3 project-section--count-2" aria-label="精选项目第 3 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 ShintoKosei/Opusetta" data-project-name="ShintoKosei/Opusetta" data-project-url="https://github.com/ShintoKosei/Opusetta" data-project-summary="一个面向安卓的模块，可以按应用伪装设备地区、时区和定位等信息，还带启动前断网保护，适合对地区信号敏感的应用场景。" data-project-stars="1,035" data-language="Kotlin">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a>
+        <span class="star-pill" aria-label="1,035 stars">★ 1,035</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Kotlin</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 ShintoKosei/Opusetta" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个面向安卓的模块，可以按应用伪装设备地区、时区和定位等信息，还带启动前断网保护，适合对地区信号敏感的应用场景。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-shintokosei-opusetta">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a><p>一个面向安卓的模块，可以按应用伪装设备地区、时区和定位等信息，还带启动前断网保护，适合对地区信号敏感的应用场景。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>基于 LSPosed 的 libxposed API 102 构建，提供八组独立开关，覆盖运营商、时区、语言、定位、机型、Wi-Fi 和网络链路等信号，支持按应用单独覆写。冷启动时会先核验环境，发现高风险泄露就拦截。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>某个应用因地区判断无法正常使用时，可以只对它开启时区和定位伪装，其他应用保持原样。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把地区伪装拆成细粒度开关，还加了启动前熔断和本机环境体检，比常见的整体伪装模块更克制，也更容易排查问题。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>需要已 root 并安装 LSPosed 或 Vector 框架，属于进阶用户工具，且伪装行为可能违反部分应用的服务条款。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,035 · Kotlin</span><a href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 Rover1218/PixelPerch" data-project-name="Rover1218/PixelPerch" data-project-url="https://github.com/Rover1218/PixelPerch" data-project-summary="一个给 Windows 11 用的顶部小胶囊和玻璃质感任务栏替代品，集成音乐、日历、剪贴板历史和文件架，安装包只有约 3 MB。" data-project-stars="1,397" data-language="Rust">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a>
+        <span class="star-pill" aria-label="1,397 stars">★ 1,397</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Rover1218/PixelPerch" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个给 Windows 11 用的顶部小胶囊和玻璃质感任务栏替代品，集成音乐、日历、剪贴板历史和文件架，安装包只有约 3 MB。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-rover1218-pixelperch">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a><p>一个给 Windows 11 用的顶部小胶囊和玻璃质感任务栏替代品，集成音乐、日历、剪贴板历史和文件架，安装包只有约 3 MB。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>用 Rust 编写，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置。也可以选择用它替换系统任务栏。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想快速找回刚复制过的内容，或者不切窗口就切歌，把鼠标移到屏幕顶部的小胶囊上就能操作。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>用很小的体积做出动态岛式的桌面交互，还坚持无账号无追踪，对喜欢折腾桌面外观的 Windows 用户来说是个轻量选择。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>仅支持 Windows 11，GitHub 版免费但微软商店版改为一次性收费，且更新频率约每周一次，属于个人维护的桌面工具。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,397 · Rust</span><a href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天最值得留意的不是某个单点工具，而是 AI 编程助手周边正在长出插件市场、实践手册和可视化地图这一整套配套。Passenger 则提醒我们，免费开源 IDE 也能把付费功能做进去。</p></div></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <div class="photos">
+            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+          </div>
+        </aside>
+      </div>
+
+      <details class="date-picker-details"><summary>按日期查找</summary>
+    <div class="date-filter-container">
+      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
+        <option value="">年</option><option value="2026">2026</option>
+      </select>
+      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
+        <option value="">月</option>
+      </select>
+      <select id="daySelect" class="date-select">
+        <option value="">日</option>
+      </select>
+      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
+    </div>
+    <div id="availableDatesData" style="display:none;">["2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17"]</div>
+  </details>
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div>
+      <nav class="reading-nav"><button id="previousProject">← 上一个</button><span id="readingPages"></span><button id="nextProject">下一个 →</button></nav></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
+      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
+      <div id="libraryPages"></div>
+      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+    </section>
+  </div>
+
+  <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
+  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+</body>
+</html>

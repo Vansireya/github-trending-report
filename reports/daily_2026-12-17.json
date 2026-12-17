@@ -1,0 +1,445 @@
+{
+  "title": "AI 编程助手开始长出插件、地图和 IDE",
+  "opening": "今天榜单最明显的变化是，围绕 AI 编程助手的配套工具正在成形：OpenAI 放出 Codex 插件示例集，Claude Code 的最佳实践仓库冲到 7 万星，还有人给 Claude Code 做了能看代码结构的地图。另外，一个用 Avalonia 写的开源 C# IDE 值得多看一眼，它把调试、性能分析和热重载都做进了免费工具里。",
+  "score": 72,
+  "projects": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": "10,304",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 1
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 17
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 855,
+        "starGrowthRate": 0.09,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 65,
+        "new": 10,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 65,
+      "selectionReasons": [
+        "Daily Trending 第 1 名",
+        "Weekly Trending 第 17 名",
+        "较上次记录增长 855 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: - `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules - `plugins/notion` for planning, research, meetings, and knowledge capture - `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging - `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance - `plugins/build-web-apps` for deployment, UI, payments, and database workflows - `plugins/expo` for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions - `plugins/netlify`, `plugins/remotion`, and `plugins/goo",
+      "summary": "OpenAI官方整理的Codex插件示例集，覆盖Figma、Notion、iOS和网页开发等场景。",
+      "problem": "仓库里每个插件是一个独立目录，带一份 plugin.json 清单，还可以附带技能、命令、钩子和资源文件。默认市场文件指向 plugins/ 目录，API key 登录用户另有单独的市场文件。",
+      "explanation": "仓库里每个插件是一个独立目录，带一份 plugin.json 清单，还可以附带技能、命令、钩子和资源文件。默认市场文件指向 plugins/ 目录，API key 登录用户另有单独的市场文件。",
+      "example": "想让 Codex 帮你把设计稿转成页面，可以照着 figma 插件的结构写一个自己的插件，再挂到本地市场里试用。",
+      "why": "官方把插件目录结构和市场机制直接摊开，等于给第三方插件生态定了个可参照的样板，比单看文档更直观。",
+      "caveat": "这是示例集合而非成品插件商店，README 只展示了目录约定和部分示例，实际可用性取决于你用的 Codex 版本。"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": "71,520",
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 71520,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 57,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 57,
+      "selectionReasons": [
+        "Daily Trending 第 4 名",
+        "近 30 天首次发现",
+        "较上次记录增长 71520 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) > [!TIP] > Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mcp.json` | | | **Plugins** | distributable packages | Marketplaces · Create Marketplaces · Mods | | **Settings** | `.claude/settings.json` | Permissions · Model Config · Output Styles · Sandboxing · Keybindings · Auto Mode Config | | **Status Line** | `.claude/settings.json` | | | **Memory** | `CLAUDE.md`, `.claude/rules/`, `~/.claude/rules/`, `~/.claude/projects/ /memory/` | Auto Memory · Auto Memory Deep-dive · Rules | | **Checkpointing** | automatic (file-edit tracking) | | | **Sessions** | `--resume`, `--continue`, `/resume",
+      "summary": "一份把ClaudeCode各种用法整理成表格的实践手册，从子代理、命令到记忆和检查点都有对应位置。",
+      "problem": "README 用表格列出子代理、命令、技能、工作流、钩子、MCP 服务器、插件、设置、状态栏、记忆和会话等概念，并标注各自对应的文件路径。",
+      "explanation": "README 用表格列出子代理、命令、技能、工作流、钩子、MCP 服务器、插件、设置、状态栏、记忆和会话等概念，并标注各自对应的文件路径。",
+      "example": "刚用 Claude Code 的人可以照着表格，先配好 .claude/commands 里的常用命令，再逐步加上钩子和记忆规则。",
+      "why": "它把散落在文档和社区里的配置方式收拢成一张对照表，正好回应了“从随手写代码到工程化使用代理”这个当下热点。",
+      "caveat": "本质是文档型仓库，内容随 Claude Code 版本变化，部分条目只给了位置和链接，需要自己点进去看细节。"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "stars": "1,939",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 7
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1939,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 51,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 51,
+      "selectionReasons": [
+        "Daily Trending 第 7 名",
+        "近 30 天首次发现",
+        "较上次记录增长 1939 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "Passenger **Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's new in 0.5.7 • What it does • Installing • Your coding agent • Building • Contributing Tools like these are usually found in paid IDEs or add-ons. In Passenger they are part of the IDE, free and open source under MIT, for work and personal projects alike, with no account, no license key and no telemetry: - **Step back debugging, on from the first session:** every program you debug records as it runs, so from any stop, an unhandled exception's included, you step back through the calls that led there with their values, and see which code ahead won't run. - **A de",
+      "summary": "一个免费开源的C#和.NET开发环境，自带调试器、性能分析和热重载，支持Windows、macOS和Linux。",
+      "problem": "基于 Avalonia 构建，编辑器由 Roslyn 驱动。调试时会记录程序运行过程，可以从任意停下的位置往回走，查看当时的变量值；还内置 CPU 和内存分析、XAML 预览以及数据库查询编辑。",
+      "explanation": "基于 Avalonia 构建，编辑器由 Roslyn 驱动。调试时会记录程序运行过程，可以从任意停下的位置往回走，查看当时的变量值；还内置 CPU 和内存分析、XAML 预览以及数据库查询编辑。",
+      "example": "调试一个偶发崩溃的服务时，不用反复加日志重跑，直接回到异常发生前的调用栈看每一步的值。",
+      "why": "把通常要付费 IDE 或插件才有的回退调试、性能分析打包进免费工具，还开放给编程助手调用，这个组合在 .NET 生态里不多见。",
+      "caveat": "目前是 0.5.x 版本，基于 .NET 11 和 C# 15，属于早期项目，稳定性和功能完整度还需要时间验证。"
+    },
+    {
+      "name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "stars": "888",
+      "language": "JavaScript",
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history",
+        "visualization"
+      ],
+      "createdAt": "2026-12-07T16:42:54Z",
+      "updatedAt": "2026-12-17T01:40:10Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 29
+        }
+      ],
+      "signals": {
+        "ageDays": 10,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 888,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": [
+          "可视化"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 15,
+        "new": 70,
+        "discovery": 65
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 70,
+      "selectionReasons": [
+        "创建约 10 天",
+        "近 30 天首次发现",
+        "较上次记录增长 888 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "Atlas **See a codebase as boxes you open in place, and see what changed.** Atlas is a Claude Code plugin. Run `/atlas` in a repo. Claude reads the code and groups it by what it *does*, then a builder adds the facts (real imports, database tables, outside services, git history). The result is a single interactive page: the app as one box, which opens into frontend / backend / database, then meaningful groups, then files. What you can do **Drill down.** Double-click a box to open it in place. Arrows attach to the deepest open box, and arrows leaving an open box merge at a gateway dot on its border, labelled with how they talk (HTTPS, SQL, actions). Hover for one line about any box. Drag boxes wherever you like; Atlas remembers where you put them. **See the database.** The datastore holds the real tables: columns, primary and foreign keys, and arrows from the code that uses each table. Reads Drizzle, JPA `@Entity`, SQL `CREATE TABLE` and Prisma. Rust code links to its tables through SeaORM `table_name` and SQL in strings. **See what changed.** A timeline of recent commits runs along the bottom. Pick a commit, or drag across several, and the boxes that changed light up with `+added −re",
+      "summary": "一个ClaudeCode插件，把代码库画成可以逐层点开的方框，还能按提交记录高亮改动。",
+      "problem": "在仓库里运行 /atlas 后，Claude 会按功能把代码分组，再补上真实的导入关系、数据库表和外部服务，生成一个可交互页面。双击方框就地展开，箭头标注通信方式，底部时间线可选中提交查看变化。",
+      "explanation": "在仓库里运行 /atlas 后，Claude 会按功能把代码分组，再补上真实的导入关系、数据库表和外部服务，生成一个可交互页面。双击方框就地展开，箭头标注通信方式，底部时间线可选中提交查看变化。",
+      "example": "接手一个没文档的老项目时，先打开这张图，从数据库表顺着箭头找到读写它的代码，再拖时间线看最近谁改了什么。",
+      "why": "它没有停留在静态架构图，而是把真实依赖和 git 历史叠进同一张可展开的图里，这种“边看结构边看变化”的思路挺实用。",
+      "caveat": "依赖 Claude Code 运行，生成结果的质量取决于模型对代码的理解，且项目刚创建约十天，属于早期实验。"
+    },
+    {
+      "name": "erick-hj010/vpngate-auto-sub",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "stars": "945",
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-09T15:29:28Z",
+      "updatedAt": "2026-12-17T04:13:49Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 24
+        }
+      ],
+      "signals": {
+        "ageDays": 8,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 945,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 67,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 67,
+      "selectionReasons": [
+        "创建约 8 天",
+        "近 30 天首次发现",
+        "较上次记录增长 945 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "vpngate-home：日韩家宽技能包 中文 | English · 版本 v0.6.0 把 VPN Gate 的公开志愿者节点，变成能长期用的日韩家庭宽带出口：JP+KR 双池自动筛选、实测存活、自动换班、自动保鲜，每国一个钉死入口。出口是日本/韩国居民家的宽带，不是机房 IP。覆盖日韩两国（俄泰小池备胎可选）；可选 URnetwork 兜底出口——池全灭或需日韩以外国家时明示降级（免费邮箱注册、免费档 30 GiB/天，慢、IP 不钉死，钉死活不走它）。本仓库是技能包——给智能体执行，人也能照着做；只含脚本与模板，不含任何节点数据和现成订阅。 获取 或者用 skills CLI 装成智能体技能（一条命令装进你用的那个智能体，Muse、Codex、Gemini CLI、OpenCode、Cursor、Antigravity 等 20 多种都认）： 有智能体：一句话 不挑品牌：Muse、Codex、Gemini CLI、OpenCode、Cursor、Antigravity……任何能跑命令、能读写文件的智能体都行。把本仓库链接发给它，说： > 照 SKILL.md 给我搭日韩家宽。 它会先盘点你手里有什么——有机场订阅走合并、有一台境外小机走网关（不想污染宿主机就走 Docker 网关）、人在海外直连、什么都没有就用免费 Cloudflare 账号做 Worker 前置——然后部署、挂好自动保鲜、把入口链接交给你。 没智能体：手动路径 照 `SKILL.md` 做，顺序是：第 0 步选形态 → 按形态的步骤执行。三个脚本： - `scripts/build_clash.py`：拉清单 → 验 IP 排位 → 生成带每国自动测速组的 Mihomo 订阅（默认 JP,KR 双池，订阅形态与合并形态用） - `scripts/harvest.py`：跑在境外小机上的收割器，每 30 分钟逐国实测全池、养池、换班、管每国钉死入口（网关与 Docker 网关形态用）。可选 `--risk-scoring`（默认关），开启后会把节点 IP 发给评分源，选钉优先低风险 - `scripts/deploy_worker.py`：把前置 Worker 推到你自己的 Cloudflare 免费账号并绑域名（Worker 前置形态用，不用服务器） 模板在 `templates/`：机场合并配置、网关配置、Worker 前置代码与 Worker 合并配置各一份，占位符都有注释。 五种形态 | 你有什么 | 形态 | 一句话 | | 已有机场订阅 | 一：机场合并 | 机场负责出境，家宽当最终出口 | | 一台境外 Linux 小机 | 二：网关 | 池子和换班全在机器上跑，手机只连一个普通入口 | | 人在海外 | 三：直连订阅 | 无干扰，订阅导入即用 | | 什么都没有 | ",
+      "summary": "一套把 VPN Gate 公开节点自动整理成订阅的脚本，能定时测速、按地区筛选并自动换班，适合想长期稳定使用免费节点的人。",
+      "problem": "仓库只含脚本和模板，不含节点数据。build_clash.py 拉取清单、验证 IP 并生成带自动测速组的订阅；harvest.py 跑在境外小机上定时实测全池、养池和换班；deploy_worker.py 可把前置服务推到 Cloudflare 免费账号。",
+      "explanation": "仓库只含脚本和模板，不含节点数据。build_clash.py 拉取清单、验证 IP 并生成带自动测速组的订阅；harvest.py 跑在境外小机上定时实测全池、养池和换班；deploy_worker.py 可把前置服务推到 Cloudflare 免费账号。",
+      "example": "手头有一台境外小机的人，可以按 SKILL.md 部署网关形态，让手机只连一个固定入口，后台自动换节点。",
+      "why": "它把“节点会失效”这个免费代理的老问题拆成测速、排位、换班几个可自动化的环节，还给了五种部署形态，思路比单纯列节点清单完整。",
+      "caveat": "属于技能包而非开箱即用产品，需要自己准备订阅、服务器或 Cloudflare 账号，且依赖公开志愿者节点，稳定性无法保证。"
+    },
+    {
+      "name": "vercel-labs/tui",
+      "url": "https://github.com/vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "stars": "893",
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-12-05T01:34:25Z",
+      "updatedAt": "2026-12-17T00:41:01Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 28
+        }
+      ],
+      "signals": {
+        "ageDays": 12,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 893,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 15,
+        "new": 61,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 61,
+      "selectionReasons": [
+        "创建约 12 天",
+        "近 30 天首次发现",
+        "较上次记录增长 893 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "tui Fast terminal apps in TypeScript, compiled to native. tui is a TypeScript library for terminal apps. `runApp` runs an app from a `view` function that draws the whole screen from your state, and tui handles keys, paste, the mouse, Unicode widths, and screen diffing. The same file runs on Node.js 24 or later and compiles to one native executable with scriptc. tui is experimental, and its API will change before 1.0. Installation tui is a library you import. It requires Node.js 24 or later. Install it with npm: Add `\"type\": \"module\"` to `package.json`, so `app.ts` runs as an ES module. Building a native executable needs clang and a linker. See the Quick Start for prerequisites. The `tui` command runs the repository's examples, scaffolds projects, and builds and runs your app: - `npx tui build [entry]` compiles an app to a native executable. - `npx tui run [entry] -- ` builds it and runs it. - `npx tui check [entry]` typechecks it and checks native compilation. - `npx tui doctor` checks the compiler, the native toolchain, and the project. The command does not change the library's exports. Try the examples without a project: Type to filter the list, choose an example with the arrow k",
+      "summary": "一个用TypeScript写终端界面的库，同一份代码既能在Node.js上跑，也能编译成单个原生可执行文件。",
+      "problem": "核心是 runApp，传入一个根据状态绘制整屏的 view 函数，库负责处理按键、粘贴、鼠标、Unicode 宽度和屏幕差异刷新。命令行工具提供 build、run、check、doctor 等子命令。",
+      "explanation": "核心是 runApp，传入一个根据状态绘制整屏的 view 函数，库负责处理按键、粘贴、鼠标、Unicode 宽度和屏幕差异刷新。命令行工具提供 build、run、check、doctor 等子命令。",
+      "example": "写一个带列表筛选和鼠标点击的终端工具，开发时用 npx tui run 直接跑，发布时编译成一个文件发给同事。",
+      "why": "把终端界面开发和原生编译放在同一条工作流里，省掉了为不同平台打包的麻烦，对想尝试终端应用的人门槛不高。",
+      "caveat": "README 明确标注为实验项目，1.0 之前 API 会变，且需要 Node.js 24 以上和 clang 等原生工具链。"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "stars": "1,035",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy"
+      ],
+      "createdAt": "2026-12-11T22:53:47Z",
+      "updatedAt": "2026-12-17T04:04:04Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 21
+        }
+      ],
+      "signals": {
+        "ageDays": 6,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 24,
+        "starGrowthRate": 0.024,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "security",
+      "scores": {
+        "hot": 8,
+        "new": 54,
+        "discovery": 41
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 41,
+      "selectionReasons": [
+        "较上次记录增长 24 Star",
+        "隐私与本地运行"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "Opusetta **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · English 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI 引擎（Miuix / Material 3 Expressive）。 > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块不足 4 MB、克制利落的体量。 界面预览 核心特性 - **8 组独立信号开关（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、时区、语言 / Configuration（时区与语言独立解耦，并内置 Google / Gemini 语言兼容豁免）、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。 - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。 - **无锁配置实时生效与双框架原生适配**：依托 `libxposed` API 102 服务通道，运行期配置基于无锁内存快照在目标进程内实时生效（零主线程 I/O 阻塞，仅修改 `Build.*` 静态机型字段需重启目标应用）；主页支持 **LSPosed** 与 **Vector** 双向秒级激活状态检测、框架名称自动识别与一键作用域管理。 - **本机 IP 与环境体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区，并内置**伴随域名路由规则一键导出（Clash · Mihomo / Sing-box / v2rayNG）**；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。 - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支",
+      "summary": "一个面向安卓的模块，可以按应用伪装设备地区、时区和定位等信息，还带启动前断网保护，适合对地区信号敏感的应用场景。",
+      "problem": "基于 LSPosed 的 libxposed API 102 构建，提供八组独立开关，覆盖运营商、时区、语言、定位、机型、Wi-Fi 和网络链路等信号，支持按应用单独覆写。冷启动时会先核验环境，发现高风险泄露就拦截。",
+      "explanation": "基于 LSPosed 的 libxposed API 102 构建，提供八组独立开关，覆盖运营商、时区、语言、定位、机型、Wi-Fi 和网络链路等信号，支持按应用单独覆写。冷启动时会先核验环境，发现高风险泄露就拦截。",
+      "example": "某个应用因地区判断无法正常使用时，可以只对它开启时区和定位伪装，其他应用保持原样。",
+      "why": "它把地区伪装拆成细粒度开关，还加了启动前熔断和本机环境体检，比常见的整体伪装模块更克制，也更容易排查问题。",
+      "caveat": "需要已 root 并安装 LSPosed 或 Vector 框架，属于进阶用户工具，且伪装行为可能违反部分应用的服务条款。"
+    },
+    {
+      "name": "Rover1218/PixelPerch",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "stars": "1,397",
+      "language": "Rust",
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source"
+      ],
+      "createdAt": "2026-12-07T09:36:26Z",
+      "updatedAt": "2026-12-17T04:10:26Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 11
+        }
+      ],
+      "signals": {
+        "ageDays": 10,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 88,
+        "starGrowthRate": 0.067,
+        "qualityScore": 21,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": 2,
+        "new": 44,
+        "discovery": 35
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 35,
+      "selectionReasons": [
+        "较上次记录增长 88 Star",
+        "创作工具"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "PixelPerch **A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.** ⬇ Download PixelPerch-Setup.exe > **PixelPerch 1.3.0 is the most stable version so far**, and the smallest in a > while: about 3 MB. If you have an older one, please update. > > **Free here on GitHub, forever.** The Microsoft Store version is changing to > a one-time price of **1.99 USD**. It is the same app with the same features > and the same updates. The price is for the convenience: Microsoft checks > and signs it, so Windows shows no warning, and the Store updates it for you. > > **Updates about once a week.** Open issues and pull requests are looked at > every 7 days, and if something needs fixing, a new version follows. The > latest release is > always the main, stable one. PixelPerch sits at the top of your screen as a small pill with the time. Point at it and it opens: music, search, clipboard history, notes, reminders, quick settings and more. If you like, it also replaces the taskbar with a glass dock. - **Light.** The download is about 3 MB. It usually takes 15 to 40 MB of memory and next to no processor time. - **Private.** No account and no tracking. What it keeps stays ",
+      "summary": "一个给 Windows 11 用的顶部小胶囊和玻璃质感任务栏替代品，集成音乐、日历、剪贴板历史和文件架，安装包只有约 3 MB。",
+      "problem": "用 Rust 编写，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置。也可以选择用它替换系统任务栏。",
+      "explanation": "用 Rust 编写，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置。也可以选择用它替换系统任务栏。",
+      "example": "想快速找回刚复制过的内容，或者不切窗口就切歌，把鼠标移到屏幕顶部的小胶囊上就能操作。",
+      "why": "用很小的体积做出动态岛式的桌面交互，还坚持无账号无追踪，对喜欢折腾桌面外观的 Windows 用户来说是个轻量选择。",
+      "caveat": "仅支持 Windows 11，GitHub 版免费但微软商店版改为一次性收费，且更新频率约每周一次，属于个人维护的桌面工具。"
+    }
+  ],
+  "closing": "今天最值得留意的不是某个单点工具，而是 AI 编程助手周边正在长出插件市场、实践手册和可视化地图这一整套配套。Passenger 则提醒我们，免费开源 IDE 也能把付费功能做进去。"
+}
