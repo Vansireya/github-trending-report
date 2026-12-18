@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
+    } catch (error) {
+      document.documentElement.dataset.theme = 'cream';
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
+  <title>GitHub 简报 - 2026年12月18日星期五</title>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=bfcdcb80">
+</head>
+<body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-18">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-18">2026年12月18日星期五</time><span class="daily-thread">AI 编程助手从提示词走向可复用技能与插件</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>72</strong><small>/100</small></div>
+          <div class="theme-picker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
+            <div class="theme-menu" id="themeMenu" role="menu" hidden>
+              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--row-1 project-section--count-3" aria-label="精选项目第 1 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 shanraisshan/claude-code-best-practice" data-project-name="shanraisshan/claude-code-best-practice" data-project-url="https://github.com/shanraisshan/claude-code-best-practice" data-project-summary="把 Claude Code 的代理、命令、技能、钩子和记忆等配置整理成一份实践手册，适合想从随手提问升级到系统化使用的人。" data-project-stars="72,670" data-language="HTML">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">claude-code-best-practice</a>
+        <span class="star-pill" aria-label="72,670 stars">★ 72,670</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>HTML</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 shanraisshan/claude-code-best-practice" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">把 Claude Code 的代理、命令、技能、钩子和记忆等配置整理成一份实践手册，适合想从随手提问升级到系统化使用的人。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-shanraisshan-claude-code-best-practice">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">claude-code-best-practice</a><p>把 Claude Code 的代理、命令、技能、钩子和记忆等配置整理成一份实践手册，适合想从随手提问升级到系统化使用的人。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它是一份 HTML 文档，按功能分门别类列出 Claude Code 的各类配置文件位置和用法，包括子代理、命令、技能、工作流、钩子、插件、权限设置和自动记忆。README 还附了使用指南和外部讨论链接，更像一本查阅手册而非可运行代码。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>团队想统一 Claude Code 的用法，可以直接照着里面的目录结构，在项目里建好 .claude/agents 和 .claude/commands，让每个人拿到同一套代理和命令。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把散落在官方文档和社区讨论里的配置方式收拢到一处，正好对应“从凭感觉写代码到工程化使用代理”这个正在发生的转变。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>本质是文档仓库，内容会随 Claude Code 版本变化而过时，需要自己核对官方最新说明；也没有配套的自动化校验。</p></section>
+      <div class="detail-sheet-footer"><span>★ 72,670 · HTML</span><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 openai/plugins" data-project-name="openai/plugins" data-project-url="https://github.com/openai/plugins" data-project-summary="OpenAI官方放出的Codex插件示例合集，覆盖Figma、Notion、iOS和网页开发等场景。" data-project-stars="11,394" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">plugins</a>
+        <span class="star-pill" aria-label="11,394 stars">★ 11,394</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 openai/plugins" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">OpenAI官方放出的Codex插件示例合集，覆盖Figma、Notion、iOS和网页开发等场景。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-openai-plugins">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">plugins</a><p>OpenAI官方放出的Codex插件示例合集，覆盖Figma、Notion、iOS和网页开发等场景。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>每个插件放在 plugins/ 目录下，用 plugin.json 声明清单，再按需附带 skills、agents、commands、hooks 等文件。仓库还给出默认市场文件的位置，以及 API key 登录用户使用的另一份市场配置。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想让 Codex 帮忙做设计稿转代码，可以照着 plugins/figma 的目录结构写一个自己的插件，把设计系统规则和命令挂进去。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>官方直接给出插件目录规范和市场文件约定，等于把“怎么给编程助手扩展能力”这件事标准化了，比零散教程更有参考价值。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>目前是示例集合而非成熟插件市场，README 只列出部分插件简介，具体可用性需要逐个翻目录确认。</p></section>
+      <div class="detail-sheet-footer"><span>★ 11,394 · JavaScript</span><a href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 google-gemini/gemini-skills" data-project-name="google-gemini/gemini-skills" data-project-url="https://github.com/google-gemini/gemini-skills" data-project-summary="Google 官方整理的 Gemini 技能库，给编程助手补上模型自己不知道的接口用法和最新实践，减少写错代码的概率。" data-project-stars="6,079" data-language="Python">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer">gemini-skills</a>
+        <span class="star-pill" aria-label="6,079 stars">★ 6,079</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 google-gemini/gemini-skills" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">Google 官方整理的 Gemini 技能库，给编程助手补上模型自己不知道的接口用法和最新实践，减少写错代码的概率。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-google-gemini-gemini-skills">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer">gemini-skills</a><p>Google 官方整理的 Gemini 技能库，给编程助手补上模型自己不知道的接口用法和最新实践，减少写错代码的概率。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>仓库把 Gemini API 和 SDK 的使用知识写成轻量技能文件，供代理在生成代码时参考。README 称加入技能后，代理生成符合最佳实践的 API 代码比例在 Gemini 3 Flash 上达到 87%，在 Gemini 3.1 Pro 上达到 96%。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>开发者让助手写一段调用 Gemini 接口的代码，助手会先读技能文件里的最新写法，而不是凭训练时的旧记忆瞎猜参数。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“模型知识有截止日期”这个老问题，用可维护的技能文件来补，是官方亲自下场做上下文补丁的一个样本。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>技能内容绑定 Gemini 自家接口，换模型或接口改版就要跟着更新；效果数据来自官方自评，缺少第三方复现。</p></section>
+      <div class="detail-sheet-footer"><span>★ 6,079 · Python</span><a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-2 project-section--count-3" aria-label="精选项目第 2 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 azakhary/humanoit" data-project-name="azakhary/humanoit" data-project-url="https://github.com/azakhary/humanoit" data-project-summary="在浏览器里就能捏脸、梳头发、画纸样做衣服并让布料自然垂落的开源 3D 角色编辑器，不用在多个软件间来回倒文件。" data-project-stars="1,698" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/azakhary/humanoit" target="_blank" rel="noopener noreferrer">humanoit</a>
+        <span class="star-pill" aria-label="1,698 stars">★ 1,698</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 azakhary/humanoit" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">在浏览器里就能捏脸、梳头发、画纸样做衣服并让布料自然垂落的开源 3D 角色编辑器，不用在多个软件间来回倒文件。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-azakhary-humanoit">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/azakhary/humanoit" target="_blank" rel="noopener noreferrer">humanoit</a><p>在浏览器里就能捏脸、梳头发、画纸样做衣服并让布料自然垂落的开源 3D 角色编辑器，不用在多个软件间来回倒文件。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把角色身体与面部调节、逐缕毛发梳理、二维纸样裁剪缝合和布料模拟放进同一个编辑器，改完体型可以直接看衣服是否合身。编辑器跑在桌面版 Chrome 或 Edge 里，但需要额外安装 Humanoit Companion 来准备角色文件并运行布料模拟等可选工具。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>独立游戏开发者想给角色换一套衣服，可以画好纸样、缝合后看布料怎么垂，再调整角色体型确认合身，全程不离开浏览器。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把 MetaHuman Creator、Ornatrix、Marvelous Designer 这类工具的核心流程合到一个开源项目里，思路少见，而且刚创建三天就有近 1700 星。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>必须搭配 Companion 程序，且只支持桌面版 Chrome 和 Edge，本地运行需要 Node.js 22.12 以上；项目很新，功能完整度待验证。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,698 · JavaScript</span><a href="https://github.com/azakhary/humanoit" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 lovisdotio/cloud-lab" data-project-name="lovisdotio/cloud-lab" data-project-url="https://github.com/lovisdotio/cloud-lab" data-project-summary="一个能在网页里实时渲染体积云的小引擎，可以飞进云层、移动光源、切开云体看内部，还能直接嵌进静态网站当天空。" data-project-stars="867" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer">cloud-lab</a>
+        <span class="star-pill" aria-label="867 stars">★ 867</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 lovisdotio/cloud-lab" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个能在网页里实时渲染体积云的小引擎，可以飞进云层、移动光源、切开云体看内部，还能直接嵌进静态网站当天空。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-lovisdotio-cloud-lab">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer">cloud-lab</a><p>一个能在网页里实时渲染体积云的小引擎，可以飞进云层、移动光源、切开云体看内部，还能直接嵌进静态网站当天空。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用 WebGL 2 做体积云渲染，提供八种云形态和七套光照方案，云的形状与光照相互独立，换光源不会丢掉种子、相机或风的相位。渲染器没有构建步骤和运行时依赖，把时间传给 draw 就能让云动起来。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>做网页背景或小游戏天空时，把引擎拷进静态站点，调一下风速和光照，就能得到会飘动的日落云层，不用自己写着色器。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把体积云这种通常很重的效果做成无依赖、可直接拷贝的渲染器，还附带切面和飞行示例，对做网页视觉的人来说省事不少。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是渲染引擎和演示而非成品应用，需要自己管相机和时间；README 也提到资源归属和限制，接入前得读渲染器参考。</p></section>
+      <div class="detail-sheet-footer"><span>★ 867 · JavaScript</span><a href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 ShintoKosei/Opusetta" data-project-name="ShintoKosei/Opusetta" data-project-url="https://github.com/ShintoKosei/Opusetta" data-project-summary="面向安卓的伪装模块，可以按应用分别改写地区、时区、语言、定位和机型等信息，让对地区敏感的客户端看到另一套环境。" data-project-stars="1,057" data-language="Kotlin">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a>
+        <span class="star-pill" aria-label="1,057 stars">★ 1,057</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Kotlin</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 ShintoKosei/Opusetta" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">面向安卓的伪装模块，可以按应用分别改写地区、时区、语言、定位和机型等信息，让对地区敏感的客户端看到另一套环境。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-shintokosei-opusetta">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a><p>面向安卓的伪装模块，可以按应用分别改写地区、时区、语言、定位和机型等信息，让对地区敏感的客户端看到另一套环境。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它基于 LSPosed 框架运行，提供八组独立信号开关，覆盖运营商、时区、语言、定位、机型、设备标识和网络链路等，并支持按应用单独覆写。还带冷启动断网守卫，检测到高风险环境泄露时自动拦截，另有本机 IP 体检和地图选点。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>某个应用在特定地区不可用或功能受限，用户可以用它把时区、语言和定位改成目标地区，同时隐藏代理痕迹。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把地区伪装拆成细粒度开关并加上启动前熔断，比一键改全局的做法更克制，也更能应对客户端对环境的综合检查。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>需要已解锁并安装 LSPosed 等框架的设备，普通手机用不了；修改机型等静态字段要重启目标应用，且这类模块存在被检测和封号的风险。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,057 · Kotlin</span><a href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-3 project-section--count-2" aria-label="精选项目第 3 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 papapitufo/atlas" data-project-name="papapitufo/atlas" data-project-url="https://github.com/papapitufo/atlas" data-project-summary="一个 Claude Code 插件，把代码库画成可以逐层打开的盒子，还能按提交记录高亮哪些部分发生了变化。" data-project-stars="908" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">atlas</a>
+        <span class="star-pill" aria-label="908 stars">★ 908</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 papapitufo/atlas" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个 Claude Code 插件，把代码库画成可以逐层打开的盒子，还能按提交记录高亮哪些部分发生了变化。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-papapitufo-atlas">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">atlas</a><p>一个 Claude Code 插件，把代码库画成可以逐层打开的盒子，还能按提交记录高亮哪些部分发生了变化。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>在仓库里运行 /atlas 后，Claude 先按功能给代码分组，再由构建器补上真实导入关系、数据库表、外部服务和 git 历史，生成一个可交互页面。双击盒子就地展开，箭头标注调用方式，底部时间轴选中提交后变化的盒子会亮起。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>接手一个陌生项目时，先打开 Atlas 看整体结构，再拖时间轴看最近几次提交动了哪些模块，比逐个翻文件快得多。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把代码结构图和变更历史放进同一个视图，正好补上“看懂一个陌生仓库”这个高频但缺少好工具的环节。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>依赖 Claude Code 运行，生成结果的质量取决于模型对代码的理解；数据库表识别只覆盖 Drizzle、JPA、SQL、Prisma 等几种写法。</p></section>
+      <div class="detail-sheet-footer"><span>★ 908 · JavaScript</span><a href="https://github.com/papapitufo/atlas" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 Rover1218/PixelPerch" data-project-name="Rover1218/PixelPerch" data-project-url="https://github.com/Rover1218/PixelPerch" data-project-summary="给 Windows 11 加一个顶部灵动岛和玻璃质感任务栏的桌面小工具，集成音乐、剪贴板、日历和文件架，安装包只有 3 MB 左右。" data-project-stars="1,510" data-language="Rust">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a>
+        <span class="star-pill" aria-label="1,510 stars">★ 1,510</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+        <span class="appearance-tag" hidden></span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 Rover1218/PixelPerch" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">给 Windows 11 加一个顶部灵动岛和玻璃质感任务栏的桌面小工具，集成音乐、剪贴板、日历和文件架，安装包只有 3 MB 左右。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-rover1218-pixelperch">
+      <div class="detail-sheet-heading">
+        <div><a class="detail-project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a><p>给 Windows 11 加一个顶部灵动岛和玻璃质感任务栏的桌面小工具，集成音乐、剪贴板、日历和文件架，安装包只有 3 MB 左右。</p></div>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用 Rust 写成，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置，也可以选择用它替换系统任务栏。README 称通常占用 15 到 40 MB 内存，不要求账号也不做追踪。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想快速找回刚复制的一段文字或临时放几个文件，可以直接从顶部小岛里拿，不用切到别的窗口。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把手机上的灵动岛交互搬到 Windows 桌面，还顺手做了任务栏替代，体积和内存占用都压得很低，属于少见的轻量桌面改造。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>仅支持 Windows 11；GitHub 版免费但微软商店版改为一次性收费 1.99 美元，更新频率约每周一次，问题响应按 7 天周期处理。</p></section>
+      <div class="detail-sheet-footer"><span>★ 1,510 · Rust</span><a href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
+    </div>
+  </template>
+</article></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天最值得留意的不是某个单点工具，而是 AI 编程助手开始有官方和社区共同维护的技能与插件规范；3D 和桌面美化两个新项目则提醒，开源创作工具仍有空间。</p></div></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <div class="photos">
+            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+          </div>
+        </aside>
+      </div>
+
+      <details class="date-picker-details"><summary>按日期查找</summary>
+    <div class="date-filter-container">
+      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
+        <option value="">年</option><option value="2026">2026</option>
+      </select>
+      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
+        <option value="">月</option>
+      </select>
+      <select id="daySelect" class="date-select">
+        <option value="">日</option>
+      </select>
+      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
+    </div>
+    <div id="availableDatesData" style="display:none;">["2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18"]</div>
+  </details>
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div>
+      <nav class="reading-nav"><button id="previousProject">← 上一个</button><span id="readingPages"></span><button id="nextProject">下一个 →</button></nav></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
+      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
+      <div id="libraryPages"></div>
+      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+    </section>
+  </div>
+
+  <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
+  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+</body>
+</html>

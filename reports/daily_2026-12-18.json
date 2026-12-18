@@ -1,0 +1,445 @@
+{
+  "title": "AI 编程助手从提示词走向可复用技能与插件",
+  "opening": "今天榜单最明显的变化是，围绕 AI 编程助手的“技能包”和插件生态开始成形：Claude Code 最佳实践、OpenAI 的 Codex 插件示例、Gemini 官方技能库同时上榜。另一个值得看的是 Humanoit，一个在浏览器里完成角色雕刻、毛发和服装设计的开源 3D 编辑器，三天就攒到近 1700 星。",
+  "score": 72,
+  "projects": [
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": "72,670",
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 3
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 10
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 1150,
+        "starGrowthRate": 0.016,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 70,
+        "new": 7,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 70,
+      "selectionReasons": [
+        "Daily Trending 第 3 名",
+        "Weekly Trending 第 10 名",
+        "较上次记录增长 1150 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) > [!TIP] > Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mcp.json` | | | **Plugins** | distributable packages | Marketplaces · Create Marketplaces · Mods | | **Settings** | `.claude/settings.json` | Permissions · Model Config · Output Styles · Sandboxing · Keybindings · Auto Mode Config | | **Status Line** | `.claude/settings.json` | | | **Memory** | `CLAUDE.md`, `.claude/rules/`, `~/.claude/rules/`, `~/.claude/projects/ /memory/` | Auto Memory · Auto Memory Deep-dive · Rules | | **Checkpointing** | automatic (file-edit tracking) | | | **Sessions** | `--resume`, `--continue`, `/resume",
+      "summary": "把 Claude Code 的代理、命令、技能、钩子和记忆等配置整理成一份实践手册，适合想从随手提问升级到系统化使用的人。",
+      "problem": "它是一份 HTML 文档，按功能分门别类列出 Claude Code 的各类配置文件位置和用法，包括子代理、命令、技能、工作流、钩子、插件、权限设置和自动记忆。README 还附了使用指南和外部讨论链接，更像一本查阅手册而非可运行代码。",
+      "explanation": "它是一份 HTML 文档，按功能分门别类列出 Claude Code 的各类配置文件位置和用法，包括子代理、命令、技能、工作流、钩子、插件、权限设置和自动记忆。README 还附了使用指南和外部讨论链接，更像一本查阅手册而非可运行代码。",
+      "example": "团队想统一 Claude Code 的用法，可以直接照着里面的目录结构，在项目里建好 .claude/agents 和 .claude/commands，让每个人拿到同一套代理和命令。",
+      "why": "它把散落在官方文档和社区讨论里的配置方式收拢到一处，正好对应“从凭感觉写代码到工程化使用代理”这个正在发生的转变。",
+      "caveat": "本质是文档仓库，内容会随 Claude Code 版本变化而过时，需要自己核对官方最新说明；也没有配套的自动化校验。"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": "11,394",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 1
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 7
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 1090,
+        "starGrowthRate": 0.106,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 68,
+        "new": 5,
+        "discovery": 0
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 68,
+      "selectionReasons": [
+        "Daily Trending 第 1 名",
+        "Weekly Trending 第 7 名",
+        "较上次记录增长 1090 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: - `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules - `plugins/notion` for planning, research, meetings, and knowledge capture - `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging - `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance - `plugins/build-web-apps` for deployment, UI, payments, and database workflows - `plugins/expo` for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions - `plugins/netlify`, `plugins/remotion`, and `plugins/goo",
+      "summary": "OpenAI官方放出的Codex插件示例合集，覆盖Figma、Notion、iOS和网页开发等场景。",
+      "problem": "每个插件放在 plugins/ 目录下，用 plugin.json 声明清单，再按需附带 skills、agents、commands、hooks 等文件。仓库还给出默认市场文件的位置，以及 API key 登录用户使用的另一份市场配置。",
+      "explanation": "每个插件放在 plugins/ 目录下，用 plugin.json 声明清单，再按需附带 skills、agents、commands、hooks 等文件。仓库还给出默认市场文件的位置，以及 API key 登录用户使用的另一份市场配置。",
+      "example": "想让 Codex 帮忙做设计稿转代码，可以照着 plugins/figma 的目录结构写一个自己的插件，把设计系统规则和命令挂进去。",
+      "why": "官方直接给出插件目录规范和市场文件约定，等于把“怎么给编程助手扩展能力”这件事标准化了，比零散教程更有参考价值。",
+      "caveat": "目前是示例集合而非成熟插件市场，README 只列出部分插件简介，具体可用性需要逐个翻目录确认。"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": "6,079",
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 6079,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 56,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 56,
+      "selectionReasons": [
+        "Daily Trending 第 4 名",
+        "近 30 天首次发现",
+        "较上次记录增长 6079 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API. Performance Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent skills. Skills in this repo > [!IMPORTANT] > The `vertex-ai-api-dev` skill has moved to > skills/cloud/gemini-api. | Skill | Description | | `gemini-api-dev` | Skill for building apps with the Gemini API (Interactions API and Deci",
+      "summary": "Google 官方整理的 Gemini 技能库，给编程助手补上模型自己不知道的接口用法和最新实践，减少写错代码的概率。",
+      "problem": "仓库把 Gemini API 和 SDK 的使用知识写成轻量技能文件，供代理在生成代码时参考。README 称加入技能后，代理生成符合最佳实践的 API 代码比例在 Gemini 3 Flash 上达到 87%，在 Gemini 3.1 Pro 上达到 96%。",
+      "explanation": "仓库把 Gemini API 和 SDK 的使用知识写成轻量技能文件，供代理在生成代码时参考。README 称加入技能后，代理生成符合最佳实践的 API 代码比例在 Gemini 3 Flash 上达到 87%，在 Gemini 3.1 Pro 上达到 96%。",
+      "example": "开发者让助手写一段调用 Gemini 接口的代码，助手会先读技能文件里的最新写法，而不是凭训练时的旧记忆瞎猜参数。",
+      "why": "它把“模型知识有截止日期”这个老问题，用可维护的技能文件来补，是官方亲自下场做上下文补丁的一个样本。",
+      "caveat": "技能内容绑定 Gemini 自家接口，换模型或接口改版就要跟着更新；效果数据来自官方自评，缺少第三方复现。"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "stars": "1,698",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-15T16:09:30Z",
+      "updatedAt": "2026-12-18T03:33:12Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 5
+        }
+      ],
+      "signals": {
+        "ageDays": 3,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1698,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": 16,
+        "new": 75,
+        "discovery": 59
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 75,
+      "selectionReasons": [
+        "创建约 3 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1698 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "Humanoit Shape, dress and animate 3D characters in your browser. [ ][demo] **[▶ Watch the full demo (1:16)][demo]** · Open the editor Run locally · First character · Editor guide · Export · Contribute [demo]: https://video.twimg.com/amplify_video/2133211746189922305/vid/avc1/1920x1080/_6E1hlqokYXMovEn.mp4 Three creative workflows. One browser tab. Think of the body and face controls in **MetaHuman Creator**, the strand grooming tools in **Ornatrix** and the pattern-based clothing design in **Marvelous Designer**. Humanoit brings these workflows together in one open-source 3D editor. Sculpt a smile. Comb and trim individual locks of hair. Draw a 2D pattern, sew the panels together and simulate how the fabric drapes. Then change the character’s proportions and check the fit again without moving files between apps. **One character. One project. One editor.** The editor runs in desktop Chrome or Edge. **Humanoit Companion is required**, even for the first character. It prepares the character files on your computer and runs optional tools such as cloth simulation. You choose where to save your projects. Run locally Use **Node.js 22.12 or newer**. From the repository root, run Open local",
+      "summary": "在浏览器里就能捏脸、梳头发、画纸样做衣服并让布料自然垂落的开源 3D 角色编辑器，不用在多个软件间来回倒文件。",
+      "problem": "它把角色身体与面部调节、逐缕毛发梳理、二维纸样裁剪缝合和布料模拟放进同一个编辑器，改完体型可以直接看衣服是否合身。编辑器跑在桌面版 Chrome 或 Edge 里，但需要额外安装 Humanoit Companion 来准备角色文件并运行布料模拟等可选工具。",
+      "explanation": "它把角色身体与面部调节、逐缕毛发梳理、二维纸样裁剪缝合和布料模拟放进同一个编辑器，改完体型可以直接看衣服是否合身。编辑器跑在桌面版 Chrome 或 Edge 里，但需要额外安装 Humanoit Companion 来准备角色文件并运行布料模拟等可选工具。",
+      "example": "独立游戏开发者想给角色换一套衣服，可以画好纸样、缝合后看布料怎么垂，再调整角色体型确认合身，全程不离开浏览器。",
+      "why": "把 MetaHuman Creator、Ornatrix、Marvelous Designer 这类工具的核心流程合到一个开源项目里，思路少见，而且刚创建三天就有近 1700 星。",
+      "caveat": "必须搭配 Companion 程序，且只支持桌面版 Chrome 和 Edge，本地运行需要 Node.js 22.12 以上；项目很新，功能完整度待验证。"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "stars": "867",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-12T17:49:42Z",
+      "updatedAt": "2026-12-18T00:52:34Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 30
+        }
+      ],
+      "signals": {
+        "ageDays": 6,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 867,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 15,
+        "new": 70,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 70,
+      "selectionReasons": [
+        "创建约 6 天",
+        "近 30 天首次发现",
+        "较上次记录增长 867 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "Cloud Lab A real-time volumetric cloud renderer for WebGL 2. Fly through a seeded formation, move the light across its rim, or take a section through the density field. Open Cloud Lab · Fly through the sunset · Watch the film **Eight cloud families × seven lighting rigs.** The form is independent of the light. Change from a silver backlight to moonlight without losing the seed, camera or phase of the wind. **Clouds move even with a fixed camera.** Pass time in seconds to `renderer.draw` and tune `wind`, `shear`, `lift` and `swirl` to shape the motion. Use the renderer Copy engine into a static site. Serve the directory over HTTP and keep the GLSL and noise volume next to the JavaScript modules. No build step or runtime package dependencies. The renderer owns the canvas context. You own time and the camera. Call `renderer.dispose()` when finished. To use it as a sky in another renderer, pass a separate canvas as a texture. The output includes tone mapping. Explore * Renderer reference covers units, parameters, integration, resource ownership and limitations. * Flight example shows one way to put the camera inside the cloud. From the repository root run `python3 -m http.server 8765 -",
+      "summary": "一个能在网页里实时渲染体积云的小引擎，可以飞进云层、移动光源、切开云体看内部，还能直接嵌进静态网站当天空。",
+      "problem": "它用 WebGL 2 做体积云渲染，提供八种云形态和七套光照方案，云的形状与光照相互独立，换光源不会丢掉种子、相机或风的相位。渲染器没有构建步骤和运行时依赖，把时间传给 draw 就能让云动起来。",
+      "explanation": "它用 WebGL 2 做体积云渲染，提供八种云形态和七套光照方案，云的形状与光照相互独立，换光源不会丢掉种子、相机或风的相位。渲染器没有构建步骤和运行时依赖，把时间传给 draw 就能让云动起来。",
+      "example": "做网页背景或小游戏天空时，把引擎拷进静态站点，调一下风速和光照，就能得到会飘动的日落云层，不用自己写着色器。",
+      "why": "把体积云这种通常很重的效果做成无依赖、可直接拷贝的渲染器，还附带切面和飞行示例，对做网页视觉的人来说省事不少。",
+      "caveat": "是渲染引擎和演示而非成品应用，需要自己管相机和时间；README 也提到资源归属和限制，接入前得读渲染器参考。"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "stars": "1,057",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy"
+      ],
+      "createdAt": "2026-12-11T22:53:47Z",
+      "updatedAt": "2026-12-18T03:23:02Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 20
+        }
+      ],
+      "signals": {
+        "ageDays": 7,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 22,
+        "starGrowthRate": 0.021,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "security",
+      "scores": {
+        "hot": 1,
+        "new": 47,
+        "discovery": 35
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 47,
+      "selectionReasons": [
+        "创建约 7 天",
+        "较上次记录增长 22 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "Opusetta **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · English 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI 引擎（Miuix / Material 3 Expressive）。 > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块不足 4 MB、克制利落的体量。 界面预览 核心特性 - **8 组独立信号开关（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、时区、语言 / Configuration（时区与语言独立解耦，并内置 Google / Gemini 语言兼容豁免）、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。 - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。 - **无锁配置实时生效与双框架原生适配**：依托 `libxposed` API 102 服务通道，运行期配置基于无锁内存快照在目标进程内实时生效（零主线程 I/O 阻塞，仅修改 `Build.*` 静态机型字段需重启目标应用）；主页支持 **LSPosed** 与 **Vector** 双向秒级激活状态检测、框架名称自动识别与一键作用域管理。 - **本机 IP 与环境体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区，并内置**伴随域名路由规则一键导出（Clash · Mihomo / Sing-box / v2rayNG）**；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。 - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支",
+      "summary": "面向安卓的伪装模块，可以按应用分别改写地区、时区、语言、定位和机型等信息，让对地区敏感的客户端看到另一套环境。",
+      "problem": "它基于 LSPosed 框架运行，提供八组独立信号开关，覆盖运营商、时区、语言、定位、机型、设备标识和网络链路等，并支持按应用单独覆写。还带冷启动断网守卫，检测到高风险环境泄露时自动拦截，另有本机 IP 体检和地图选点。",
+      "explanation": "它基于 LSPosed 框架运行，提供八组独立信号开关，覆盖运营商、时区、语言、定位、机型、设备标识和网络链路等，并支持按应用单独覆写。还带冷启动断网守卫，检测到高风险环境泄露时自动拦截，另有本机 IP 体检和地图选点。",
+      "example": "某个应用在特定地区不可用或功能受限，用户可以用它把时区、语言和定位改成目标地区，同时隐藏代理痕迹。",
+      "why": "它把地区伪装拆成细粒度开关并加上启动前熔断，比一键改全局的做法更克制，也更能应对客户端对环境的综合检查。",
+      "caveat": "需要已解锁并安装 LSPosed 等框架的设备，普通手机用不了；修改机型等静态字段要重启目标应用，且这类模块存在被检测和封号的风险。"
+    },
+    {
+      "name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "stars": "908",
+      "language": "JavaScript",
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history",
+        "visualization"
+      ],
+      "createdAt": "2026-12-07T16:42:54Z",
+      "updatedAt": "2026-12-18T03:06:15Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 24
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 20,
+        "starGrowthRate": 0.023,
+        "qualityScore": 21,
+        "creative": [
+          "可视化"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 8,
+        "new": 46,
+        "discovery": 41
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 41,
+      "selectionReasons": [
+        "较上次记录增长 20 Star",
+        "可视化"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "Atlas **See a codebase as boxes you open in place, and see what changed.** Atlas is a Claude Code plugin. Run `/atlas` in a repo. Claude reads the code and groups it by what it *does*, then a builder adds the facts (real imports, database tables, outside services, git history). The result is a single interactive page: the app as one box, which opens into frontend / backend / database, then meaningful groups, then files. What you can do **Drill down.** Double-click a box to open it in place. Arrows attach to the deepest open box, and arrows leaving an open box merge at a gateway dot on its border, labelled with how they talk (HTTPS, SQL, actions). Hover for one line about any box. Drag boxes wherever you like; Atlas remembers where you put them. **See the database.** The datastore holds the real tables: columns, primary and foreign keys, and arrows from the code that uses each table. Reads Drizzle, JPA `@Entity`, SQL `CREATE TABLE` and Prisma. Rust code links to its tables through SeaORM `table_name` and SQL in strings. **See what changed.** A timeline of recent commits runs along the bottom. Pick a commit, or drag across several, and the boxes that changed light up with `+added −re",
+      "summary": "一个 Claude Code 插件，把代码库画成可以逐层打开的盒子，还能按提交记录高亮哪些部分发生了变化。",
+      "problem": "在仓库里运行 /atlas 后，Claude 先按功能给代码分组，再由构建器补上真实导入关系、数据库表、外部服务和 git 历史，生成一个可交互页面。双击盒子就地展开，箭头标注调用方式，底部时间轴选中提交后变化的盒子会亮起。",
+      "explanation": "在仓库里运行 /atlas 后，Claude 先按功能给代码分组，再由构建器补上真实导入关系、数据库表、外部服务和 git 历史，生成一个可交互页面。双击盒子就地展开，箭头标注调用方式，底部时间轴选中提交后变化的盒子会亮起。",
+      "example": "接手一个陌生项目时，先打开 Atlas 看整体结构，再拖时间轴看最近几次提交动了哪些模块，比逐个翻文件快得多。",
+      "why": "它把代码结构图和变更历史放进同一个视图，正好补上“看懂一个陌生仓库”这个高频但缺少好工具的环节。",
+      "caveat": "依赖 Claude Code 运行，生成结果的质量取决于模型对代码的理解；数据库表识别只覆盖 Drizzle、JPA、SQL、Prisma 等几种写法。"
+    },
+    {
+      "name": "Rover1218/PixelPerch",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "stars": "1,510",
+      "language": "Rust",
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source"
+      ],
+      "createdAt": "2026-12-07T09:36:26Z",
+      "updatedAt": "2026-12-18T03:23:54Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 8
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 3,
+        "starGrowth": 113,
+        "starGrowthRate": 0.081,
+        "qualityScore": 21,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": -5,
+        "new": 38,
+        "discovery": 29
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 29,
+      "selectionReasons": [
+        "较上次记录增长 113 Star",
+        "创作工具"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "PixelPerch **A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.** ⬇ Download PixelPerch-Setup.exe > **PixelPerch 1.3.0 is the most stable version so far**, and the smallest in a > while: about 3 MB. If you have an older one, please update. > > **Free here on GitHub, forever.** The Microsoft Store version is changing to > a one-time price of **1.99 USD**. It is the same app with the same features > and the same updates. The price is for the convenience: Microsoft checks > and signs it, so Windows shows no warning, and the Store updates it for you. > > **Updates about once a week.** Open issues and pull requests are looked at > every 7 days, and if something needs fixing, a new version follows. The > latest release is > always the main, stable one. PixelPerch sits at the top of your screen as a small pill with the time. Point at it and it opens: music, search, clipboard history, notes, reminders, quick settings and more. If you like, it also replaces the taskbar with a glass dock. - **Light.** The download is about 3 MB. It usually takes 15 to 40 MB of memory and next to no processor time. - **Private.** No account and no tracking. What it keeps stays ",
+      "summary": "给 Windows 11 加一个顶部灵动岛和玻璃质感任务栏的桌面小工具，集成音乐、剪贴板、日历和文件架，安装包只有 3 MB 左右。",
+      "problem": "它用 Rust 写成，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置，也可以选择用它替换系统任务栏。README 称通常占用 15 到 40 MB 内存，不要求账号也不做追踪。",
+      "explanation": "它用 Rust 写成，常驻屏幕顶部显示时间，鼠标移上去展开音乐控制、搜索、剪贴板历史、笔记、提醒和快捷设置，也可以选择用它替换系统任务栏。README 称通常占用 15 到 40 MB 内存，不要求账号也不做追踪。",
+      "example": "想快速找回刚复制的一段文字或临时放几个文件，可以直接从顶部小岛里拿，不用切到别的窗口。",
+      "why": "把手机上的灵动岛交互搬到 Windows 桌面，还顺手做了任务栏替代，体积和内存占用都压得很低，属于少见的轻量桌面改造。",
+      "caveat": "仅支持 Windows 11；GitHub 版免费但微软商店版改为一次性收费 1.99 美元，更新频率约每周一次，问题响应按 7 天周期处理。"
+    }
+  ],
+  "closing": "今天最值得留意的不是某个单点工具，而是 AI 编程助手开始有官方和社区共同维护的技能与插件规范；3D 和桌面美化两个新项目则提醒，开源创作工具仍有空间。"
+}
