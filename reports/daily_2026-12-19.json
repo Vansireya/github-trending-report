@@ -1,0 +1,450 @@
+{
+  "title": "给编码助手加技能，让代码直接产出影片和地图",
+  "opening": "今天榜单上最集中的线索是“给编码助手配技能”：Cinetic 让助手写脚本、做动画、剪音乐，直接导出成片并保留可改的代码；OpenAI 的插件仓库则把 Figma、Notion、iOS 构建等示例摆成一排。另一边，AgeBloom 和 11Charts 都是几天内冒出来的小工具，一个算年龄，一个看加密行情。",
+  "score": 68,
+  "projects": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": "4,153",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 2
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 13
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 4153,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 73,
+        "new": 30,
+        "discovery": 30
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 73,
+      "selectionReasons": [
+        "Daily Trending 第 2 名",
+        "Weekly Trending 第 13 名",
+        "近 30 天首次发现"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits **Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact. Codex and Claude Code plugins Both plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`. **Codex CLI** · Run these commands in your terminal. **Claude Code** · Run these commands one at a time inside Claude Code. Rendering locally **Tools** · The direction guides work with your renderer. The bundled",
+      "summary": "给编码助手用的动态设计技能，说清发布短片的需求，它就能写脚本、做动画、配乐并检查导出，最后交给你成片和可改的代码。",
+      "problem": "这是一套装进编码助手的技能包，配合 Cinetic Studio 使用。你给一段发布或功能演示的需求，助手负责写脚本、做动画、按音乐剪辑并检查导出结果；底层用 Remotion 渲染，成片和源码一起留下。",
+      "explanation": "这是一套装进编码助手的技能包，配合 Cinetic Studio 使用。你给一段发布或功能演示的需求，助手负责写脚本、做动画、按音乐剪辑并检查导出结果；底层用 Remotion 渲染，成片和源码一起留下。",
+      "example": "想给新功能做一支一分钟的发布短片，把需求丢给助手，它出脚本和动画，你拿到视频后还能改代码调镜头。",
+      "why": "它把“做视频”拆成助手能执行的步骤，而且不吞掉源码，这是编码助手从写代码走向做内容的一个具体样本。",
+      "caveat": "属于技能包而非独立成品，需要先装进 Codex 或 Claude Code 等助手，本地渲染也要自己配好环境。"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": "12,049",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 3
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 3,
+        "starGrowth": 655,
+        "starGrowthRate": 0.057,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 62,
+        "new": -1,
+        "discovery": -6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 62,
+      "selectionReasons": [
+        "Daily Trending 第 3 名",
+        "Weekly Trending 第 4 名",
+        "较上次记录增长 655 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: - `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules - `plugins/notion` for planning, research, meetings, and knowledge capture - `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging - `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance - `plugins/build-web-apps` for deployment, UI, payments, and database workflows - `plugins/expo` for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions - `plugins/netlify`, `plugins/remotion`, and `plugins/goo",
+      "summary": "OpenAI官方整理的编码助手插件示例集，把Figma、Notion、iOS与网页应用构建等插件按统一目录结构摆出。",
+      "problem": "每个插件放在 plugins/ 目录下，带一个 plugin.json 清单，可选配 skills、agents、commands、hooks 等文件。仓库还给了默认的插件市场配置，以及 API key 登录用户用的另一份市场文件。",
+      "explanation": "每个插件放在 plugins/ 目录下，带一个 plugin.json 清单，可选配 skills、agents、commands、hooks 等文件。仓库还给了默认的插件市场配置，以及 API key 登录用户用的另一份市场文件。",
+      "example": "想让助手直接读 Figma 设计稿或把会议记录整理进 Notion，可以先看对应示例插件怎么组织文件，再照葫芦画瓢。",
+      "why": "插件格式和目录约定由官方给出，等于把“怎么给编码助手加能力”这件事的参考写法公开了。",
+      "caveat": "是示例集合而非开箱即用的产品，多数插件要自己接服务和密钥，README 也只列了部分重点示例。"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": "73,660",
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 7
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 8
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 990,
+        "starGrowthRate": 0.014,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 61,
+        "new": 2,
+        "discovery": 0
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 61,
+      "selectionReasons": [
+        "Daily Trending 第 7 名",
+        "Weekly Trending 第 8 名",
+        "较上次记录增长 990 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) > [!TIP] > Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mcp.json` | | | **Plugins** | distributable packages | Marketplaces · Create Marketplaces · Mods | | **Settings** | `.claude/settings.json` | Permissions · Model Config · Output Styles · Sandboxing · Keybindings · Auto Mode Config | | **Status Line** | `.claude/settings.json` | | | **Memory** | `CLAUDE.md`, `AGENTS.md`, `.claude/rules/`, `~/.claude/rules/`, `~/.claude/projects/ /memory/` | Auto Memory · Auto Memory Deep-dive · Rules | | **Checkpointing** | automatic (file-edit tracking) | | | **Sessions** | `--resume`, `--contin",
+      "summary": "一份把ClaudeCode各种用法整理成目录的实践手册，从子代理、命令、技能到记忆和权限设置都有对应文件位置。",
+      "problem": "仓库用表格把概念和实际路径对上：子代理在 .claude/agents/，命令在 .claude/commands/，技能在 .claude/skills/，还有 hooks、MCP 服务、插件、设置和记忆等条目，并附使用说明。",
+      "explanation": "仓库用表格把概念和实际路径对上：子代理在 .claude/agents/，命令在 .claude/commands/，技能在 .claude/skills/，还有 hooks、MCP 服务、插件、设置和记忆等条目，并附使用说明。",
+      "example": "想给项目加一个自动执行的检查步骤，却不知道 hooks 该放哪、怎么写，翻到对应条目就能找到位置和指南。",
+      "why": "编码助手的配置项越铺越多，这种把散落概念收进一张表的做法，比零散博客更适合反复查。",
+      "caveat": "是文档型仓库，内容随工具版本变化，部分条目只有位置没有细节，需要自己点进去看。"
+    },
+    {
+      "name": "MURAD135/AgeBloom",
+      "url": "https://github.com/MURAD135/AgeBloom",
+      "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+      "stars": "955",
+      "language": "HTML",
+      "topics": [],
+      "createdAt": "2026-12-15T13:46:53Z",
+      "updatedAt": "2026-12-19T02:25:10Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 23
+        }
+      ],
+      "signals": {
+        "ageDays": 4,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 955,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 73,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 73,
+      "selectionReasons": [
+        "创建约 4 天",
+        "近 30 天首次发现",
+        "较上次记录增长 955 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "AgeBloom · عُمري A browser-based age calculator by **Murad Adnan Khayoon · مراد عدنان خيون**. التشغيل بالعربية نزّل المشروع من **Code → Download ZIP** وفك الضغط، ثم افتح ملف **index.html** في متصفح حديث يدعم JavaScript. قد لا يعمل التطبيق في معاينة الملفات على الهاتف. أدخل تاريخ الميلاد الميلادي والوقت إن كان معلومًا، أو اختر «جرّب مثالًا». تظهر النتيجة تلقائيًا وينقلك زر الحساب إليها. يمكنك تبديل اللغة من أعلى الصفحة ومقارنة تاريخ الميلاد واليوم وعيد الميلاد القادم بأربعة تقويمات. يُفترض منتصف الليل عند ترك الوقت فارغًا. يعتمد الحساب على توقيت الجهاز، وقد يختلف تقويم أم القرى عن الرؤية المحلية. يعمل الملف محليًا ولا يرسل تاريخ الميلاد أو يخزّنه. Run locally Download and extract the ZIP, then open index.html in a modern browser with JavaScript enabled. No build, account or runtime dependencies are required. File previews may disable scripts. - Arabic, Sorani Kurdish, English, Turkish and French. - Calendar age, live elapsed seconds, birthday countdown, thousand-day milestones and age on a chosen date. - Gregorian, Umm al-Qura, Chinese and Solar Hijri date displays using browser calendar data. Availability and historical conversions depend on the browser. Age and birthdays use local",
+      "summary": "一个在浏览器里本地运行的年龄计算器，输入生日就能看到精确到秒的年龄、生日倒计时和千日节点，还能用四种日历对照日期。",
+      "problem": "下载解压后直接打开 index.html 即可，不需要构建或账号。支持阿拉伯语、库尔德语、英语、土耳其语和法语，可切换公历、乌姆古拉历、中国农历和波斯历显示，计算基于设备本地时间。",
+      "explanation": "下载解压后直接打开 index.html 即可，不需要构建或账号。支持阿拉伯语、库尔德语、英语、土耳其语和法语，可切换公历、乌姆古拉历、中国农历和波斯历显示，计算基于设备本地时间。",
+      "example": "想知道自己活了多少秒、下一个生日还有几天，或者查某个日期时自己几岁，打开页面填个生日就行。",
+      "why": "纯本地、零依赖、多语言加多日历，这种小工具把“不联网也能用”做得很彻底，适合当静态页面的参考。",
+      "caveat": "是个人小项目，日历换算依赖浏览器自带数据，历史日期可能不准，手机上的文件预览也可能不执行脚本。"
+    },
+    {
+      "name": "11charts/11charts-app",
+      "url": "https://github.com/11charts/11charts-app",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "stars": "993",
+      "language": "Unknown",
+      "topics": [
+        "binance",
+        "binance-api",
+        "bybit-api",
+        "cme",
+        "daytrading",
+        "footprint-charts",
+        "futures",
+        "futures-long-short"
+      ],
+      "createdAt": "2026-12-12T16:47:27Z",
+      "updatedAt": "2026-12-18T21:07:20Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 21
+        }
+      ],
+      "signals": {
+        "ageDays": 7,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 993,
+        "starGrowthRate": 0,
+        "qualityScore": 17,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 71,
+        "discovery": 61
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 71,
+      "selectionReasons": [
+        "创建约 7 天",
+        "近 30 天首次发现",
+        "较上次记录增长 993 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "11Charts **Order flow charts for crypto, on Windows and Mac. Free.** Footprints, delta clusters, CVD, volume profile, TPO, a DOM ladder, big trades and liquidations. While a chart is open the app records the tape to your disk, so a session you have watched can be replayed later. We're a team of software engineers. We were paying monthly for this kind of software and didn't think it was worth the money, so we wrote our own and give it away. Install Download from 11charts.xyz/download or from Releases. Both have the same files. | Windows 10 or 11, 64-bit | `11Charts-win64.zip` | | macOS 13 or newer, Apple Silicon | `11Charts-arm64.dmg` | There is no Intel Mac build. You need 8 GB of RAM and a few gigabytes of disk for the tape archive, which grows for as long as you use the app. Java is bundled, there is nothing else to install. The build is not signed, so expect a warning on both systems: - **Windows:** SmartScreen warns, and some antivirus tools quarantine the file. If the zip vanishes after downloading, check the quarantine. - **macOS:** the app is blocked on first launch. Right-click it and choose Open. Close 11Charts before unpacking a newer zip over it. Then sign in with a free",
+      "summary": "面向加密行情的免费订单流终端，能看逐笔成交分布、买卖力量对比和盘口阶梯，还会把看过的行情录到本地供事后回放。",
+      "problem": "支持 Windows 和 macOS（仅 Apple Silicon），内置 Java 无需另装。图表打开时会把行情数据写到磁盘，之后可以回放整段走势；包含足迹图、成交量分布、大单与爆仓标记等视图。",
+      "explanation": "支持 Windows 和 macOS（仅 Apple Silicon），内置 Java 无需另装。图表打开时会把行情数据写到磁盘，之后可以回放整段走势；包含足迹图、成交量分布、大单与爆仓标记等视图。",
+      "example": "白天盯盘时没看清某段急跌是怎么成交的，晚上打开回放，把那段逐笔数据重新过一遍。",
+      "why": "这类订单流软件通常按月收费，作者直接开源免费发布，对做短线的人是个低成本试用的入口。",
+      "caveat": "安装包未签名，Windows 和 macOS 首次运行都会拦一下；需要 8GB 内存，录像文件会随使用不断变大。"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "stars": "911",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-12T17:49:42Z",
+      "updatedAt": "2026-12-19T02:22:01Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 27
+        }
+      ],
+      "signals": {
+        "ageDays": 7,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 44,
+        "starGrowthRate": 0.051,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 8,
+        "new": 47,
+        "discovery": 26
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 47,
+      "selectionReasons": [
+        "创建约 7 天",
+        "较上次记录增长 44 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "Cloud Lab A real-time volumetric cloud renderer for WebGL 2. Fly through a seeded formation, move the light across its rim, or take a section through the density field. Open Cloud Lab · Fly through the sunset · Watch the film **Eight cloud families × seven lighting rigs.** The form is independent of the light. Change from a silver backlight to moonlight without losing the seed, camera or phase of the wind. **Clouds move even with a fixed camera.** Pass time in seconds to `renderer.draw` and tune `wind`, `shear`, `lift` and `swirl` to shape the motion. Use the renderer Copy engine into a static site. Serve the directory over HTTP and keep the GLSL and noise volume next to the JavaScript modules. No build step or runtime package dependencies. The renderer owns the canvas context. You own time and the camera. Call `renderer.dispose()` when finished. To use it as a sky in another renderer, pass a separate canvas as a texture. The output includes tone mapping. Explore * Renderer reference covers units, parameters, integration, resource ownership and limitations. * Flight example shows one way to put the camera inside the cloud. From the repository root run `python3 -m http.server 8765 -",
+      "summary": "在浏览器里实时渲染体积云的实验项目，可以飞进云层、移动光源或切开云体看内部密度，云会随时间流动。",
+      "problem": "基于 WebGL 2 的实时渲染器，提供八种云型和七套光照方案，形态与光照相互独立。把时间参数传给渲染器，云就会动，还能调风向、剪切、抬升和旋涡；可直接拷进静态站点，无需构建。",
+      "explanation": "基于 WebGL 2 的实时渲染器，提供八种云型和七套光照方案，形态与光照相互独立。把时间参数传给渲染器，云就会动，还能调风向、剪切、抬升和旋涡；可直接拷进静态站点，无需构建。",
+      "example": "想给网页加一片会动的天空，或者单纯看看夕阳穿过云层是什么效果，打开页面飞一圈就明白。",
+      "why": "把云型、光照和风场拆成可独立调节的参数，比一张静态天空图更有意思，也方便嵌进别的渲染场景。",
+      "caveat": "是渲染实验和可复用引擎，不是成品应用；需要自己托管文件并管理画布和相机，对显卡有一定要求。"
+    },
+    {
+      "name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "stars": "916",
+      "language": "JavaScript",
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history",
+        "visualization"
+      ],
+      "createdAt": "2026-12-07T16:42:54Z",
+      "updatedAt": "2026-12-19T03:18:32Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 26
+        }
+      ],
+      "signals": {
+        "ageDays": 12,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 8,
+        "starGrowthRate": 0.009,
+        "qualityScore": 21,
+        "creative": [
+          "可视化"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 1,
+        "new": 39,
+        "discovery": 35
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 35,
+      "selectionReasons": [
+        "较上次记录增长 8 Star",
+        "可视化"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "Atlas **See a codebase as boxes you open in place, and see what changed.** Atlas is a Claude Code plugin. Run `/atlas` in a repo. Claude reads the code and groups it by what it *does*, then a builder adds the facts (real imports, database tables, outside services, git history). The result is a single interactive page: the app as one box, which opens into frontend / backend / database, then meaningful groups, then files. What you can do **Drill down.** Double-click a box to open it in place. Arrows attach to the deepest open box, and arrows leaving an open box merge at a gateway dot on its border, labelled with how they talk (HTTPS, SQL, actions). Hover for one line about any box. Drag boxes wherever you like; Atlas remembers where you put them. **See the database.** The datastore holds the real tables: columns, primary and foreign keys, and arrows from the code that uses each table. Reads Drizzle, JPA `@Entity`, SQL `CREATE TABLE` and Prisma. Rust code links to its tables through SeaORM `table_name` and SQL in strings. **See what changed.** A timeline of recent commits runs along the bottom. Pick a commit, or drag across several, and the boxes that changed light up with `+added −re",
+      "summary": "一个 Claude Code 插件，把代码库画成可以逐层打开的盒子，从整体到文件再到数据库表，还能按提交记录高亮哪些部分变了。",
+      "problem": "在仓库里运行 /atlas，Claude 先按功能给代码分组，再由构建器补上真实导入、数据库表、外部服务和 git 历史，生成一个可交互页面。双击盒子就地展开，箭头标出调用方式，底部时间轴可选中提交看变化。",
+      "explanation": "在仓库里运行 /atlas，Claude 先按功能给代码分组，再由构建器补上真实导入、数据库表、外部服务和 git 历史，生成一个可交互页面。双击盒子就地展开，箭头标出调用方式，底部时间轴可选中提交看变化。",
+      "example": "接手一个陌生项目时，先看整体盒子图弄清前后端和数据库怎么连，再拖时间轴看最近几次改动碰了哪些文件。",
+      "why": "把代码结构和提交历史放进同一张可下钻的图里，比翻目录树更接近“这系统在干什么”的直觉。",
+      "caveat": "依赖 Claude Code 插件机制，生成结果的质量取决于助手对代码的读取；数据库表识别只覆盖部分框架写法。"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "stars": "1,073",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy"
+      ],
+      "createdAt": "2026-12-11T22:53:47Z",
+      "updatedAt": "2026-12-19T00:59:01Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 16
+        }
+      ],
+      "signals": {
+        "ageDays": 8,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 3,
+        "starGrowth": 16,
+        "starGrowthRate": 0.015,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "security",
+      "scores": {
+        "hot": -6,
+        "new": 40,
+        "discovery": 29
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 29,
+      "selectionReasons": [
+        "较上次记录增长 16 Star",
+        "隐私与本地运行"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "Opusetta **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · English 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI 引擎（Miuix / Material 3 Expressive）。 > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块不足 4 MB、克制利落的体量。 界面预览 核心特性 - **8 组独立信号开关（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、时区、语言 / Configuration（时区与语言独立解耦，并内置 Google / Gemini 语言兼容豁免）、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。 - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。 - **无锁配置实时生效与双框架原生适配**：依托 `libxposed` API 102 服务通道，运行期配置基于无锁内存快照在目标进程内实时生效（零主线程 I/O 阻塞，仅修改 `Build.*` 静态机型字段需重启目标应用）；主页支持 **LSPosed** 与 **Vector** 双向秒级激活状态检测、框架名称自动识别与一键作用域管理。 - **本机 IP 与环境体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区，并内置**伴随域名路由规则一键导出（Clash · Mihomo / Sing-box / v2rayNG）**；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。 - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支",
+      "summary": "面向安卓的 LSPosed 模块，按应用单独伪装地区、时区、语言、定位和机型等信息，并在目标应用启动前检查环境是否暴露。",
+      "problem": "基于 libxposed API 102 构建，提供八组独立信号开关，可对单个应用覆写。支持电信与 SIM、时区、语言、GPS 微漂移、设备型号、Wi-Fi 与网络链路等伪装，还带启动前断网熔断守卫和本机 IP 体检。",
+      "explanation": "基于 libxposed API 102 构建，提供八组独立信号开关，可对单个应用覆写。支持电信与 SIM、时区、语言、GPS 微漂移、设备型号、Wi-Fi 与网络链路等伪装，还带启动前断网熔断守卫和本机 IP 体检。",
+      "example": "某个客户端对所在地区和网络环境敏感，想让它看到一套一致的本地信息，可以按应用开启对应开关。",
+      "why": "把地区与环境信号拆成细粒度开关并加启动前检查，比一次性全局伪装更克制，也更容易排查哪里露馅。",
+      "caveat": "需要已 root 并装好 LSPosed 或 Vector 框架，属于折腾型工具；伪装效果取决于系统版本和目标应用，不保证通用。"
+    }
+  ],
+  "closing": "今天最值得看的是 Cinetic 和 OpenAI 插件仓库：编码助手正在从写代码长出手脚，能剪片、能连设计稿。小工具里 AgeBloom 的纯本地思路也顺手。"
+}
