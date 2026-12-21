@@ -78,7 +78,6 @@ function renderPage(htmlContent, dateStr, options = {}) {
   const dateCN = date.toLocaleDateString('zh-CN', config.page.dateFormat);
   const allAvailableDates = dataProcessor.getAllAvailableDates();
   const historyDatesHTML = dataProcessor.generateHistoryDatesHTML(dataProcessor.getRecentDates(), isIndex);
-  const dateSelectorHTML = dataProcessor.generateDateSelectorHTML(allAvailableDates);
 
   const latestMarkdownPath = findLatestMarkdownFile();
   if (latestMarkdownPath) {
@@ -109,7 +108,7 @@ function renderPage(htmlContent, dateStr, options = {}) {
   resultHTML = resultHTML.replace('{{TIME_RANGE_LABEL}}', config.sidebar.timeRangeLabel);
   resultHTML = resultHTML.replace('{{RANKING_SECTION_TITLE}}', config.sidebar.rankingTitle);
   resultHTML = resultHTML.replace('{{HISTORY_DATES_HTML}}', historyDatesHTML);
-  resultHTML = resultHTML.replace('{{DATE_SELECTOR_HTML}}', dateSelectorHTML);
+  resultHTML = resultHTML.replace('{{AVAILABLE_DATES_JSON}}', JSON.stringify(allAvailableDates));
   resultHTML = resultHTML.replace('{{CONTENT}}', reportLead.content);
   return resultHTML.replace(/[ \t]+$/gm, '');
 }

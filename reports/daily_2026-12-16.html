@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="academy">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,29 +9,25 @@
     if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
     try {
       const theme = localStorage.getItem('github-radar-theme');
-      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
-    } catch (error) {
-      document.documentElement.dataset.theme = 'cream';
-    }
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>GitHub 简报 - 2026年12月16日星期三</title>
-  <link rel="stylesheet" href="../src/templates/style-v2.css?v=bfcdcb80">
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=d8dddf23">
 </head>
 <body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-16">
   <main class="board-shell">
     <section class="felt-board" aria-label="今日 GitHub 项目简报">
       <div class="board-topline">
-        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-16">2026年12月16日星期三</time><span class="daily-thread">给编程助手加规矩，也给它减负担</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="2026-12-16">2026年12月16日星期三</time><span class="daily-thread">给编程助手加规矩，也给它减负担</span><span class="felt-daisy" aria-hidden="true"></span></div>
         <div class="board-controls">
           <a class="today-link" href="../index.html">← 返回今日</a>
           <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>68</strong><small>/100</small></div>
-          <div class="theme-picker">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
-            <div class="theme-menu" id="themeMenu" role="menu" hidden>
-              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
-            </div>
-          </div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
         </div>
       </div>
 
@@ -47,7 +43,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Shell</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -58,10 +53,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-obra-superpowers">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">superpowers</a><p>一套给编程助手用的工作流程，让它在写代码前先问清需求、拆好计划，再一步步动手，适合想把 AI 写代码这件事管起来的人。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">superpowers</a>
+          <span class="detail-stars">⭐ 338,890</span>
+        </div>
+        <p>一套给编程助手用的工作流程，让它在写代码前先问清需求、拆好计划，再一步步动手，适合想把 AI 写代码这件事管起来的人。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它由一组可组合的“技能”和初始指令组成，装进编程助手后，助手会先和你聊出需求、分段确认设计，再生成一份足够细的实施计划，而不是直接开写。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想给一个小网站加登录功能，助手不会立刻改代码，而是先问你账号怎么存、要不要第三方登录，确认后再列出改动清单。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“先想清楚再写”变成了助手默认遵守的流程，而不是靠人反复提醒，这是今天最值得看的设计取向。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>它是给编程助手用的指令与技能集合，不是独立软件；效果取决于你用的助手是否支持这类技能机制。</p></section>
-      <div class="detail-sheet-footer"><span>★ 338,890 · Shell</span><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -75,7 +74,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>JavaScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -86,10 +84,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-mksglu-context-mode">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a><p>一个本地小插件，把编程助手读文件、跑命令产生的冗长输出挡在对话之外，只把需要的那部分递回去，让长任务不容易被撑爆。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a>
+          <span class="detail-stars">⭐ 41,533</span>
+        </div>
+        <p>一个本地小插件，把编程助手读文件、跑命令产生的冗长输出挡在对话之外，只把需要的那部分递回去，让长任务不容易被撑爆。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>插件在本地沙盒里执行工具调用，完整输出存进本机的 SQLite 索引（一种本地数据库），助手按需查询取回片段，数据不出机器，也不带遥测。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>助手要在一堆日志里找报错，插件先把日志存到本地，只把匹配的那几行交给助手，对话不会被几千行输出塞满。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它同时出现在日榜和周榜，说明“给助手省上下文”是当下真实痛点，而本地存储、零遥测的做法也让人放心。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>它是插件而非独立产品，需要配合支持的编程助手使用；README 里另有付费的托管服务，注意区分。</p></section>
-      <div class="detail-sheet-footer"><span>★ 41,533 · JavaScript</span><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -103,7 +105,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Rust</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -114,10 +115,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-horizon-rust-horizon">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a><p>用 Rust 从零重写的《我的世界》客户端，能直接打开原有存档、连上原版服务器，还自带模组系统和专用服务器。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a>
+          <span class="detail-stars">⭐ 14,424</span>
+        </div>
+        <p>用 Rust 从零重写的《我的世界》客户端，能直接打开原有存档、连上原版服务器，还自带模组系统和专用服务器。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它复刻了原版的生存、创造和硬核模式，地形、生物、村民和红石都保留，存档原样可读；额外提供更远的地形加载、手柄支持和光影包。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你原来的存档不用转换，换这个客户端就能接着玩，还能和朋友用邀请码共享世界，或者自己开一台服务器。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>重写一个成熟的沙盒游戏并保持存档和联机兼容，工程量不小；它自带模组系统和服务器，说明不只是个演示。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>仍需自备正版《我的世界》Java 版；README 里的性能对比基于高端配置，普通机器表现未知。</p></section>
-      <div class="detail-sheet-footer"><span>★ 14,424 · Rust</span><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -133,7 +138,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Kotlin</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -144,10 +148,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-shintokosei-opusetta">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a><p>一个安卓模块，用来伪装手机的地区和环境信息，比如运营商、时区、定位和机型，让对地区敏感的应用看到另一套设定。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">Opusetta</a>
+          <span class="detail-stars">⭐ 1,011</span>
+        </div>
+        <p>一个安卓模块，用来伪装手机的地区和环境信息，比如运营商、时区、定位和机型，让对地区敏感的应用看到另一套设定。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它基于 LSPosed 框架（一种需要解锁并刷入的安卓模块环境），把电信、时区、语言、定位、机型等八组信号分开开关，还能在目标应用启动前检查环境是否泄露。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>某个应用只在特定地区开放，你想让它以为手机在别处，可以逐项调整时区、运营商和定位，并先做一次本机环境体检。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“环境伪装”拆成细粒度开关并加了启动前拦截，思路比笼统改机更克制，也解释了为什么刚出现就有人关注。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>需要已解锁并安装 LSPosed 的设备，属于折腾型工具；伪装地区信息可能违反目标应用的服务条款。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,011 · Kotlin</span><a href="https://github.com/ShintoKosei/Opusetta" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -161,7 +169,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Swift</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -172,10 +179,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-huami1314-facet">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/huami1314/Facet" target="_blank" rel="noopener noreferrer">Facet</a><p>一个 iOS 定制工具，能换钱包卡面、改应用图标和角标、调整状态栏显示，还带相机和系统小开关，适合爱折腾手机外观的人。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/huami1314/Facet" target="_blank" rel="noopener noreferrer">Facet</a>
+          <span class="detail-stars">⭐ 1,044</span>
+        </div>
+        <p>一个 iOS 定制工具，能换钱包卡面、改应用图标和角标、调整状态栏显示，还带相机和系统小开关，适合爱折腾手机外观的人。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把钱包卡面裁剪、图标替换、角标文字、运营商名和信号格等设置集中在一处，支持拖动缩放裁剪和自动备份，改坏了可以一键还原。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想把主屏图标换成自己画的方形图、把状态栏的运营商名改成喜欢的字，或者给某个应用挂个自定义角标，都能在这里完成。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把散落在多个越狱插件里的定制项收进一个工具，还覆盖到较新的系统版本，对不想越狱又想改外观的人是条新路。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>属于系统定制工具，依赖特定安装方式，系统更新后可能失效；部分功能需要较新的 iOS 版本。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,044 · Swift</span><a href="https://github.com/huami1314/Facet" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -189,7 +200,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Rust</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -200,10 +210,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-rover1218-pixelperch">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a><p>给Windows11加一个类似手机灵动岛的顶部小胶囊，点开能看音乐、剪贴板、日历和便签。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">PixelPerch</a>
+          <span class="detail-stars">⭐ 1,309</span>
+        </div>
+        <p>给Windows11加一个类似手机灵动岛的顶部小胶囊，点开能看音乐、剪贴板、日历和便签。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它常驻屏幕顶部显示时间，鼠标移上去展开面板，内置音乐控制、搜索、剪贴板历史、笔记和快捷设置，安装包约 3 MB，用 Rust 写成。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>工作时把常用操作收进顶部小胶囊，不用在任务栏和多个窗口之间来回切，剪贴板里复制过的东西也能翻出来。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>一个几 MB 的小工具同时做灵动岛和任务栏替代，体积和内存占用都压得很低，这种“轻量桌面改造”思路值得一看。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是个人开发的桌面工具，更新频率约每周一次；微软商店版转为一次性收费，GitHub 版仍免费。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,309 · Rust</span><a href="https://github.com/Rover1218/PixelPerch" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -219,7 +233,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Rust</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -230,10 +243,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-flectar-mail">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/flectar/mail" target="_blank" rel="noopener noreferrer">mail</a><p>一款主打速度的邮件客户端，把邮件、日历和联系人放在一起，空闲时内存占用约 20 MB，还能离线查看已同步的内容。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/flectar/mail" target="_blank" rel="noopener noreferrer">mail</a>
+          <span class="detail-stars">⭐ 4,918</span>
+        </div>
+        <p>一款主打速度的邮件客户端，把邮件、日历和联系人放在一起，空闲时内存占用约 20 MB，还能离线查看已同步的内容。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用原生界面和本地优先的数据路径，不依赖浏览器内核，支持 Gmail、Outlook 等常见账号，邮箱和日历存在本地，断网也能用。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>老电脑上开网页邮箱卡得难受，换这个客户端点开就能进收件箱，顺手在同一个窗口里看日历和联系人。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>在网页邮箱越做越重的当下，它把“快”和“省内存”当成核心卖点，并给出与同类客户端的对比数据，方向很明确。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是较新的客户端，生态和插件远不如老牌邮件软件；性能数字来自项目自测，实际体验因邮箱规模而异。</p></section>
-      <div class="detail-sheet-footer"><span>★ 4,918 · Rust</span><a href="https://github.com/flectar/mail" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -247,7 +264,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Swift</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -258,41 +274,31 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-huami1314-wclab">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">WCLab</a><p>一个 iPhone 上的小工具，用来开关微信的灰度实验功能，比如新界面和半屏相册，不用注入、不用重签微信，也不用越狱。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">WCLab</a>
+          <span class="detail-stars">⭐ 1,045</span>
+        </div>
+        <p>一个 iPhone 上的小工具，用来开关微信的灰度实验功能，比如新界面和半屏相册，不用注入、不用重签微信，也不用越狱。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它改的是微信本地的实验缓存，把一组相关键值整组写入或还原，写入前自动备份，还能查看和导入灰度配置，支持多账号分别设置。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想提前试试微信里还没全面开放的新界面，可以在这里按分类打开对应开关，确认生效后再解锁让微信正常同步。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>不越狱、不重签就能碰微信的实验开关，门槛比常见做法低；它把备份、还原和多账号处理都考虑进去了。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>属于实验性工具，依赖特定安装通道，微信更新后可能失效；修改实验缓存有被覆盖或异常的风险，需先备份。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,045 · Swift</span><a href="https://github.com/huami1314/WCLab" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
 </section>
 <div class="summary-section"><span class="eyebrow">今日结论</span><p>今天的主线是给 AI 编程助手加约束和减负担，两个项目一个管流程、一个管内存，都值得试。其余多是个人向的定制小工具，好玩但别指望稳定。</p></div></div>
         <aside class="board-utilities">
-          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
-          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
           <div class="photos">
-            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 1"><img data-src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
           </div>
         </aside>
       </div>
 
-      <details class="date-picker-details"><summary>按日期查找</summary>
-    <div class="date-filter-container">
-      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
-        <option value="">年</option><option value="2026">2026</option>
-      </select>
-      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
-        <option value="">月</option>
-      </select>
-      <select id="daySelect" class="date-select">
-        <option value="">日</option>
-      </select>
-      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
-    </div>
-    <div id="availableDatesData" style="display:none;">["2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17"]</div>
-  </details>
+      <script type="application/json" id="availableDatesData">["2026-12-21","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22"]</script>
     </section>
   </main>
 
@@ -303,14 +309,17 @@
 
   <div class="library-overlay" id="libraryOverlay" hidden>
     <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
-      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
-      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
-      <div id="libraryPages"></div>
-      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
     </section>
   </div>
 
   <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
-  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+  <script src="../src/templates/script-v2.js?v=69b66676"></script>
 </body>
 </html>

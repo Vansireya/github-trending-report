@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="academy">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,29 +9,25 @@
     if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
     try {
       const theme = localStorage.getItem('github-radar-theme');
-      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
-    } catch (error) {
-      document.documentElement.dataset.theme = 'cream';
-    }
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>GitHub 简报 - 2026年12月10日星期四</title>
-  <link rel="stylesheet" href="../src/templates/style-v2.css?v=5b76e2ef">
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=d8dddf23">
 </head>
 <body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-10">
   <main class="board-shell">
     <section class="felt-board" aria-label="今日 GitHub 项目简报">
       <div class="board-topline">
-        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-10">2026年12月10日星期四</time><span class="daily-thread">本地跑模型、跨平台机器人，和一堆敢想的新项目</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="2026-12-10">2026年12月10日星期四</time><span class="daily-thread">本地跑模型、跨平台机器人，和一堆敢想的新项目</span><span class="felt-daisy" aria-hidden="true"></span></div>
         <div class="board-controls">
           <a class="today-link" href="../index.html">← 返回今日</a>
           <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>72</strong><small>/100</small></div>
-          <div class="theme-picker">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
-            <div class="theme-menu" id="themeMenu" role="menu" hidden>
-              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
-            </div>
-          </div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
         </div>
       </div>
 
@@ -47,7 +43,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Rust</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -58,10 +53,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-magnitudedev-magnitude">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude</a><p>一个让普通电脑也能跑大模型的开源引擎，把模型拆到显卡、内存和硬盘里一起用，不用再盯着显存够不够。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude</a>
+          <span class="detail-stars">⭐ 15,734</span>
+        </div>
+        <p>一个让普通电脑也能跑大模型的开源引擎，把模型拆到显卡、内存和硬盘里一起用，不用再盯着显存够不够。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把模型的不同部分分散到 GPU、内存和 SSD 上，按你的芯片自动编译优化，装好就能连上你常用的 AI 助手。支持 Apple Silicon、NVIDIA、AMD、Intel 和纯 CPU。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你有一台内存 16GB 的 MacBook，想本地跑一个开源模型写代码，以前显存不够直接放弃，现在它能借硬盘和内存把模型撑起来。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“本地跑模型”从极客玩具往日常工具推了一步，而且同时登上日榜和周榜，说明需求真实存在。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品安装包，但更新机制有过小坑，旧版本需要手动重装；实际速度取决于你的硬件，别指望和云端一样快。</p></section>
-      <div class="detail-sheet-footer"><span>★ 15,734 · Rust</span><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -75,7 +74,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -86,10 +84,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-langbot-app-langbot">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">LangBot</a><p>一个把AI机器人接到Slack、微信、飞书、Discord等聊天平台的开源平台，写一次就能到处部署。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">LangBot</a>
+          <span class="detail-stars">⭐ 21,140</span>
+        </div>
+        <p>一个把AI机器人接到Slack、微信、飞书、Discord等聊天平台的开源平台，写一次就能到处部署。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把大模型和即时通讯平台连起来，支持多轮对话、工具调用和知识库检索，还能在可视化画布上编排固定流程。一个代码库适配多个平台。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你在公司飞书群里想要一个能查内部文档的问答机器人，不用从零写对接代码，用 LangBot 配好知识库和模型就能上线。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把“AI 机器人上聊天软件”这件事做成了生产级平台，而不是 demo，插件市场和流程编排是真正省事的设计。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>功能多意味着配置项也多，想跑顺需要一点部署经验；工作流功能还标着 Beta，别把关键业务全押上去。</p></section>
-      <div class="detail-sheet-footer"><span>★ 21,140 · Python</span><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -103,7 +105,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -114,10 +115,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-koala73-worldmonitor">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a><p>一个实时全球情报看板，把地缘政治、冲突、航运要道和市场动态聚在一个界面里，还能通过接口喂给 AI 助手。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a>
+          <span class="detail-stars">⭐ 91,990</span>
+        </div>
+        <p>一个实时全球情报看板，把地缘政治、冲突、航运要道和市场动态聚在一个界面里，还能通过接口喂给 AI 助手。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它聚合新闻和各类监控数据，提供网页、桌面、终端和命令行多种入口，同时暴露 REST API 和 MCP 服务，方便其他程序调用。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想快速了解某条航运要道最近有没有异常，打开看板就能看到相关新闻和风险标记，不用自己到处搜。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把分散的全球动态做成统一看板，还主动提供 MCP 接口，说明它在认真考虑“给 AI 用”这件事，不只是给人看。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>信息聚合类项目最怕数据源质量和更新频率，README 没细说；星标数很高但首次上榜，实际可用性需要自己试。</p></section>
-      <div class="detail-sheet-footer"><span>★ 91,990 · TypeScript</span><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -133,7 +138,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -144,10 +148,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-51bodila-quant-trading-math">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener noreferrer">quant-trading-math</a><p>把量化交易背后的数学拆成 10 个层级、50 个公式，每个公式配一句人话解释、赚钱逻辑和可直接调用的 Python 函数。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener noreferrer">quant-trading-math</a>
+          <span class="detail-stars">⭐ 1,902</span>
+        </div>
+        <p>把量化交易背后的数学拆成 10 个层级、50 个公式，每个公式配一句人话解释、赚钱逻辑和可直接调用的 Python 函数。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它按概率、统计、线性代数、优化、时间序列等主题分层，每个公式都有测试过的代码实现，还附带面试题和答案。只用 numpy 和 scipy。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想搞懂“夏普比率”到底怎么算、为什么重要，翻到对应层级就能看到公式、逐步算术和能直接导入回测系统的函数。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把量化交易里最劝退的数学部分做成了可运行、可验证的教材，148 个函数都有单元测试，这种扎实程度在新项目里少见。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是学习资料和代码库，不是能直接赚钱的交易系统；创建才一天，内容完整度还需要时间检验。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,902 · Python</span><a href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -161,7 +169,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Rust</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -172,10 +179,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-qwinkletee-fastsh">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener noreferrer">fastsh</a><p>一个让 Windows 上的 AI 编程助手跑得更快的常驻命令工具，省掉每条命令都要重新开终端的等待，打包成单个 exe。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener noreferrer">fastsh</a>
+          <span class="detail-stars">⭐ 1,783</span>
+        </div>
+        <p>一个让 Windows 上的 AI 编程助手跑得更快的常驻命令工具，省掉每条命令都要重新开终端的等待，打包成单个 exe。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>AI 助手在 Windows 上每条命令都要新开一个 shell，还要等后台进程释放输出，经常卡几十秒。fastsh 用一个常驻程序接收命令，命令结束立刻通知助手。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你在 Windows 上用 AI 助手改代码，以前每跑一条命令都要等半分钟，现在命令执行完马上就能继续，不用干等。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它抓住了一个很具体但很少人正面解决的痛点：Windows 上 AI 代理的进程启动和管道挂起开销，思路直接有效。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是面向 AI 代理的底层工具，普通用户不会直接感知；只在 Windows 上有意义，且项目很新，稳定性待验证。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,783 · Rust</span><a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -189,7 +200,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Swift</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -200,10 +210,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-atomsprout-vphone-windows">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">vphone-windows</a><p>一个在 Windows 上以窗口形式运行完整 iOS 的实验项目，用模拟器把虚拟 iPhone 跑起来，画面由显卡渲染。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">vphone-windows</a>
+          <span class="detail-stars">⭐ 1,701</span>
+        </div>
+        <p>一个在 Windows 上以窗口形式运行完整 iOS 的实验项目，用模拟器把虚拟 iPhone 跑起来，画面由显卡渲染。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把 ARM 指令翻译成 x86 指令来模拟 iPhone 的 CPU，再把苹果的图形接口转成 Windows 的 Vulkan 渲染，整个手机就是一个普通窗口。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想在 Windows 电脑上看看某个 iOS 应用长什么样，不用买 iPhone，开一个窗口就能操作虚拟手机。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把完整 iOS 塞进 Windows 窗口这件事本身就足够意外，而且不是跑在虚拟机里，是原生移植，技术路线值得看一眼。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>作者自己标着“早期可行性验证”，只在一台机器上测试过几小时，速度不快，手机镜像还得自己制作，离日常使用很远。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,701 · Swift</span><a href="https://github.com/atomsprout/vphone-windows" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -219,7 +233,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -230,10 +243,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-wangdev0-ebti">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">ebti</a><p>一个把不同市场的交易记录统一成一句话的开源引擎，Solana、RobinhoodChain和表格文件都能读。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">ebti</a>
+          <span class="detail-stars">⭐ 1,153</span>
+        </div>
+        <p>一个把不同市场的交易记录统一成一句话的开源引擎，Solana、RobinhoodChain和表格文件都能读。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把链上交易和导入的文件都转成同一种 JSON 记录，包含谁、做了什么、什么资产、什么时间，再用哈希做防篡改校验。提供展示、报告、校验和查询四个命令。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你手上有 Solana 钱包记录和一份券商导出的 CSV，想合在一起看自己到底买卖了什么，它能统一成可读的流水并验证没被改过。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把多来源市场数据统一成带证明的记录，这个思路比单纯做看板更底层，适合需要审计或对账的场景。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是命令行工具，面向开发者和有一定技术背景的用户；项目十天左右，支持的链和文件格式还比较有限。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,153 · TypeScript</span><a href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -247,7 +264,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -258,41 +274,31 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-zhojyu-nedo">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/zhojyu/nedo" target="_blank" rel="noopener noreferrer">nedo</a><p>一个通用神经求解器的开源实现，用神经网络来模拟和优化可变形物体，比如布料，附带预训练模型和训练代码。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/zhojyu/nedo" target="_blank" rel="noopener noreferrer">nedo</a>
+          <span class="detail-stars">⭐ 1,819</span>
+        </div>
+        <p>一个通用神经求解器的开源实现，用神经网络来模拟和优化可变形物体，比如布料，附带预训练模型和训练代码。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把物理模拟中的求解过程交给神经网络，在单张消费级显卡上自监督训练约 49 分钟就能得到可用的布料模拟模型，也支持刚体和关节等扩展。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>你想在游戏或动画里快速模拟一块布料的飘动，不用手调物理参数，加载预训练模型就能跑出效果。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>把神经求解器做成独立可用的实现，还公布了训练代码和训练耗时，对做图形学和物理模拟的人来说是能上手复现的起点。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是研究代码，需要 Linux 加 NVIDIA 显卡和 CUDA 环境；扩展功能还在实验阶段，离产品级工具还有距离。</p></section>
-      <div class="detail-sheet-footer"><span>★ 1,819 · Python</span><a href="https://github.com/zhojyu/nedo" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
 </section>
 <div class="summary-section"><span class="eyebrow">今日结论</span><p>今天的主线是“把重东西搬到轻地方”：大模型搬进普通电脑，AI 机器人搬进日常聊天软件，iOS 搬进 Windows 窗口。新项目里量化数学和神经求解器偏学习向，值得收藏慢慢看。</p></div></div>
         <aside class="board-utilities">
-          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
-          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
           <div class="photos">
-            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 1"><img data-src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
           </div>
         </aside>
       </div>
 
-      <details class="date-picker-details"><summary>按日期查找</summary>
-    <div class="date-filter-container">
-      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
-        <option value="">年</option><option value="2026">2026</option>
-      </select>
-      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
-        <option value="">月</option>
-      </select>
-      <select id="daySelect" class="date-select">
-        <option value="">日</option>
-      </select>
-      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
-    </div>
-    <div id="availableDatesData" style="display:none;">["2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14"]</div>
-  </details>
+      <script type="application/json" id="availableDatesData">["2026-12-21","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22"]</script>
     </section>
   </main>
 
@@ -303,14 +309,17 @@
 
   <div class="library-overlay" id="libraryOverlay" hidden>
     <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
-      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
-      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
-      <div id="libraryPages"></div>
-      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
     </section>
   </div>
 
   <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
-  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+  <script src="../src/templates/script-v2.js?v=69b66676"></script>
 </body>
 </html>

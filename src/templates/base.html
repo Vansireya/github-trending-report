@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="academy">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +9,11 @@
     if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
     try {
       const theme = localStorage.getItem('github-radar-theme');
-      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
-    } catch (error) {
-      document.documentElement.dataset.theme = 'cream';
-    }
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>{{TITLE}}</title>
@@ -22,33 +23,28 @@
   <main class="board-shell">
     <section class="felt-board" aria-label="今日 GitHub 项目简报">
       <div class="board-topline">
-        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="{{REPORT_DATE}}">{{DATE_CN}}</time><span class="daily-thread">{{REPORT_HEADLINE}}</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="{{REPORT_DATE}}">{{DATE_CN}}</time><span class="daily-thread">{{REPORT_HEADLINE}}</span><span class="felt-daisy" aria-hidden="true"></span></div>
         <div class="board-controls">
           {{TODAY_LINK}}
           <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>{{REPORT_SCORE}}</strong><small>/100</small></div>
-          <div class="theme-picker">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
-            <div class="theme-menu" id="themeMenu" role="menu" hidden>
-              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
-            </div>
-          </div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
         </div>
       </div>
 
       <div class="board-layout">
         <div class="content" id="projectFeed">{{CONTENT}}</div>
         <aside class="board-utilities">
-          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
-          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
           <div class="photos">
-            <button type="button" aria-label="放大照片 1"><img src="{{ASSET_BASE_PATH}}corner-holiday.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 2"><img src="{{ASSET_BASE_PATH}}corner-rain.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 3"><img src="{{ASSET_BASE_PATH}}corner-reading.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 1"><img data-src="{{ASSET_BASE_PATH}}corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="{{ASSET_BASE_PATH}}corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="{{ASSET_BASE_PATH}}corner-reading.webp" alt="" decoding="async"></button>
           </div>
         </aside>
       </div>
 
-      <details class="date-picker-details"><summary>按日期查找</summary>{{DATE_SELECTOR_HTML}}</details>
+      <script type="application/json" id="availableDatesData">{{AVAILABLE_DATES_JSON}}</script>
     </section>
   </main>
 
@@ -59,10 +55,13 @@
 
   <div class="library-overlay" id="libraryOverlay" hidden>
     <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
-      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
-      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
-      <div id="libraryPages"></div>
-      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
     </section>
   </div>
 

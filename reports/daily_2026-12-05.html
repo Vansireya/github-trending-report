@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="academy">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,29 +9,25 @@
     if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
     try {
       const theme = localStorage.getItem('github-radar-theme');
-      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
-    } catch (error) {
-      document.documentElement.dataset.theme = 'cream';
-    }
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>GitHub 简报 - 2026年12月5日星期六</title>
-  <link rel="stylesheet" href="../src/templates/style-v2.css?v=5b76e2ef">
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=d8dddf23">
 </head>
 <body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-05">
   <main class="board-shell">
     <section class="felt-board" aria-label="今日 GitHub 项目简报">
       <div class="board-topline">
-        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-12-05">2026年12月5日星期六</time><span class="daily-thread">AI 代理工具链全面开花</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="2026-12-05">2026年12月5日星期六</time><span class="daily-thread">AI 代理工具链全面开花</span><span class="felt-daisy" aria-hidden="true"></span></div>
         <div class="board-controls">
           <a class="today-link" href="../index.html">← 返回今日</a>
           <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>82</strong><small>/100</small></div>
-          <div class="theme-picker">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
-            <div class="theme-menu" id="themeMenu" role="menu" hidden>
-              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
-            </div>
-          </div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
         </div>
       </div>
 
@@ -47,7 +43,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Shell</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -58,10 +53,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-mattpocock-skills">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">skills</a><p>一套日常工程用的代理技能，强调小巧、可组合、不接管流程，直接来自作者的 .agents 目录。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">skills</a>
+          <span class="detail-stars">⭐ 339,725</span>
+        </div>
+        <p>一套日常工程用的代理技能，强调小巧、可组合、不接管流程，直接来自作者的 .agents 目录。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>作者明确反对 GSD、BMAD、Spec-Kit 这类“拥有流程”的方案，认为它们让 bug 难以定位。这些技能面向真实应用开发，可搭配任意模型，安装后按需修改，适合想保留控制权的开发者。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 1 位，当前累计 339,725 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 339,725 · Shell</span><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -75,7 +74,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>C++</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -86,10 +84,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-bitcoin-bitcoin">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener noreferrer">bitcoin</a><p>比特币核心集成/暂存树，连接 P2P 网络并完整验证区块和交易，可选钱包和 GUI。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener noreferrer">bitcoin</a>
+          <span class="detail-stars">⭐ 91,093</span>
+        </div>
+        <p>比特币核心集成/暂存树，连接 P2P 网络并完整验证区块和交易，可选钱包和 GUI。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>这是比特币网络的参考实现，master 分支定期构建测试但不保证完全稳定，稳定版需看 release 分支标签。适合需要运行全节点或研究共识逻辑的开发者。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 2 位，当前累计 91,093 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 91,093 · C++</span><a href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -103,7 +105,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -114,10 +115,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-thesysdev-openui">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">openui</a><p>生成式 UI 的开放标准，围绕紧凑的流式语言 OpenUI Lang 构建，比 JSON 少用最多 67% token。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">openui</a>
+          <span class="detail-stars">⭐ 17,385</span>
+        </div>
+        <p>生成式 UI 的开放标准，围绕紧凑的流式语言 OpenUI Lang 构建，比 JSON 少用最多 67% token。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它让模型输出结构化 UI 而非纯文本，提供 React、Vue、Svelte、Angular 运行时和内置组件库。适合想控制 token 成本并让模型流式渲染界面的团队，但生态尚在早期。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 3 位，当前累计 17,385 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 17,385 · TypeScript</span><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -133,7 +138,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -144,10 +148,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-andrewyng-openworker">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">openworker</a><p>桌面 AI 工作助手加 Harness SDK，可研究、写作、审代码，支持自带模型和本地 Ollama。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">openworker</a>
+          <span class="detail-stars">⭐ 20,498</span>
+        </div>
+        <p>桌面 AI 工作助手加 Harness SDK，可研究、写作、审代码，支持自带模型和本地 Ollama。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>桌面应用跑在本地，权限和审批可配置，命令可进 NVIDIA OpenShell 沙箱。Windows 构建尚未代码签名，SmartScreen 会警告；SDK 部分需另看 README。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 4 位，当前累计 20,498 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 20,498 · Python</span><a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -161,7 +169,6 @@
       </div>
       <div class="project-tags">
 
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -172,10 +179,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-universidade-livre-ciencia-da-computacao">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/Universidade-Livre/ciencia-da-computacao" target="_blank" rel="noopener noreferrer">ciencia-da-computacao</a><p>巴西葡萄牙语的计算机科学自学课程表，汇总各大学公开内容，按结构化课程组织。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/Universidade-Livre/ciencia-da-computacao" target="_blank" rel="noopener noreferrer">ciencia-da-computacao</a>
+          <span class="detail-stars">⭐ 21,347</span>
+        </div>
+        <p>巴西葡萄牙语的计算机科学自学课程表，汇总各大学公开内容，按结构化课程组织。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它不针对特定技术或就业技能，而是打基础，适合有自律和良好学习习惯、需要社区支持的自学者。内容以葡语为主，非葡语用户使用门槛较高。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 5 位，当前累计 21,347 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 21,347</span><a href="https://github.com/Universidade-Livre/ciencia-da-computacao" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -189,7 +200,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Kotlin</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -200,10 +210,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-ravindu644-droidspaces-oss">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/ravindu644/Droidspaces-OSS" target="_blank" rel="noopener noreferrer">Droidspaces-OSS</a><p>Android 和 Linux 上的轻量 LXC 式容器运行时，一个约 450KB 的静态二进制跑完整发行版。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/ravindu644/Droidspaces-OSS" target="_blank" rel="noopener noreferrer">Droidspaces-OSS</a>
+          <span class="detail-stars">⭐ 3,162</span>
+        </div>
+        <p>Android 和 Linux 上的轻量 LXC 式容器运行时，一个约 450KB 的静态二进制跑完整发行版。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>容器在宿主内核上启动自己的 init（systemd、OpenRC 等），无模拟无虚拟机，程序原生速度。需要 root 的 Android 或 Linux PC，适合想在手机上跑完整 Linux 或嵌套 Docker 的人。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 6 位，当前累计 3,162 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 3,162 · Kotlin</span><a href="https://github.com/ravindu644/Droidspaces-OSS" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -219,7 +233,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -230,10 +243,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-bittersecurity-decepticon">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">Decepticon</a><p>面向红队的自主黑客代理，用 Docker Compose 拉起管理平面和终端 CLI，按需启动专项工作负载。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">Decepticon</a>
+          <span class="detail-stars">⭐ 7,286</span>
+        </div>
+        <p>面向红队的自主黑客代理，用 Docker Compose 拉起管理平面和终端 CLI，按需启动专项工作负载。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它集成 LiteLLM、PostgreSQL、Neo4j、LangGraph 和沙箱，支持 BloodHound、Sliver C2 等按需拉起。适合自建红队演练环境，但依赖较多，云版本是商业产品。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 7 位，当前累计 7,286 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 7,286 · Python</span><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -247,7 +264,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -258,40 +274,30 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-infisical-infisical">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">infisical</a><p>开源安全基础设施平台，集中管理密钥、证书、特权访问和 AI 代理访问。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">infisical</a>
+          <span class="detail-stars">⭐ 31,460</span>
+        </div>
+        <p>开源安全基础设施平台，集中管理密钥、证书、特权访问和 AI 代理访问。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>提供密钥版本、时点恢复、轮换和同步到 GitHub、Vercel、AWS 等，适合想统一 DevSecOps 密钥管理的团队。功能面广，自托管需评估运维成本。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 8 位，当前累计 31,460 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 31,460 · TypeScript</span><a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
 </section><div class="summary-section"><span class="eyebrow">今日结论</span><p>代理工具正从“能跑”转向“可控、可组合、可审计”，但多数项目仍处早期，安装前先看清权限和依赖边界。</p></div></div>
         <aside class="board-utilities">
-          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
-          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
           <div class="photos">
-            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 1"><img data-src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
           </div>
         </aside>
       </div>
 
-      <details class="date-picker-details"><summary>按日期查找</summary>
-    <div class="date-filter-container">
-      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
-        <option value="">年</option><option value="2026">2026</option>
-      </select>
-      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
-        <option value="">月</option>
-      </select>
-      <select id="daySelect" class="date-select">
-        <option value="">日</option>
-      </select>
-      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
-    </div>
-    <div id="availableDatesData" style="display:none;">["2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14"]</div>
-  </details>
+      <script type="application/json" id="availableDatesData">["2026-12-21","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22"]</script>
     </section>
   </main>
 
@@ -302,14 +308,17 @@
 
   <div class="library-overlay" id="libraryOverlay" hidden>
     <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
-      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
-      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
-      <div id="libraryPages"></div>
-      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
     </section>
   </div>
 
   <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
-  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+  <script src="../src/templates/script-v2.js?v=69b66676"></script>
 </body>
 </html>

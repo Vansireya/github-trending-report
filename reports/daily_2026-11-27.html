@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="academy">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,29 +9,25 @@
     if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
     try {
       const theme = localStorage.getItem('github-radar-theme');
-      document.documentElement.dataset.theme = ['cream', 'sage', 'blue', 'pink'].includes(theme) ? theme : 'cream';
-    } catch (error) {
-      document.documentElement.dataset.theme = 'cream';
-    }
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6a088'/%3E%3Cpath d='M18 35c0-10 7-18 16-18s16 8 16 18v12H18z' fill='%23fff8ef'/%3E%3Ccircle cx='28' cy='34' r='2'/%3E%3Ccircle cx='40' cy='34' r='2'/%3E%3C/svg%3E">
   <title>GitHub 简报 - 2026年11月27日星期五</title>
-  <link rel="stylesheet" href="../src/templates/style-v2.css?v=5b76e2ef">
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=d8dddf23">
 </head>
 <body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-11-27">
   <main class="board-shell">
     <section class="felt-board" aria-label="今日 GitHub 项目简报">
       <div class="board-topline">
-        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub<br>日 报</a><span class="date-pin" aria-hidden="true"></span><time datetime="2026-11-27">2026年11月27日星期五</time><span class="daily-thread">Agent 技能包与工具链集中爆发</span><span class="felt-daisy" aria-hidden="true">✿</span></div>
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="2026-11-27">2026年11月27日星期五</time><span class="daily-thread">Agent 技能包与工具链集中爆发</span><span class="felt-daisy" aria-hidden="true"></span></div>
         <div class="board-controls">
           <a class="today-link" href="../index.html">← 返回今日</a>
           <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>82</strong><small>/100</small></div>
-          <div class="theme-picker">
-            <button class="theme-toggle" id="themeToggle" type="button" aria-label="选择配色" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">✿</button>
-            <div class="theme-menu" id="themeMenu" role="menu" hidden>
-              <button type="button" role="menuitemradio" data-theme-choice="cream">奶油日记</button><button type="button" role="menuitemradio" data-theme-choice="sage">森林来信</button><button type="button" role="menuitemradio" data-theme-choice="blue">雨天书房</button><button type="button" role="menuitemradio" data-theme-choice="pink">桃子手帐</button>
-            </div>
-          </div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
         </div>
       </div>
 
@@ -47,7 +43,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -58,10 +53,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-elementalsouls-claude-bughunter">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">Claude-BugHunter</a><p>给 Claude Code 装上一整套漏洞狩猎技能包，85 个技能、16 个斜杠命令，外加 681 条已披露报告模式。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">Claude-BugHunter</a>
+          <span class="detail-stars">⭐ 24,951</span>
+        </div>
+        <p>给 Claude Code 装上一整套漏洞狩猎技能包，85 个技能、16 个斜杠命令，外加 681 条已披露报告模式。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它把方法论、Web 应用狩猎、企业身份与基础设施攻击矩阵分层堆叠，并强调保持授权范围。适合授权红队和 Bug Bounty 场景，但技能数量庞大，实际效果取决于使用者能否正确编排和验证。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 1 位，当前累计 24,951 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 24,951 · Python</span><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -75,7 +74,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Shell</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -86,10 +84,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-obra-superpowers">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">superpowers</a><p>一套让编码 Agent 先追问需求、再拆规格、最后按计划写代码的完整开发方法论。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">superpowers</a>
+          <span class="detail-stars">⭐ 327,670</span>
+        </div>
+        <p>一套让编码 Agent 先追问需求、再拆规格、最后按计划写代码的完整开发方法论。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它不急着让 Agent 写代码，而是先逼出规格、分块确认设计，再生成连“没品味的初级工程师”都能执行的实现计划。适合想约束 Agent 随意发挥的团队，但流程偏重，小任务可能显得繁琐。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 2 位，当前累计 327,670 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 327,670 · Shell</span><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -103,7 +105,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -114,10 +115,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-hkuds-cli-anything">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener noreferrer">CLI-Anything</a><p>试图把任何软件都包装成 Agent 可调用的 CLI，让 AI 通过命令行操作 CAD、3D 场景等真实工具。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener noreferrer">CLI-Anything</a>
+          <span class="detail-stars">⭐ 66,521</span>
+        </div>
+        <p>试图把任何软件都包装成 Agent 可调用的 CLI，让 AI 通过命令行操作 CAD、3D 场景等真实工具。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>项目提供 CLI-Hub 来浏览和安装社区构建的 CLI，并展示 Agent 用生成 CLI 产出 CAD 构建、3D 场景、字幕等制品的演示。核心限制在于每个软件的 CLI 封装质量和覆盖范围参差不齐。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 3 位，当前累计 66,521 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 66,521 · Python</span><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -133,7 +138,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>Python</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -144,10 +148,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-jingyaogong-minimind">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener noreferrer">minimind</a><p>用 3 块钱 GPU 租用成本和 2 小时，从零训出一个 64M 的超小语言模型。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener noreferrer">minimind</a>
+          <span class="detail-stars">⭐ 71,830</span>
+        </div>
+        <p>用 3 块钱 GPU 租用成本和 2 小时，从零训出一个 64M 的超小语言模型。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>项目把预训练、SFT、LoRA、DPO、PPO/GRPO 等全链路代码用原生 PyTorch 从零实现，不依赖高层抽象，还扩展到视觉和多模态变体。适合想亲手拆开 LLM 黑盒的人，但 64M 规模离实用产品很远。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 4 位，当前累计 71,830 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 71,830 · Python</span><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -161,7 +169,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -172,10 +179,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-cursor-plugins">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">plugins</a><p>Cursor 官方插件规范与首批官方插件集合，每个插件都是带 manifest 的独立目录。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">plugins</a>
+          <span class="detail-stars">⭐ 19,837</span>
+        </div>
+        <p>Cursor 官方插件规范与首批官方插件集合，每个插件都是带 manifest 的独立目录。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>仓库里能看到教学、持续学习、团队工具包、安全审计等插件，其中 Thermos 主打深度安全与正确性审查。它更像是 Cursor 插件生态的样板间，实际价值取决于后续社区插件是否跟进。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 5 位，当前累计 19,837 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 19,837 · TypeScript</span><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -189,7 +200,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>TypeScript</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -200,10 +210,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-firecrawl-firecrawl">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">firecrawl</a><p>把网站抓成干净 Markdown 的知识基础设施，现在还能以单二进制在本地跑并充当 MCP 服务器。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">firecrawl</a>
+          <span class="detail-stars">⭐ 211,128</span>
+        </div>
+        <p>把网站抓成干净 Markdown 的知识基础设施，现在还能以单二进制在本地跑并充当 MCP 服务器。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>Firecrawl Local 不需要数据库、队列或容器，适合给 Agent 喂网页内容；云端版则额外提供搜索和 550+ 数据提供商。自托管全栈需要自己维护队列、worker 和数据库，运维成本不低。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 6 位，当前累计 211,128 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 211,128 · TypeScript</span><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
@@ -219,7 +233,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>C</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -230,10 +243,14 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-nginx-nginx">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/nginx/nginx" target="_blank" rel="noopener noreferrer">nginx</a><p>NGINX 官方开源仓库，Web 服务器、负载均衡、反向代理和内容缓存的老牌底座。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/nginx/nginx" target="_blank" rel="noopener noreferrer">nginx</a>
+          <span class="detail-stars">⭐ 33,557</span>
+        </div>
+        <p>NGINX 官方开源仓库，Web 服务器、负载均衡、反向代理和内容缓存的老牌底座。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>README 面向新手梳理了模块、配置、运行时和安装流程，也覆盖 TLS、限流、缓存等常见场景。它出现在趋势榜上更多是基础设施工位的日常存在，而非新变化。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 7 位，当前累计 33,557 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 33,557 · C</span><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>
@@ -247,7 +264,6 @@
       </div>
       <div class="project-tags">
         <span class="language-tag"><i></i>C++</span>
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -258,40 +274,30 @@
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="project-openvinotoolkit-openvino">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener noreferrer">openvino</a><p>Intel 主导的推理优化与部署工具包，支持从 PyTorch、TensorFlow、ONNX 到 Hugging Face 模型的转换部署。</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener noreferrer">openvino</a>
+          <span class="detail-stars">⭐ 12,848</span>
+        </div>
+        <p>Intel 主导的推理优化与部署工具包，支持从 PyTorch、TensorFlow、ONNX 到 Hugging Face 模型的转换部署。</p>
       </div>
       <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它覆盖 CPU、Intel GPU 和 NPU，强调边缘到云的广泛平台兼容。实际选型时要注意硬件绑定较深，非 Intel 加速器上的收益有限。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它今天进入精选第 8 位，当前累计 12,848 Star。排名只能说明当下关注度，真正是否值得继续了解，还要结合上面的用途和你的实际需要。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>如果它正好对应你的工作场景，可以继续查看仓库的安装条件、最近提交和 Issues，再判断是否值得投入时间。</p></section>
-      <div class="detail-sheet-footer"><span>★ 12,848 · C++</span><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article></div>
 </section><div class="summary-section"><span class="eyebrow">今日结论</span><p>今天最值得看的是 Agent 技能包开始从“提示词合集”走向带方法论、带审计痕迹的工程化封装；但技能越多，越考验宿主和用户的编排能力，别把数量当质量。</p></div></div>
         <aside class="board-utilities">
-          <button class="random-history-button" id="randomHistoryButton" type="button"><span aria-hidden="true">↝</span><strong>翻到另一天</strong><i aria-hidden="true">⚄</i><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
-          <button class="favorites-pocket" id="libraryOpen" type="button" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
           <div class="photos">
-            <button type="button" aria-label="放大照片 1"><img src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 2"><img src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
-            <button type="button" aria-label="放大照片 3"><img src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 1"><img data-src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
           </div>
         </aside>
       </div>
 
-      <details class="date-picker-details"><summary>按日期查找</summary>
-    <div class="date-filter-container">
-      <select id="yearSelect" class="date-select" onchange="updateMonthOptions()">
-        <option value="">年</option><option value="2026">2026</option>
-      </select>
-      <select id="monthSelect" class="date-select" onchange="updateDayOptions()">
-        <option value="">月</option>
-      </select>
-      <select id="daySelect" class="date-select">
-        <option value="">日</option>
-      </select>
-      <button class="view-history-btn" onclick="goToHistoryReport()">✓</button>
-    </div>
-    <div id="availableDatesData" style="display:none;">["2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14"]</div>
-  </details>
+      <script type="application/json" id="availableDatesData">["2026-12-21","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22"]</script>
     </section>
   </main>
 
@@ -302,14 +308,17 @@
 
   <div class="library-overlay" id="libraryOverlay" hidden>
     <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
-      <header class="library-header"><h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2><button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button></header>
-      <div class="library-body"><div class="library-list" id="libraryList"></div><article class="library-preview" id="libraryDetail"><p>从左边选一张收藏纸条看看。</p></article></div>
-      <div id="libraryPages"></div>
-      <button class="library-export" id="libraryExport" type="button">⇩ 导出收藏为 Markdown</button>
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
     </section>
   </div>
 
   <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
-  <script src="../src/templates/script-v2.js?v=07199d44"></script>
+  <script src="../src/templates/script-v2.js?v=69b66676"></script>
 </body>
 </html>

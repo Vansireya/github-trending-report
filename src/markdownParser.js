@@ -311,7 +311,6 @@ function generateProjectCard(projectData) {
       </div>
       <div class="project-tags">
         ${language ? `<span class="language-tag"><i></i>${language}</span>` : ''}
-        <span class="appearance-tag" hidden></span>
       </div>
     </div>
     <div class="project-actions">
@@ -322,10 +321,14 @@ function generateProjectCard(projectData) {
   <template class="project-detail-template">
     <div class="detail-sheet-content" id="${cardId}">
       <div class="detail-sheet-heading">
-        <div><a class="detail-project-name" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a><p>${summary}</p></div>
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="${url}" target="_blank" rel="noopener noreferrer">${displayName}</a>
+          <span class="detail-stars">⭐ ${stars}</span>
+        </div>
+        <p>${summary}</p>
       </div>
       ${hasDetails ? detailSections.map(section => `<section class="detail-section detail-section--${section[2]}"><h3>${section[0]}</h3><p>${section[1]}</p></section>`).join('') : '<p class="detail-empty">目前公开资料不多，先保留观察。</p>'}
-      <div class="detail-sheet-footer"><span>★ ${stars}${language ? ` · ${language}` : ''}</span><a href="${url}" target="_blank" rel="noopener noreferrer">在 GitHub 查看 ↗</a></div>
     </div>
   </template>
 </article>`;

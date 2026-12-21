@@ -24,6 +24,11 @@ test('converts the current paragraph report format into a project card', () => {
 
   assert.match(html, /class="project-card\b/);
   assert.match(html, /项目摘要/);
+  const detail = html.match(/<template class="project-detail-template">([\s\S]*?)<\/template>/)[1];
+  assert.equal(detail.match(/<a /g).length, 1);
+  assert.match(detail, /detail-project-name[^>]+href="https:\/\/github.com\/owner\/repo"/);
+  assert.match(detail, /class="detail-title">\s*<a [^>]+>[^<]+<\/a>\s*<span class="detail-stars">⭐ 123<\/span>/);
+  assert.doesNotMatch(detail, /detail-sheet-footer|appearance-tag|在 GitHub 查看/);
   assert.match(html, /rel="noopener noreferrer"/);
   assert.match(html, /总结仍应保留/);
 });
