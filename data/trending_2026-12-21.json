@@ -1,0 +1,385 @@
+[
+  {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "stars": "7,170",
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "launch-video",
+      "motion-design",
+      "remotion"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 3
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 3017,
+      "starGrowthRate": 0.726,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 73,
+      "new": 29,
+      "discovery": 6
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 73,
+    "selectionReasons": [
+      "Daily Trending 第 3 名",
+      "Weekly Trending 第 6 名",
+      "较上次记录增长 3017 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits **Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact. Codex and Claude Code plugins Both plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`. **Codex CLI** · Run these commands in your terminal. **Claude Code** · Run these commands one at a time inside Claude Code. Rendering locally **Tools** · The direction guides work with your renderer. The bundled"
+  },
+  {
+    "name": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "stars": "4,520",
+    "language": "Python",
+    "topics": [
+      "3dmm",
+      "digital-human",
+      "gnm",
+      "parametric-model"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 4520,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 59,
+      "new": 30,
+      "discovery": 44
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 59,
+    "selectionReasons": [
+      "Daily Trending 第 1 名",
+      "近 30 天首次发现",
+      "较上次记录增长 4520 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently includes **GNM Head**, our high-fidelity statistical 3D model of the human head, and **GNM Prediction**, our monocular inference and fitting suite. The ecosystem is released under the Apache 2.0 permissive license suitable for both non-commercial and commercial applications. News - [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage! - [2026-07-28]: Offici"
+  },
+  {
+    "name": "SnailSploit/Claude-Red",
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "stars": "13,047",
+    "language": "Python",
+    "topics": [
+      "claude-ai",
+      "claude-pt",
+      "claude-skills",
+      "redteam",
+      "redteam-tools",
+      "skills"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 13047,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "security",
+    "scores": {
+      "hot": 52,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 52,
+    "selectionReasons": [
+      "Daily Trending 第 9 名",
+      "近 30 天首次发现",
+      "较上次记录增长 13047 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "claude-red **Offensive security skills for Claude — drop-in `SKILL.md` files that turn Claude into a context-aware red team operator.** Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing Overview `claude-red` is a curated library of offensive security skills for the Claude Skills system. Each skill is a structured `SKILL.md` file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on demand based on conversational triggers — you don't pay context for skills you aren't using. **Use cases:** authorized red team engagements, bug bounty triage, security research, CTF preparation, operator training, and methodical attack surface exploration. **for our actual research using skills -> https://snailsploit.com** Quickstart Claude Skills System (Recommended) Claude auto-loads matching skills based on conversational triggers (e.g., mentioning SQL injection loads `offensive-sqli`). To in"
+  },
+  {
+    "name": "RitOnchain/opentick",
+    "url": "https://github.com/RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "stars": "1,046",
+    "language": "HTML",
+    "topics": [
+      "anthropic",
+      "rattle",
+      "self-hosted",
+      "tradingview-alternative"
+    ],
+    "createdAt": "2026-12-19T18:23:00Z",
+    "updatedAt": "2026-12-21T03:33:43Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 25
+      }
+    ],
+    "signals": {
+      "ageDays": 2,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1046,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 15,
+      "new": 82,
+      "discovery": 65
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 82,
+    "selectionReasons": [
+      "创建约 2 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1046 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** OpenTick in numbers | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market stat"
+  },
+  {
+    "name": "yushu-ing/MacOverseas",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+    "stars": "1,176",
+    "language": "Swift",
+    "topics": [
+      "cat-app",
+      "liquid-glass",
+      "macos",
+      "swiftui"
+    ],
+    "createdAt": "2026-12-16T07:40:07Z",
+    "updatedAt": "2026-12-21T03:15:42Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 22
+      }
+    ],
+    "signals": {
+      "ageDays": 5,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1176,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 15,
+      "new": 78,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 78,
+    "selectionReasons": [
+      "创建约 5 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1176 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "> [!IMPORTANT] > **千问桥接（Siri 使用任何模型）目前仍为公开测试版。** Bug 反馈请提交 Issue，代码修复欢迎提交 PR；垃圾灌水 PR 会被直接拉黑。 Mac解锁助手（MacOverseas） 简体中文 · 日本語 · English **原生 macOS 跨区 Apple 生态体检与解锁启动台。** Native macOS unlock tool to diagnose &amp; **unlock** Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge, Apple News, Global Maps &amp; iCloud+ Private Relay. 开机免密码只读体检 · 内置跨区定位与硬件区码解锁 · 原生 Liquid Glass 质感 · 支持简体中文 / 日本語 / English 支持 Apple Silicon（M 系列）与 Intel 芯片 · 需 macOS 13 及以上（macOS 26+ 自动启用液态玻璃） ※ Siri AI / Apple 智能 、 ChatGPT 扩展 与 Siri 使用任何模型 受苹果硬件限制仅支持 Apple Silicon（M 系列） ，Intel 芯片无法解锁，仅支持 Apple News / 国际版地图等其余 5 项免 SIP 外区功能。 📦 全部版本 / ZIP · 💬 问题反馈 · ✨ 8 大解锁场景 · 🚀 快速上手 · 🛡 权限与隐私 问题反馈与交流 使用中遇到问题、有功能建议或想交流折腾心得，**优先推荐通过 QQ 频道反馈**（方便贴图排查、响应最快），也可以通过微信公众号、X（Twitter）或直接提交 GitHub Issue 联系小宇： 微信公众号 扫码关注 · 教程更新与留言反馈 QQ 频道 · 优先推荐 小宇黑科技 · 频道号 XiaoyuBoi001 在线直达渠道 动态 / 私信交流 · Bug 与需求追踪 > [!IMPORTANT] > **首次打开提示「已损坏」或「无法验证开发者」？** > 本软件免费开源、采用 Ad-hoc 本地签名（未购买付费 Apple 开发者公证），被系统拦截属于正常现象；**macOS 15 起仅靠右键打开已无法放行**，按下面任一方式操作一次即可： > - **方式一（终端一行，最快）**：把解压后的 `Mac解锁助手.app` 拖入「应用程序」，在终端执行： > > - **方式二（系统设置）**：先双击打开一次并点「完成」，再前往 **系统设置 → 隐私与安全性** 拉到底部，点击 **「仍要打开」**（或 **「允许」**）并验证密码。 > - **覆盖升级提示**：从旧版 `Mac外区伴侣.app` 升级可直接删除"
+  },
+  {
+    "name": "khanhduytran0/3uFPSync",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "stars": "1,696",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-19T10:07:18Z",
+    "updatedAt": "2026-12-21T03:32:48Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "ageDays": 2,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1696,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 76,
+      "discovery": 50
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 76,
+    "selectionReasons": [
+      "创建约 2 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1696 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "3uFPSync Goal: reuse 3uTools' own device-registration/AirFair sync service to allow permasigning of delisted apps (for example, LocalDevVPN) by moving a re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`. Files - `run.py` — runtime sync flow. - `requirements.txt` — Python dependencies. - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential, `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`). - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside this repository in sibling `../3uFairPlaySyncResearch/`. - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not included in the repository. Setup Requires Python 3.10+ (tested with Python 3.13). Usage Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device): The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request. c1f2 credential and re-personalized IPA The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential: This is the credential used by 3uTools. `Runner.app`'s SINF decodes with it and carries the matching de"
+  },
+  {
+    "name": "DeepCybo-PhysAI/360-JEPA",
+    "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+    "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+    "stars": "1,181",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-11T08:45:47Z",
+    "updatedAt": "2026-12-21T03:23:05Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 21
+      }
+    ],
+    "signals": {
+      "ageDays": 10,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1181,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "learning",
+    "scores": {
+      "hot": 15,
+      "new": 64,
+      "discovery": 50
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 50,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 1181 Star"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "Latent Prediction Is All You Need Yao&nbsp;Zhang 1,2,8 &nbsp; Shijie&nbsp;Lian 2,3,8 &nbsp; Bin&nbsp;Yu 2,4,8 &nbsp; Haishan&nbsp;Liu 2,5,8 &nbsp; Changti&nbsp;Wu 2,6,8 &nbsp; Hang&nbsp;Phung 9 &nbsp; Zheng&nbsp;Hu 2 &nbsp; Ruoqi&nbsp;Yang 2,8,10 &nbsp; Tao&nbsp;Luo 8,11 &nbsp; Kai&nbsp;Hu 8 &nbsp; Yichao&nbsp;Du 8 &nbsp; Zhirui&nbsp;Zhang 8 &nbsp; Zhaoyang&nbsp;Zeng 8 &nbsp; Yu&nbsp;Wu 1,† &nbsp; Kai&nbsp;Chen 2,7,8,† 1 Wuhan University &nbsp;&nbsp; 2 Zhongguancun Academy 3 Huazhong University of Science and Technology &nbsp;&nbsp; 4 Harbin Institute of Technology 5 Nanjing University &nbsp;&nbsp; 6 East China Normal University 7 Zhongguancun Institute of Artificial Intelligence &nbsp;&nbsp; 8 DeepCybo 9 SCUT &nbsp;&nbsp; 10 BUAA &nbsp;&nbsp; 11 ZJU † Corresponding authors Contents Overview · Method · Results · 360RepBench · Citation · Code Installation · Checkpoints · Feature Extraction · Training · Evaluation · License 🔥 News **December 18, 2026** - 🚀 **Code release** · Train an encoder or extract dense features with a pretrained model. - 🤗 **Model weights** · Three ViT-L/16 checkpoints are available on Hugging Face, including the MTPano-140k variant. - 🖼️ **PanoEnhance-10K*"
+  },
+  {
+    "name": "immich-app/immich",
+    "url": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "stars": "123,068",
+    "language": "TypeScript",
+    "topics": [
+      "backup-tool",
+      "flutter",
+      "google-photos",
+      "google-photos-alternative",
+      "javascript",
+      "mobile-app",
+      "nestjs",
+      "nodejs"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 11
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 123068,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 50,
+      "new": 30,
+      "discovery": 44
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 44,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 123068 Star",
+      "隐私与本地运行"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം > [!WARNING] > ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! > > [!NOTE] > You can find the main documentation, including installation guides, at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - Translations - Contributing Demo Access the demo here. For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. Login credentials | Email | Password | | demo@immich.app | demo | Features | Features | Mobile | Web | | Upload and view videos and photos | Yes | Yes | | Auto backup when the app is opened | Yes | N/A | | Prevent duplication of assets | Yes | Yes | | Selective album(s) for backup | Yes | N/A | | Download photos and videos to local device | Yes | Yes | | Multi-user support | Yes | Yes | | Album and Shared albums | Yes | Yes | | Scrubbable/draggable scrollbar | Yes | Yes | | Support raw formats | Yes | Yes | | Metadata view (EXIF, map) | Yes "
+  }
+]
