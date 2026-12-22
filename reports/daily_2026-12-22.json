@@ -1,0 +1,445 @@
+{
+  "title": "让编码代理拍片、给 AI 训练造存储、给安卓藏环境",
+  "opening": "今天最显眼的是 Cinetic：把“让编码代理拍一支发布短片”做成了可安装的技能包，交付的是影片和可改的代码，而不是一次性成片。另一头，DeepSeek 的 3FS 首次进入视野，它把 AI 训练和推理的存储问题当成正经系统工程来做，值得单独看一眼。",
+  "score": 71,
+  "projects": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": "9,248",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 2
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 2
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 2078,
+        "starGrowthRate": 0.29,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 72,
+        "new": 11,
+        "discovery": 0
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 72,
+      "selectionReasons": [
+        "Daily Trending 第 2 名",
+        "Weekly Trending 第 2 名",
+        "较上次记录增长 2078 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits **Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a `.skill` file. Pick one. Keep the folder name and contents intact. Codex and Claude Code plugins Both plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using `cinetic`. **Codex CLI** · Run these commands in your terminal. **Claude Code** · Run these commands one at a time inside Claude Code. Rendering locally **Tools** · The direction guides work with your renderer. The bundled",
+      "summary": "给编码代理装上一套拍片技能，输入发布或功能演示的简报，就能产出带配乐和字幕的短片，还附上可继续修改的代码。",
+      "problem": "它是给编码代理用的动作设计技能包，配套的 Cinetic Studio 让代理写脚本、做动画、按音乐剪辑并检查导出结果。渲染走 Remotion，最终交付影片和源码，而不是不可改的视频文件。",
+      "explanation": "它是给编码代理用的动作设计技能包，配套的 Cinetic Studio 让代理写脚本、做动画、按音乐剪辑并检查导出结果。渲染走 Remotion，最终交付影片和源码，而不是不可改的视频文件。",
+      "example": "想给新功能做一支一分钟演示片，把需求丢给代理，等它出片后直接在代码里改字幕、换镜头和配乐。",
+      "why": "它把“视频制作”拆成代理能执行、人能改的代码流程，交付物可编辑这一点比成片本身更有意思。",
+      "caveat": "属于技能包而非独立成品，需要配合 Codex 或 Claude Code 一类代理使用，本地渲染也要装好相应工具链。"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": "11,737",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 14
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 8
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 11737,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 68,
+        "new": 30,
+        "discovery": 30
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 68,
+      "selectionReasons": [
+        "Daily Trending 第 14 名",
+        "Weekly Trending 第 8 名",
+        "近 30 天首次发现"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Fire-Flyer File System (3FS) > [!NOTE] > Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner. - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about. - **File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywh",
+      "summary": "面向 AI 训练和推理场景的分布式文件系统，把成千上万块固态硬盘和大量存储节点的吞吐拼成一层共享存储。",
+      "problem": "它用分离式架构把存储资源池化，应用不必关心数据落在哪台机器；元数据服务无状态，强一致靠 CRAQ 链式复制保证。vnext 分支还加了纠删码和专门的 KVCache 客户端。",
+      "explanation": "它用分离式架构把存储资源池化，应用不必关心数据落在哪台机器；元数据服务无状态，强一致靠 CRAQ 链式复制保证。vnext 分支还加了纠删码和专门的 KVCache 客户端。",
+      "example": "训练集群里几十台机器同时读同一批数据集和模型缓存，不用各自复制一份，也不用为数据位置写特殊逻辑。",
+      "why": "AI 基础设施的存储层长期缺开源参考实现，它把强一致、纠删码和缓存直连放在同一套设计里，值得研究。",
+      "caveat": "是重型基础设施项目，部署依赖 RDMA 网络和事务型键值存储，个人开发者基本只能读代码和架构。"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": "4,277",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 1189,
+        "starGrowthRate": 0.385,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 49,
+        "new": 19,
+        "discovery": 11
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 49,
+      "selectionReasons": [
+        "Daily Trending 第 4 名",
+        "较上次记录增长 1189 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. OpenHack does two things: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks. Scan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review. Install On macOS or Linux: The installer currently selects **v2.1.1**. It detects your OS and processor, downloads the matching GitHub release archive, verifies its SHA-256 checksum, and installs `openhack` in `~/.local/bin`. License notices are preserved in `~/.local/bin/openhack-licenses`. It needs no sudo, does not modify shell profiles",
+      "summary": "本地运行的 AI 安全扫描器，既能读源码找漏洞，也能在隔离环境里对已授权的网站做渗透测试，结果留在本机。",
+      "problem": "源码扫描会先梳理代码结构，再分派定向审查，对每个候选问题单独质疑和取证；渗透测试在 Docker 沙箱里从外部打，由另一个代理复现并写出验证脚本。",
+      "explanation": "源码扫描会先梳理代码结构，再分派定向审查，对每个候选问题单独质疑和取证；渗透测试在 Docker 沙箱里从外部打，由另一个代理复现并写出验证脚本。",
+      "example": "上线前想自查一遍自家网站，接上自己的 AI 服务商，跑完后在浏览器面板里逐条看确认的问题和复现步骤。",
+      "why": "把“找问题”和“证明问题”拆给不同代理互相校验，这个设计比单次扫描更接近真实审计流程。",
+      "caveat": "仍需自备 AI 服务商并上传代码片段或请求，且渗透测试只适用于你有明确授权的目标。"
+    },
+    {
+      "name": "aliumutidiz/frame-rust",
+      "url": "https://github.com/aliumutidiz/frame-rust",
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "stars": "1,254",
+      "language": "Rust",
+      "topics": [
+        "animated-wallpaper",
+        "cubism",
+        "desktop-app",
+        "desktop-wallpaper",
+        "directx12",
+        "dx12",
+        "live-wallpaper",
+        "live2d"
+      ],
+      "createdAt": "2026-12-13T16:05:35Z",
+      "updatedAt": "2026-12-22T05:04:31Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 23
+        }
+      ],
+      "signals": {
+        "ageDays": 9,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1254,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 72,
+        "discovery": 56
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 72,
+      "selectionReasons": [
+        "创建约 9 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1254 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "frame-rust Lightweight, open-source live wallpaper engine for Windows 10 &amp; 11 in Rust — Wallpaper Engine scenes, Live2D, video, web, and apps. - Plays **Wallpaper Engine scenes**, **videos**, **web pages**, **Live2D models**, and **Windows apps** behind your desktop icons (including Windows 11 24H2). - Uses a fraction of the RAM and prefers your integrated GPU so games stay unaffected. - Automatically pauses when a fullscreen/maximized app is active, on battery, or when the screen is locked. - Free, open-source, and self-contained — no extra runtimes or manual DLL setup required. Download & Requirements 1. Download **`frame-rust-*-win64-setup.msi`** (installer) or **`frame-rust-*-win64-portable.zip`** from **GitHub Releases**. 2. Run **`frame-rust.exe`** — hardware-accelerated video (`libmpv-2.dll`, LGPL-2.1) is bundled. | Content Type | Wallpaper Engine / Steam Required? | | **Video, Image, GIF, Web, Live2D (`.model3.json` / `.zip` / `.7z`), App (`.exe`), Free Sources** (Wallhaven, NASA, Wikimedia) | **No** — works standalone out of the box | | **YouTube URL Import & Stream** | **Optional external `yt-dlp`** — not bundled; install separately (e.g. `winget install yt-dlp.yt-dlp",
+      "summary": "Windows 上的开源动态壁纸引擎，能放视频、网页、Live2D 模型甚至应用窗口，内存占用小，还优先用核显。",
+      "problem": "用 Rust 写的桌面程序，支持 Wallpaper Engine 场景、视频、网页、Live2D 模型和 exe 窗口贴在图标后面。全屏或最大化应用、电池供电、锁屏时会自动暂停。",
+      "explanation": "用 Rust 写的桌面程序，支持 Wallpaper Engine 场景、视频、网页、Live2D 模型和 exe 窗口贴在图标后面。全屏或最大化应用、电池供电、锁屏时会自动暂停。",
+      "example": "把一段循环视频或一个会动的角色模型放在桌面图标后面，打游戏时它自动停下，不抢显卡。",
+      "why": "同类工具常被吐槽吃内存和抢显卡，它把“自动暂停”和“优先核显”写进默认行为，思路务实。",
+      "caveat": "仅支持 Windows 10/11，创建约九天，属于早期项目；YouTube 导入还需另装 yt-dlp。"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "stars": "1,272",
+      "language": "HTML",
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "createdAt": "2026-12-19T18:23:00Z",
+      "updatedAt": "2026-12-22T04:07:42Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 22
+        }
+      ],
+      "signals": {
+        "ageDays": 3,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 226,
+        "starGrowthRate": 0.216,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 8,
+        "new": 64,
+        "discovery": 41
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 64,
+      "selectionReasons": [
+        "创建约 3 天",
+        "较上次记录增长 226 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** OpenTick in numbers | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market stat",
+      "summary": "自托管的开源行情看板，单个可执行文件就能跑，带图表、指标、画线和模拟交易，不用注册也不用申请接口密钥。",
+      "problem": "用 Anthropic 的 Rattle 写成，整个终端界面和图表引擎是一个约 130KB 的 HTML 文件编进二进制，运行时零依赖。支持 8 个周期、8 种指标、11 种画线工具和回放。",
+      "explanation": "用 Anthropic 的 Rattle 写成，整个终端界面和图表引擎是一个约 130KB 的 HTML 文件编进二进制，运行时零依赖。支持 8 个周期、8 种指标、11 种画线工具和回放。",
+      "example": "想自己看几个市场的行情又不想登录第三方平台，拷一个文件运行，数据留在本地。",
+      "why": "把行情终端压到几 MB 内存、零依赖，还强调本地运行，对在意隐私和轻量的人有吸引力。",
+      "caveat": "创建仅三天，Rattle 语言生态很小；交易功能是模拟盘，不是可直接下单的成品。"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "stars": "1,997",
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-19T10:07:18Z",
+      "updatedAt": "2026-12-22T04:58:29Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 1
+        }
+      ],
+      "signals": {
+        "ageDays": 3,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 301,
+        "starGrowthRate": 0.177,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 9,
+        "new": 57,
+        "discovery": 26
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 57,
+      "selectionReasons": [
+        "创建约 3 天",
+        "较上次记录增长 301 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "3uFPSync Goal: reuse 3uTools' own device-registration/AirFair sync service to allow permasigning of delisted apps (for example, LocalDevVPN) by moving a re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`. Files - `run.py` — runtime sync flow. - `requirements.txt` — Python dependencies. - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential, `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`). - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside this repository in sibling `../3uFairPlaySyncResearch/`. - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not included in the repository. Setup Requires Python 3.10+ (tested with Python 3.13). Usage Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device): The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request. c1f2 credential and re-personalized IPA The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential: This is the credential used by 3uTools. `Runner.app`'s SINF decodes with it and carries the matching de",
+      "summary": "一段独立脚本，借用 3uTools 的设备注册服务，让已下架的应用重新装到 iOS 设备上并长期可用。",
+      "problem": "它复用 3uTools 的 AirFair 同步流程，把重新个性化过的安装包推到设备，从而绕开对 afsync 请求的逆向。仓库里带了一个测试用的安装包和运行脚本。",
+      "explanation": "它复用 3uTools 的 AirFair 同步流程，把重新个性化过的安装包推到设备，从而绕开对 afsync 请求的逆向。仓库里带了一个测试用的安装包和运行脚本。",
+      "example": "某个已从商店下架的工具还想继续用，手上有安装包和一台连着 USB 的 iPhone，就能试着装回去。",
+      "why": "它选择复用现成服务而不是硬逆向协议，路径更短，也顺带暴露了这类同步服务的可复用性。",
+      "caveat": "依赖第三方服务且涉及应用签名机制，属于实验性脚本，合规性和长期可用性都不保证。"
+    },
+    {
+      "name": "DeepCybo-PhysAI/360-JEPA",
+      "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+      "stars": "1,240",
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-11T08:45:47Z",
+      "updatedAt": "2026-12-22T04:56:05Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 24
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 59,
+        "starGrowthRate": 0.05,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "learning",
+      "scores": {
+        "hot": 8,
+        "new": 41,
+        "discovery": 26
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 26,
+      "selectionReasons": [
+        "较上次记录增长 59 Star"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "Latent Prediction Is All You Need Yao&nbsp;Zhang 1,2,8 &nbsp; Shijie&nbsp;Lian 2,3,8 &nbsp; Bin&nbsp;Yu 2,4,8 &nbsp; Haishan&nbsp;Liu 2,5,8 &nbsp; Changti&nbsp;Wu 2,6,8 &nbsp; Hang&nbsp;Phung 9 &nbsp; Zheng&nbsp;Hu 2 &nbsp; Ruoqi&nbsp;Yang 2,8,10 &nbsp; Tao&nbsp;Luo 8,11 &nbsp; Kai&nbsp;Hu 8 &nbsp; Yichao&nbsp;Du 8 &nbsp; Zhirui&nbsp;Zhang 8 &nbsp; Zhaoyang&nbsp;Zeng 8 &nbsp; Yu&nbsp;Wu 1,† &nbsp; Kai&nbsp;Chen 2,7,8,† 1 Wuhan University &nbsp;&nbsp; 2 Zhongguancun Academy 3 Huazhong University of Science and Technology &nbsp;&nbsp; 4 Harbin Institute of Technology 5 Nanjing University &nbsp;&nbsp; 6 East China Normal University 7 Zhongguancun Institute of Artificial Intelligence &nbsp;&nbsp; 8 DeepCybo 9 SCUT &nbsp;&nbsp; 10 BUAA &nbsp;&nbsp; 11 ZJU † Corresponding authors Contents Overview · Method · Results · 360RepBench · Citation · Code Installation · Checkpoints · Feature Extraction · Training · Evaluation · License 🔥 News **December 18, 2026** - 🚀 **Code release** · Train an encoder or extract dense features with a pretrained model. - 🤗 **Model weights** · Three ViT-L/16 checkpoints are available on Hugging Face, including the MTPano-140k variant. - 🖼️ **PanoEnhance-10K*",
+      "summary": "一套面向全景图像的表征学习方法和配套评测集，用潜空间预测来训练模型，并放出预训练权重供提取特征。",
+      "problem": "论文配套代码，主张“潜空间预测就够了”，提供训练编码器、用预训练模型提取稠密特征的流程，以及 360RepBench 评测基准和三个 ViT-L/16 检查点。",
+      "explanation": "论文配套代码，主张“潜空间预测就够了”，提供训练编码器、用预训练模型提取稠密特征的流程，以及 360RepBench 评测基准和三个 ViT-L/16 检查点。",
+      "example": "做全景图检索或场景理解的研究者，可以直接加载权重抽特征，再在自己的数据上微调。",
+      "why": "全景视觉的公开基准和权重都不多，它把方法、代码、权重和评测集一起放出，复现门槛低。",
+      "caveat": "是研究代码而非产品，需要 GPU 和机器学习背景，实际效果要自己跑评测才知道。"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "stars": "1,165",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy"
+      ],
+      "createdAt": "2026-12-11T22:53:47Z",
+      "updatedAt": "2026-12-22T04:41:26Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 27
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 5,
+        "starGrowth": 34,
+        "starGrowthRate": 0.03,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "security",
+      "scores": {
+        "hot": -20,
+        "new": 26,
+        "discovery": 17
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 17,
+      "selectionReasons": [
+        "较上次记录增长 34 Star",
+        "隐私与本地运行"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "Opusetta **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · English 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI 引擎（Miuix / Material 3 Expressive）。 > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块不足 4 MB、克制利落的体量。 界面预览 核心特性 - **8 组独立信号开关（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、时区、语言 / Configuration（时区与语言独立解耦，并内置 Google / Gemini 语言兼容豁免）、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。 - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。 - **无锁配置实时生效与双框架原生适配**：依托 `libxposed` API 102 服务通道，运行期配置基于无锁内存快照在目标进程内实时生效（零主线程 I/O 阻塞，仅修改 `Build.*` 静态机型字段需重启目标应用）；主页支持 **LSPosed** 与 **Vector** 双向秒级激活状态检测、框架名称自动识别与一键作用域管理。 - **本机 IP 与环境体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区，并内置**伴随域名路由规则一键导出（Clash · Mihomo / Sing-box / v2rayNG）**；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。 - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支",
+      "summary": "安卓上的设备环境伪装模块，能分别改写运营商、时区、定位、机型和网络痕迹，让对地区敏感的应用看到另一套环境。",
+      "problem": "基于 LSPosed 的 libxposed API 102 构建，提供八组独立信号开关并支持按应用覆写。冷启动前会检查环境是否泄露，检测到高风险就断网拦截，配置改动实时生效。",
+      "explanation": "基于 LSPosed 的 libxposed API 102 构建，提供八组独立信号开关并支持按应用覆写。冷启动前会检查环境是否泄露，检测到高风险就断网拦截，配置改动实时生效。",
+      "example": "某个客户端对所在地区和网络环境很敏感，想让它稳定看到预设的地区信息，又不想改系统设置。",
+      "why": "把“启动前熔断”和按应用独立覆写做进模块，比单纯改几个系统字段更完整，也更能看出这类需求的真实痛点。",
+      "caveat": "需要已 root 并安装 LSPosed 或 Vector 框架，属于折腾型工具，改机型字段还要重启目标应用。"
+    }
+  ],
+  "closing": "今天这批项目里，Cinetic 把代理能力落到了具体交付物上，3FS 则提醒人 AI 的瓶颈常在存储层。其余多是解决具体麻烦的小工具，按需取用即可。"
+}
