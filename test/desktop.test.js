@@ -4,6 +4,17 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { renderPage } = require('../src/rendering/pageRenderer');
 
+test('index and history embed the pink cat favicon', () => {
+  for (const isIndex of [true, false]) {
+    const html = renderPage('', '2026-12-09', { isIndex, generateRanking: false });
+    const icons = [...html.matchAll(/<link rel="icon" href="data:image\/svg\+xml,([^"]+)"/g)];
+    assert.equal(icons.length, 1);
+    const svg = decodeURIComponent(icons[0][1]);
+    assert.match(svg, /#ed88aa/);
+    assert.equal(svg.match(/<circle /g)?.length, 2);
+  }
+});
+
 test('desktop reports use small previews and keep ranking off the critical path', () => {
   for (const isIndex of [true, false]) {
     const html = renderPage('', '2026-12-09', { isIndex, generateRanking: false });
