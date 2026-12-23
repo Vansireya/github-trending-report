@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="academy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="每天用容易理解的话，看看 GitHub 上出现了什么新东西。">
+  <script>
+    if (/\/src\/templates\/base\.html$/.test(window.location.pathname)) window.location.replace(new URL('../../', window.location.href));
+    try {
+      const theme = localStorage.getItem('github-radar-theme');
+      if (theme === 'cocoa') document.documentElement.dataset.theme = 'wisteria';
+      if (['academy', 'matcha', 'sea', 'wisteria', 'berry', 'apricot', 'lagoon', 'denim', 'midnight'].includes(theme)) {
+        document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3CclipPath%20id%3D%22tile%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20rx%3D%223.6%22%2F%3E%3C%2FclipPath%3E%3Cg%20clip-path%3D%22url(%23tile)%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%23ed88aa%22%2F%3E%3Cg%20transform%3D%22translate(10.4%2011.2)%20rotate(-22)%22%20fill%3D%22%23152052%22%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M-7.35%200Q-7.35%20-1.9%20-6.15%20-3.65Q-5.95%20-7.1%20-5.35%20-7.5Q-4.9%20-7.85%20-2.3%20-5.65Q0%20-6.15%202.3%20-5.65Q4.9%20-7.85%205.35%20-7.5Q5.95%20-7.1%206.15%20-3.65Q7.35%20-1.9%207.35%200Q7.35%207%200%207Q-7.35%207%20-7.35%200Z%22%2F%3E%3Ccircle%20cx%3D%22-3.05%22%20cy%3D%22-1.45%22%20r%3D%220.98%22%2F%3E%3Ccircle%20cx%3D%222.35%22%20cy%3D%22-1.45%22%20r%3D%220.98%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+  <title>GitHub 简报 - 2026年12月23日星期三</title>
+  <link rel="stylesheet" href="../src/templates/style-v2.css?v=62cf4ada">
+</head>
+<body data-ranking="../data/ranking_data.js" data-report-base-path="" data-report-date="2026-12-23">
+  <main class="board-shell">
+    <section class="felt-board" aria-label="今日 GitHub 项目简报">
+      <div class="board-topline">
+        <div class="date-note"><a class="brand" target="_blank" rel="noopener" href="https://github.com/Vansireya/github-trending-report">GitHub 日报</a><time datetime="2026-12-23">2026年12月23日星期三</time><span class="daily-thread">AI 基础设施与交易工具同台，桌面小工具也在冒头</span><span class="felt-daisy" aria-hidden="true"></span></div>
+        <div class="board-controls">
+          <a class="today-link" href="../index.html">← 返回今日</a>
+          <div class="score-patch" title="综合创新性、实用性与信息价值"><strong>68</strong><small>/100</small></div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="随机换配色" title="点击布料色卡随机换配色"><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span><span class="swatch" aria-hidden="true"></span></button>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="content" id="projectFeed"><section class="project-section project-section--row-1 project-section--count-3" aria-label="精选项目第 1 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--rank-1 project-card--hot" tabindex="0" role="button" aria-label="展开阅读 deepseek-ai/3FS" data-project-name="deepseek-ai/3FS" data-project-url="https://github.com/deepseek-ai/3FS" data-project-summary="面向 AI 训练和推理的分布式文件系统，把大量固态硬盘和网络带宽拼成共享存储层，让多台机器像用本地盘一样读写数据。" data-project-stars="12,132" data-language="C++">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">3FS</a>
+        <span class="star-pill" aria-label="12,132 stars">★ 12,132</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>C++</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 deepseek-ai/3FS" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">面向 AI 训练和推理的分布式文件系统，把大量固态硬盘和网络带宽拼成共享存储层，让多台机器像用本地盘一样读写数据。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-deepseek-ai-3fs">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">3FS</a>
+          <span class="detail-stars">⭐ 12,132</span>
+        </div>
+        <p>面向 AI 训练和推理的分布式文件系统，把大量固态硬盘和网络带宽拼成共享存储层，让多台机器像用本地盘一样读写数据。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用 C++ 写成，靠现代 SSD 和 RDMA 网络（一种让机器间直接高速传数据的网络技术）把几百个存储节点连成一体。文件接口沿用大家熟悉的形态，元数据服务无状态，底层依赖事务型键值库，应用代码不用为分布式存储改太多。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>训练大模型时，几十台机器要反复读同一批数据、写检查点，3FS 让它们共享一个存储池，不用各自拷贝一份。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>README 显示 vnext 分支新增了纠删码和专用 KVCache 客户端，说明它在往推理场景的缓存存储上走，不只是训练用的文件系统。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是面向基础设施团队的成品系统，部署需要 SSD、RDMA 网络和 FoundationDB 这类组件，个人开发者很难直接跑起来。</p></section>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 HKUDS/Vibe-Trading" data-project-name="HKUDS/Vibe-Trading" data-project-url="https://github.com/HKUDS/Vibe-Trading" data-project-summary="把交易回测和 AI 代理打包在一起，用一条命令给代理装上交易能力，还能在聊天里跟着回测过程一步步看结果。" data-project-stars="42,420" data-language="Python">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener noreferrer">Vibe-Trading</a>
+        <span class="star-pill" aria-label="42,420 stars">★ 42,420</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 HKUDS/Vibe-Trading" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">把交易回测和 AI 代理打包在一起，用一条命令给代理装上交易能力，还能在聊天里跟着回测过程一步步看结果。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-hkuds-vibe-trading">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener noreferrer">Vibe-Trading</a>
+          <span class="detail-stars">⭐ 42,420</span>
+        </div>
+        <p>把交易回测和 AI 代理打包在一起，用一条命令给代理装上交易能力，还能在聊天里跟着回测过程一步步看结果。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>项目用 Python 写成，主题覆盖算法交易、回测、多代理和 MCP（一种让 AI 代理调用外部工具的接口）。README 提到聊天界面会标出配置检查、模拟运行、收集结果等阶段，结果有多个标题时可以跳转查看交易成本和回撤。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想验证一个买卖策略，在对话里描述规则，代理跑完回测后直接给出收益和最大回撤，不用自己搭一套脚本。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>它把回测引擎和对话式代理接在一起，还做了多语言阶段标签，说明交易工具正在往“边聊边跑”的交互形态靠。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是快速迭代中的项目，README 里混着新闻和路线图，回测结果依赖配置，不能当成实盘交易建议。</p></section>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--featured project-card--hot" tabindex="0" role="button" aria-label="展开阅读 kalil0321/reverse-api-engineer" data-project-name="kalil0321/reverse-api-engineer" data-project-url="https://github.com/kalil0321/reverse-api-engineer" data-project-summary="让浏览器或 AI 代理去逛一个网站，把网站实际发出的请求抓下来，再自动写成带类型定义的接口客户端代码。" data-project-stars="7,836" data-language="Python">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">reverse-api-engineer</a>
+        <span class="star-pill" aria-label="7,836 stars">★ 7,836</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 kalil0321/reverse-api-engineer" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">让浏览器或 AI 代理去逛一个网站，把网站实际发出的请求抓下来，再自动写成带类型定义的接口客户端代码。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-kalil0321-reverse-api-engineer">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">reverse-api-engineer</a>
+          <span class="detail-stars">⭐ 7,836</span>
+        </div>
+        <p>让浏览器或 AI 代理去逛一个网站，把网站实际发出的请求抓下来，再自动写成带类型定义的接口客户端代码。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>流程是给一个网址和目标，浏览器访问后把网络流量存成 HAR 文件，再由配置好的模型读流量、生成 Python、TypeScript、Go 等十多种语言的客户端。省掉了手动开开发者工具、复制 cURL 再拼代码的步骤。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想批量抓某招聘网站的全部职位，说一句目标，它跑完浏览器后直接给出一份能返回职位列表的 Python 代码。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>首次上榜就冲到日榜第 4，说明“让代理读流量写客户端”这个思路正好踩中很多人手动逆向接口的痛点。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是开发工具，依赖你配置的模型和浏览器环境；抓取网站数据要自己注意对方的使用条款，安装还受部分旧平台限制。</p></section>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-2 project-section--count-3" aria-label="精选项目第 2 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 RitOnchain/opentick" data-project-name="RitOnchain/opentick" data-project-url="https://github.com/RitOnchain/opentick" data-project-summary="一个自托管的行情图表终端，单个可执行文件就能跑，界面只有 130 KB，不用注册也不用申请接口密钥。" data-project-stars="1,354" data-language="HTML">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/RitOnchain/opentick" target="_blank" rel="noopener noreferrer">opentick</a>
+        <span class="star-pill" aria-label="1,354 stars">★ 1,354</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>HTML</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 RitOnchain/opentick" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">一个自托管的行情图表终端，单个可执行文件就能跑，界面只有 130 KB，不用注册也不用申请接口密钥。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-ritonchain-opentick">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/RitOnchain/opentick" target="_blank" rel="noopener noreferrer">opentick</a>
+          <span class="detail-stars">⭐ 1,354</span>
+        </div>
+        <p>一个自托管的行情图表终端，单个可执行文件就能跑，界面只有 130 KB，不用注册也不用申请接口密钥。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>它用 Anthropic 的 Rattle 写成，整个终端界面和图表引擎编译进一个二进制文件，运行时零依赖。README 列出 8 个时间周期、8 个指标、11 种画线工具，还有价格提醒、逐根回放、盘口深度和模拟交易。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>在自己电脑上双击运行，就能看四个市场的实时行情并画线做模拟交易，数据留在本地，不用登录任何账号。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>创建约 4 天就上榜，卖点是把图表终端压到 130 KB、约 8 MB 内存，这种极简自托管路线在交易工具里不常见。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是刚起步的实验性项目，Rattle 语言生态很小，功能深度和长期维护都还要观察。</p></section>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 aliumutidiz/frame-rust" data-project-name="aliumutidiz/frame-rust" data-project-url="https://github.com/aliumutidiz/frame-rust" data-project-summary="Windows上的动态壁纸引擎，能放WallpaperEngine场景、视频、网页和Live2D模型。" data-project-stars="1,462" data-language="Rust">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/aliumutidiz/frame-rust" target="_blank" rel="noopener noreferrer">frame-rust</a>
+        <span class="star-pill" aria-label="1,462 stars">★ 1,462</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Rust</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 aliumutidiz/frame-rust" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">Windows上的动态壁纸引擎，能放WallpaperEngine场景、视频、网页和Live2D模型。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-aliumutidiz-frame-rust">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/aliumutidiz/frame-rust" target="_blank" rel="noopener noreferrer">frame-rust</a>
+          <span class="detail-stars">⭐ 1,462</span>
+        </div>
+        <p>Windows上的动态壁纸引擎，能放WallpaperEngine场景、视频、网页和Live2D模型。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>用 Rust 写成，支持把动态内容放在桌面图标后面，包括 Windows 11 24H2。它会优先用集成显卡，在全屏应用、电池供电或锁屏时自动暂停，安装包自带视频解码库，不用另装运行环境。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>把一段喜欢的视频或一个会动的卡通角色设成桌面背景，打游戏时它自动停下，不抢显卡。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>创建约 10 天、增长 208 Star，说明“轻量、自带依赖、不折腾”的桌面工具仍然有明确需求。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>只支持 Windows 10/11，是较新的项目；导入 YouTube 链接需要另装 yt-dlp，部分内容格式的支持范围要看 README。</p></section>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--new" tabindex="0" role="button" aria-label="展开阅读 11charts/11charts-app" data-project-name="11charts/11charts-app" data-project-url="https://github.com/11charts/11charts-app" data-project-summary="免费的加密货币订单流终端，能看逐笔成交形成的足迹图、买卖力量对比和盘口阶梯，还支持回放历史行情。" data-project-stars="1,159" data-language="">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/11charts/11charts-app" target="_blank" rel="noopener noreferrer">11charts-app</a>
+        <span class="star-pill" aria-label="1,159 stars">★ 1,159</span>
+      </div>
+      <div class="project-tags">
+
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 11charts/11charts-app" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">免费的加密货币订单流终端，能看逐笔成交形成的足迹图、买卖力量对比和盘口阶梯，还支持回放历史行情。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-11charts-11charts-app">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/11charts/11charts-app" target="_blank" rel="noopener noreferrer">11charts-app</a>
+          <span class="detail-stars">⭐ 1,159</span>
+        </div>
+        <p>免费的加密货币订单流终端，能看逐笔成交形成的足迹图、买卖力量对比和盘口阶梯，还支持回放历史行情。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>面向 Windows 和 macOS，功能包括足迹图、delta 簇、CVD、成交量分布、TPO、DOM 阶梯、大单和爆仓标记。行情在项目方服务器上全天录制，所以任何时段都能事后回放；Java 已打包，不用另装。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>想复盘某天比特币突然下跌时的逐笔成交，打开回放就能看到当时的买卖力量变化。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>创建约 11 天，作者说因为嫌同类软件订阅费不值才自己写，这种“自用后开源”的动机让它在交易工具里显得直接。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是成品桌面应用但安装包未签名，Windows 和 macOS 首次运行都会报警告；没有 Intel Mac 版本，需要 8 GB 内存。</p></section>
+    </div>
+  </template>
+</article></div>
+</section>
+<section class="project-section project-section--row-3 project-section--count-2" aria-label="精选项目第 3 行">
+  <div class="project-section-grid">
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 DeepCybo-PhysAI/360-JEPA" data-project-name="DeepCybo-PhysAI/360-JEPA" data-project-url="https://github.com/DeepCybo-PhysAI/360-JEPA" data-project-summary="研究全景图像表示学习的方法和配套评测基准，用预测潜在表示的方式训练模型，并放出预训练权重供人提取特征。" data-project-stars="1,267" data-language="Python">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/DeepCybo-PhysAI/360-JEPA" target="_blank" rel="noopener noreferrer">360-JEPA</a>
+        <span class="star-pill" aria-label="1,267 stars">★ 1,267</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>Python</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 DeepCybo-PhysAI/360-JEPA" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">研究全景图像表示学习的方法和配套评测基准，用预测潜在表示的方式训练模型，并放出预训练权重供人提取特征。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-deepcybo-physai-360-jepa">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/DeepCybo-PhysAI/360-JEPA" target="_blank" rel="noopener noreferrer">360-JEPA</a>
+          <span class="detail-stars">⭐ 1,267</span>
+        </div>
+        <p>研究全景图像表示学习的方法和配套评测基准，用预测潜在表示的方式训练模型，并放出预训练权重供人提取特征。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>项目用 Python 写成，README 说明可以训练编码器或用预训练模型提取稠密特征，Hugging Face 上有三个 ViT-L/16 检查点，包括 MTPano-140k 变体，还配了 360RepBench 评测集。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>做全景相机或虚拟现实相关研究的人，可以直接下载权重提取图像特征，不用从零训练。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>全景图像的研究工具和基准都不多，它把代码、权重和评测集一起放出，对做 360 度视觉的人有参考价值。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是研究项目，面向有训练和评测经验的人，需要 GPU 和相应环境，普通开发者上手门槛较高。</p></section>
+    </div>
+  </template>
+</article>
+
+<article class="project-card project-card--compact project-card--discovery" tabindex="0" role="button" aria-label="展开阅读 lovisdotio/cloud-lab" data-project-name="lovisdotio/cloud-lab" data-project-url="https://github.com/lovisdotio/cloud-lab" data-project-summary="在浏览器里实时渲染体积云的演示项目，能飞进云层、移动光源、切开云体看内部，还带八种云型和七套光照。" data-project-stars="986" data-language="JavaScript">
+  <div class="project-card-header">
+    <div class="project-identity">
+      <div class="project-title-line">
+        <a class="project-name" href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer">cloud-lab</a>
+        <span class="star-pill" aria-label="986 stars">★ 986</span>
+      </div>
+      <div class="project-tags">
+        <span class="language-tag"><i></i>JavaScript</span>
+      </div>
+    </div>
+    <div class="project-actions">
+      <button class="card-action favorite-action" type="button" aria-label="收藏 lovisdotio/cloud-lab" aria-pressed="false" title="收藏">♡</button>
+    </div>
+  </div>
+  <p class="project-summary">在浏览器里实时渲染体积云的演示项目，能飞进云层、移动光源、切开云体看内部，还带八种云型和七套光照。</p>
+  <template class="project-detail-template">
+    <div class="detail-sheet-content" id="project-lovisdotio-cloud-lab">
+      <div class="detail-sheet-heading">
+        <div class="detail-meta"></div>
+        <div class="detail-title">
+          <a class="detail-project-name" title="在 GitHub 打开仓库" href="https://github.com/lovisdotio/cloud-lab" target="_blank" rel="noopener noreferrer">cloud-lab</a>
+          <span class="detail-stars">⭐ 986</span>
+        </div>
+        <p>在浏览器里实时渲染体积云的演示项目，能飞进云层、移动光源、切开云体看内部，还带八种云型和七套光照。</p>
+      </div>
+      <section class="detail-section detail-section--sage"><h3>它是什么？</h3><p>基于 WebGL 2，用 JavaScript 写成，没有构建步骤和运行时依赖。云的形状和光照相互独立，换光源不会丢掉随机种子、相机位置和风的相位；把时间传给渲染函数，云就会随风移动。</p></section><section class="detail-section detail-section--blue"><h3>用在什么地方？</h3><p>做网页背景或游戏天空时，把渲染器拷进静态站点，就能得到会流动、能打光的云层。</p></section><section class="detail-section detail-section--butter"><h3>为什么值得看？</h3><p>创建约 11 天，把体积云做成可直接嵌入的渲染器而不是一次性演示，这种可复用的设计在图形小项目里不多见。</p></section><section class="detail-section detail-section--pink"><h3>适合谁？</h3><p>是演示和渲染器组件，不是完整产品；需要浏览器支持 WebGL 2，复杂场景下的帧率取决于设备显卡。</p></section>
+    </div>
+  </template>
+</article></div>
+</section>
+<div class="summary-section"><span class="eyebrow">今日结论</span><p>今天最值得多看一眼的是 3FS 的存储架构和 reverse-api-engineer 的抓流量写代码思路；交易类项目扎堆，但大多还很新，先当工具试用，别当结论。</p></div></div>
+        <aside class="board-utilities">
+          <button class="random-history-button" id="randomHistoryButton" type="button"><strong>翻到另一天</strong><small id="randomHistoryDate">从最近 30 天里随机挑选</small></button>
+          <button class="favorites-pocket" id="libraryOpen" type="button" title="拖入便签收藏，点击查看收藏" aria-label="打开我的收藏" aria-haspopup="dialog" aria-controls="libraryDrawer"><span class="pocket-slips" id="favoritePreview" aria-hidden="true"></span><span class="pocket-front"><span>我的收藏</span><strong id="libraryCount">0</strong></span></button>
+          <div class="photos">
+            <button type="button" aria-label="放大照片 1"><img data-src="../src/templates/assets/corner-holiday.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 2"><img data-src="../src/templates/assets/corner-rain.webp" alt="" decoding="async"></button>
+            <button type="button" aria-label="放大照片 3"><img data-src="../src/templates/assets/corner-reading.webp" alt="" decoding="async"></button>
+          </div>
+        </aside>
+      </div>
+
+      <script type="application/json" id="availableDatesData">["2026-12-22","2026-12-21","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-14","2026-12-13","2026-12-12","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23"]</script>
+    </section>
+  </main>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <article class="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="readingTitle"><button class="overlay-close" id="readingClose" type="button" aria-label="关闭项目详情">×</button><button class="reading-favorite" id="readingFavorite" type="button" aria-label="收藏当前项目">♡</button><div id="readingContent"></div>
+      <nav class="reading-nav"><button id="previousProject">← 上一个</button><span id="readingPages"></span><button id="nextProject">下一个 →</button></nav></article>
+  </div>
+
+  <div class="library-overlay" id="libraryOverlay" hidden>
+    <section class="library-drawer" id="libraryDrawer" role="dialog" aria-modal="true" aria-labelledby="libraryTitle">
+      <button class="overlay-close" id="libraryClose" type="button" aria-label="关闭收藏">×</button>
+      <div class="library-index">
+        <h2 id="libraryTitle"><i class="library-title-heart" aria-hidden="true"></i>我的收藏 <span id="favoriteTabCount">0</span></h2>
+        <div class="library-list" id="libraryList"></div>
+        <div id="libraryPages"></div>
+      </div>
+      <article class="library-preview" id="libraryDetail" hidden></article>
+    </section>
+  </div>
+
+  <dialog id="photo"><img alt="拍立得大图"><button aria-label="关闭照片">×</button></dialog>
+  <script src="../src/templates/script-v2.js?v=14d91963"></script>
+</body>
+</html>

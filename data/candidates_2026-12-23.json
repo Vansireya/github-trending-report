@@ -1,0 +1,2178 @@
+[
+  {
+    "name": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "stars": "8,769",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 8769,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 60,
+      "new": 30,
+      "discovery": 44
+    }
+  },
+  {
+    "name": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "stars": "8,212",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 1137,
+      "starGrowthRate": 0.161,
+      "qualityScore": 12,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 45,
+      "new": 7,
+      "discovery": 14
+    }
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "stars": "12,132",
+    "language": "C++",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 3
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 395,
+      "starGrowthRate": 0.034,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 75,
+      "new": 8,
+      "discovery": 6
+    }
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "7,836",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 7836,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 57,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "google/skills",
+    "url": "https://github.com/google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "stars": "26,731",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 26731,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 56,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "stars": "42,420",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 6
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 15
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 560,
+      "starGrowthRate": 0.013,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 62,
+      "new": 7,
+      "discovery": 6
+    }
+  },
+  {
+    "name": "NVIDIA/garak",
+    "url": "https://github.com/NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "stars": "12,524",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 477,
+      "starGrowthRate": 0.04,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 47,
+      "new": 8,
+      "discovery": 11
+    }
+  },
+  {
+    "name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "description": "No description",
+    "stars": "32,435",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 8
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 1369,
+      "starGrowthRate": 0.044,
+      "qualityScore": 4,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 46,
+      "new": 0,
+      "discovery": 3
+    }
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "stars": "59,994",
+    "language": "Go",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 59994,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 52,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "stars": "5,003",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 10
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 726,
+      "starGrowthRate": 0.17,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 36,
+      "new": 7,
+      "discovery": 5
+    }
+  },
+  {
+    "name": "MengTo/Skills",
+    "url": "https://github.com/MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "stars": "13,163",
+    "language": "HTML",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 11
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 551,
+      "starGrowthRate": 0.044,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 43,
+      "new": 8,
+      "discovery": 11
+    }
+  },
+  {
+    "name": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "stars": "23,745",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 12
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 248,
+      "starGrowthRate": 0.011,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 35,
+      "new": 2,
+      "discovery": 5
+    }
+  },
+  {
+    "name": "twbs/bootstrap",
+    "url": "https://github.com/twbs/bootstrap",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "stars": "175,394",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 13
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 175394,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 48,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "stars": "167,333",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 14
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 167333,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 47,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "stars": "13,265",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 15
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 10
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 560,
+      "starGrowthRate": 0.044,
+      "qualityScore": 12,
+      "creative": [
+        "local-first"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 44,
+      "new": -2,
+      "discovery": 3
+    }
+  },
+  {
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "stars": "128,535",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 16
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 128535,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 45,
+      "new": 30,
+      "discovery": 44
+    }
+  },
+  {
+    "name": "Jakubantalik/transitions.dev",
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "stars": "7,458",
+    "language": "HTML",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 17
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 7458,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 43,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "description": "Next generation frontend tooling. It's fast!",
+    "stars": "84,782",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 18
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 84782,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 43,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "stars": "10,443",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 19
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 1195,
+      "starGrowthRate": 0.129,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 49,
+      "new": 1,
+      "discovery": -6
+    }
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "url": "https://github.com/hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "stars": "100,660",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 20
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 100660,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 41,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "stars": "12,791",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 6,
+      "starGrowth": 135,
+      "starGrowthRate": 0.011,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 1,
+      "new": -18,
+      "discovery": -19
+    }
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "stars": "75,182",
+    "language": "HTML",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 3
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 5,
+      "starGrowth": 281,
+      "starGrowthRate": 0.004,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 7,
+      "new": -13,
+      "discovery": -13
+    }
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "stars": "22,654",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 11,
+      "starGrowth": 624,
+      "starGrowthRate": 0.028,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -36,
+      "new": -42,
+      "discovery": -49
+    }
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "stars": "3,774",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 680,
+      "starGrowthRate": 0.22,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 4,
+      "discovery": -1
+    }
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "url": "https://github.com/Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "stars": "32,898",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 1422,
+      "starGrowthRate": 0.045,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 17,
+      "new": -2,
+      "discovery": -1
+    }
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "stars": "7,761",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 8
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 4,
+      "starGrowth": 118,
+      "starGrowthRate": 0.015,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 9,
+      "new": -8,
+      "discovery": -7
+    }
+  },
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "stars": "24,371",
+    "language": "TypeScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 9,
+      "starGrowth": 550,
+      "starGrowthRate": 0.023,
+      "qualityScore": 12,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "security",
+    "scores": {
+      "hot": -27,
+      "new": -32,
+      "discovery": -28
+    }
+  },
+  {
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "stars": "355,450",
+    "language": "Shell",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 11
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 6,
+      "starGrowth": 636,
+      "starGrowthRate": 0.002,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -8,
+      "new": -18,
+      "discovery": -19
+    }
+  },
+  {
+    "name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "stars": "66,569",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 12
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 701,
+      "starGrowthRate": 0.011,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 19,
+      "new": 2,
+      "discovery": 5
+    }
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "stars": "15,766",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 13
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 4,
+      "starGrowth": 145,
+      "starGrowthRate": 0.009,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 4,
+      "new": -8,
+      "discovery": -7
+    }
+  },
+  {
+    "name": "0x4m4/hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "stars": "16,434",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-weekly",
+        "rank": 14
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 16434,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 31,
+      "new": 30,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "TiElixir/blender-anything",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "stars": "1,981",
+    "language": "Python",
+    "topics": [
+      "3d-reconstruction",
+      "agent-skills",
+      "blender",
+      "camera-tracking",
+      "claude-code",
+      "python"
+    ],
+    "createdAt": "2026-12-16T12:56:18Z",
+    "updatedAt": "2026-12-23T00:53:34Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 105,
+      "starGrowthRate": 0.056,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -5,
+      "new": 43,
+      "discovery": 20
+    }
+  },
+  {
+    "name": "IA-pour-adultes/ai-best-video-tool",
+    "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+    "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+    "stars": "1,938",
+    "language": "Unknown",
+    "topics": [
+      "ai-image-generator-free",
+      "uncensored-ai-image-video-generator"
+    ],
+    "createdAt": "2026-12-14T07:54:36Z",
+    "updatedAt": "2026-12-22T21:54:12Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "ageDays": 9,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 701,
+      "starGrowthRate": 0.567,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 2,
+      "new": 55,
+      "discovery": 20
+    }
+  },
+  {
+    "name": "huami1314/Facet",
+    "url": "https://github.com/huami1314/Facet",
+    "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+    "stars": "1,788",
+    "language": "Swift",
+    "topics": [],
+    "createdAt": "2026-12-12T11:38:12Z",
+    "updatedAt": "2026-12-23T00:52:21Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 3
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 6,
+      "starGrowth": 82,
+      "starGrowthRate": 0.048,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": -26,
+      "new": 16,
+      "discovery": -4
+    }
+  },
+  {
+    "name": "Sudhendra/pretrain-index",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "stars": "1,733",
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "cloudflare-pages",
+      "foundation-models",
+      "knowledge-base",
+      "llm",
+      "machine-learning",
+      "mcp",
+      "mcp-server"
+    ],
+    "createdAt": "2026-12-19T21:14:14Z",
+    "updatedAt": "2026-12-23T00:44:02Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 4
+      }
+    ],
+    "signals": {
+      "ageDays": 4,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 51,
+      "starGrowthRate": 0.03,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 2,
+      "new": 52,
+      "discovery": 26
+    }
+  },
+  {
+    "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+    "stars": "1,723",
+    "language": "Unknown",
+    "topics": [
+      "ai-animation-generator",
+      "ai-chatbot",
+      "ai-futa-generator",
+      "ai-futanari-generator",
+      "ai-generated-futa",
+      "ai-image-generator-free",
+      "anime-api",
+      "anime-downloader"
+    ],
+    "createdAt": "2026-12-15T16:38:48Z",
+    "updatedAt": "2026-12-22T16:09:25Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "ageDays": 8,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 17,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 9,
+      "new": 46,
+      "discovery": 37
+    }
+  },
+  {
+    "name": "larp-more-better/larp-more-better",
+    "url": "https://github.com/larp-more-better/larp-more-better",
+    "description": "No description",
+    "stars": "1,679",
+    "language": "Rust",
+    "topics": [],
+    "createdAt": "2026-12-10T22:43:24Z",
+    "updatedAt": "2026-12-23T00:47:26Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 6
+      }
+    ],
+    "signals": {
+      "ageDays": 13,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 306,
+      "starGrowthRate": 0.223,
+      "qualityScore": 7,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 2,
+      "new": 30,
+      "discovery": 12
+    }
+  },
+  {
+    "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+    "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+    "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+    "stars": "1,673",
+    "language": "Unknown",
+    "topics": [
+      "9anime",
+      "ai-futa-generator",
+      "ai-girfriend-call",
+      "ai-waifu",
+      "aigirl",
+      "anime-app",
+      "anime-streaming",
+      "anime-tv"
+    ],
+    "createdAt": "2026-12-15T16:19:47Z",
+    "updatedAt": "2026-12-22T17:18:35Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "ageDays": 8,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 17,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 9,
+      "new": 46,
+      "discovery": 37
+    }
+  },
+  {
+    "name": "51bodila/101-percent-of-astra-6.3",
+    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "stars": "1,538",
+    "language": "PowerShell",
+    "topics": [],
+    "createdAt": "2026-12-17T17:43:09Z",
+    "updatedAt": "2026-12-22T22:46:34Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 8
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 22,
+      "starGrowthRate": 0.015,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -5,
+      "new": 37,
+      "discovery": 14
+    }
+  },
+  {
+    "name": "museaigen/awesome-muse-prompts",
+    "url": "https://github.com/museaigen/awesome-muse-prompts",
+    "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+    "stars": "1,471",
+    "language": "Unknown",
+    "topics": [
+      "ai-image-prompts",
+      "ai-video-prompts",
+      "awesome-list",
+      "muse-ai",
+      "muse-image",
+      "muse-video",
+      "text-to-video"
+    ],
+    "createdAt": "2026-12-11T06:47:32Z",
+    "updatedAt": "2026-12-23T00:11:21Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 9
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 72,
+      "starGrowthRate": 0.051,
+      "qualityScore": 17,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 2,
+      "new": 37,
+      "discovery": 22
+    }
+  },
+  {
+    "name": "aliumutidiz/frame-rust",
+    "url": "https://github.com/aliumutidiz/frame-rust",
+    "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+    "stars": "1,462",
+    "language": "Rust",
+    "topics": [
+      "animated-wallpaper",
+      "cubism",
+      "desktop-app",
+      "desktop-wallpaper",
+      "directx12",
+      "dx12",
+      "live-wallpaper",
+      "live2d"
+    ],
+    "createdAt": "2026-12-13T16:05:35Z",
+    "updatedAt": "2026-12-23T00:43:13Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 10
+      }
+    ],
+    "signals": {
+      "ageDays": 10,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 208,
+      "starGrowthRate": 0.166,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 9,
+      "new": 52,
+      "discovery": 32
+    }
+  },
+  {
+    "name": "cayden970207/nb3-pixel-character-craft",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "stars": "1,458",
+    "language": "Python",
+    "topics": [
+      "agent-skill",
+      "cc0",
+      "gamedev",
+      "godot",
+      "indie-game",
+      "isometric",
+      "nano-banana-3",
+      "pixel-art"
+    ],
+    "createdAt": "2026-12-13T03:00:55Z",
+    "updatedAt": "2026-12-23T00:44:57Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 11
+      }
+    ],
+    "signals": {
+      "ageDays": 10,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 5,
+      "starGrowth": 86,
+      "starGrowthRate": 0.063,
+      "qualityScore": 21,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -19,
+      "new": 29,
+      "discovery": 17
+    }
+  },
+  {
+    "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "stars": "1,447",
+    "language": "Unknown",
+    "topics": [
+      "adult-api",
+      "ai-image-generator-free",
+      "chatbot",
+      "chatbot-development",
+      "chatbots",
+      "nudity",
+      "uncensored-ai-image-video-generator"
+    ],
+    "createdAt": "2026-12-18T16:12:00Z",
+    "updatedAt": "2026-12-22T23:12:48Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 12
+      }
+    ],
+    "signals": {
+      "ageDays": 5,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 17,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -5,
+      "new": 41,
+      "discovery": 16
+    }
+  },
+  {
+    "name": "yushu-ing/MacOverseas",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+    "stars": "1,366",
+    "language": "Swift",
+    "topics": [
+      "appkit",
+      "apple-intelligence",
+      "apple-maps",
+      "apple-news",
+      "apple-silicon",
+      "cat-app",
+      "chatgpt",
+      "claude"
+    ],
+    "createdAt": "2026-12-16T07:40:07Z",
+    "updatedAt": "2026-12-22T23:18:25Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 13
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 61,
+      "starGrowthRate": 0.047,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 2,
+      "new": 48,
+      "discovery": 26
+    }
+  },
+  {
+    "name": "RitOnchain/opentick",
+    "url": "https://github.com/RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "stars": "1,354",
+    "language": "HTML",
+    "topics": [
+      "anthropic",
+      "rattle",
+      "self-hosted",
+      "tradingview-alternative"
+    ],
+    "createdAt": "2026-12-19T18:23:00Z",
+    "updatedAt": "2026-12-23T00:44:09Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 14
+      }
+    ],
+    "signals": {
+      "ageDays": 4,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 82,
+      "starGrowthRate": 0.064,
+      "qualityScore": 21,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 2,
+      "new": 53,
+      "discovery": 35
+    }
+  },
+  {
+    "name": "web-casa/divemakeup",
+    "url": "https://github.com/web-casa/divemakeup",
+    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "stars": "1,342",
+    "language": "Go",
+    "topics": [
+      "ai-agent",
+      "byok",
+      "computer-use",
+      "computer-use-agent",
+      "desktop-agent",
+      "desktop-automation",
+      "gemini-live",
+      "linux"
+    ],
+    "createdAt": "2026-12-17T04:27:51Z",
+    "updatedAt": "2026-12-23T00:44:12Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 15
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 42,
+      "starGrowthRate": 0.032,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 2,
+      "new": 49,
+      "discovery": 26
+    }
+  },
+  {
+    "name": "O2eg/prompt-and-agent-engineering",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+    "stars": "1,319",
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "code-review",
+      "context-engineering",
+      "large-language-models",
+      "llm-evaluation",
+      "prompt-engineering"
+    ],
+    "createdAt": "2026-12-10T21:52:25Z",
+    "updatedAt": "2026-12-23T00:47:09Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 16
+      }
+    ],
+    "signals": {
+      "ageDays": 13,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 5,
+      "starGrowth": 42,
+      "starGrowthRate": 0.033,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -20,
+      "new": 23,
+      "discovery": 8
+    }
+  },
+  {
+    "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+    "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+    "stars": "1,301",
+    "language": "Python",
+    "topics": [
+      "9anime",
+      "ai-futa-generator",
+      "ai-futanari-generator",
+      "ai-generated-futa",
+      "ai-generator-tools",
+      "ai-girlfriend",
+      "animepahe-anime",
+      "chub"
+    ],
+    "createdAt": "2026-12-17T18:20:29Z",
+    "updatedAt": "2026-12-22T23:57:55Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 17
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 8,
+      "new": 53,
+      "discovery": 32
+    }
+  },
+  {
+    "name": "zhenbai123/GPT-code-video-skills",
+    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+    "stars": "1,300",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-12T08:03:30Z",
+    "updatedAt": "2026-12-23T00:06:52Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 18
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 6,
+      "starGrowth": 27,
+      "starGrowthRate": 0.021,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -27,
+      "new": 15,
+      "discovery": -4
+    }
+  },
+  {
+    "name": "arkanapatrick/AI-Waifu-Generator",
+    "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+    "stars": "1,295",
+    "language": "Python",
+    "topics": [
+      "adult-api",
+      "ai-animation-generator",
+      "ai-companion",
+      "ai-image-generator-free",
+      "anime-api",
+      "anime-downloader",
+      "anime-streaming",
+      "anime-website"
+    ],
+    "createdAt": "2026-12-17T18:14:39Z",
+    "updatedAt": "2026-12-22T23:33:25Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 19
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 8,
+      "new": 53,
+      "discovery": 41
+    }
+  },
+  {
+    "name": "DeepCybo-PhysAI/360-JEPA",
+    "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+    "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+    "stars": "1,267",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-11T08:45:47Z",
+    "updatedAt": "2026-12-22T19:55:55Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 20
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 27,
+      "starGrowthRate": 0.022,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "learning",
+    "scores": {
+      "hot": 1,
+      "new": 34,
+      "discovery": 20
+    }
+  },
+  {
+    "name": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": "1,225",
+    "language": "Python",
+    "topics": [
+      "ai-trading",
+      "algorithmic-trading",
+      "alpaca",
+      "backtesting",
+      "chatgpt",
+      "codex",
+      "learn-trading",
+      "llm"
+    ],
+    "createdAt": "2026-12-11T21:31:11Z",
+    "updatedAt": "2026-12-22T18:46:12Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 21
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 8,
+      "starGrowth": 1,
+      "starGrowthRate": 0.001,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": -41,
+      "new": 9,
+      "discovery": -10
+    }
+  },
+  {
+    "name": "rustyardorg/rustyard",
+    "url": "https://github.com/rustyardorg/rustyard",
+    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "stars": "1,204",
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "app-store",
+      "cli",
+      "cross-platform",
+      "desktop-app",
+      "developer-tools",
+      "iced",
+      "linux"
+    ],
+    "createdAt": "2026-12-14T13:17:13Z",
+    "updatedAt": "2026-12-23T00:49:35Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 22
+      }
+    ],
+    "signals": {
+      "ageDays": 9,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 100,
+      "starGrowthRate": 0.091,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 8,
+      "new": 51,
+      "discovery": 41
+    }
+  },
+  {
+    "name": "ShintoKosei/Opusetta",
+    "url": "https://github.com/ShintoKosei/Opusetta",
+    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+    "stars": "1,168",
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "claude",
+      "jetpack-compose",
+      "kotlin",
+      "libxposed",
+      "lsposed",
+      "miuix",
+      "privacy"
+    ],
+    "createdAt": "2026-12-11T22:53:47Z",
+    "updatedAt": "2026-12-23T00:12:29Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 23
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 6,
+      "starGrowth": 3,
+      "starGrowthRate": 0.003,
+      "qualityScore": 21,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "security",
+    "scores": {
+      "hot": -27,
+      "new": 19,
+      "discovery": 11
+    }
+  },
+  {
+    "name": "11charts/11charts-app",
+    "url": "https://github.com/11charts/11charts-app",
+    "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+    "stars": "1,159",
+    "language": "Unknown",
+    "topics": [
+      "atas",
+      "atas-platform",
+      "atas-pro",
+      "atas-x",
+      "cvd",
+      "delta",
+      "flowsurface",
+      "ninjatrader"
+    ],
+    "createdAt": "2026-12-12T16:47:27Z",
+    "updatedAt": "2026-12-22T22:12:41Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 24
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 145,
+      "starGrowthRate": 0.143,
+      "qualityScore": 17,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 1,
+      "new": 41,
+      "discovery": 31
+    }
+  },
+  {
+    "name": "xzx34/PaperDraw",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "stars": "1,091",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-16T21:50:17Z",
+    "updatedAt": "2026-12-22T17:44:03Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 25
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1091,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 15,
+      "new": 69,
+      "discovery": 59
+    }
+  },
+  {
+    "name": "SamG-Coder/ProcThreeTree",
+    "url": "https://github.com/SamG-Coder/ProcThreeTree",
+    "description": "No description",
+    "stars": "1,091",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": "2026-12-11T20:35:36Z",
+    "updatedAt": "2026-12-23T00:53:50Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 26
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 163,
+      "starGrowthRate": 0.176,
+      "qualityScore": 7,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 1,
+      "new": 30,
+      "discovery": 12
+    }
+  },
+  {
+    "name": "lmdk321321/AI-API-Gateway-Rankings",
+    "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+    "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+    "stars": "1,089",
+    "language": "HTML",
+    "topics": [],
+    "createdAt": "2026-12-11T07:08:41Z",
+    "updatedAt": "2026-12-22T17:15:45Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 27
+      }
+    ],
+    "signals": {
+      "ageDays": 12,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 0,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 1,
+      "new": 33,
+      "discovery": 29
+    }
+  },
+  {
+    "name": "xuliang2024/lowb",
+    "url": "https://github.com/xuliang2024/lowb",
+    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+    "stars": "1,016",
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-pricing",
+      "ai-subscription",
+      "api-relay",
+      "chatgpt",
+      "claude",
+      "claude-code"
+    ],
+    "createdAt": "2026-12-16T14:46:24Z",
+    "updatedAt": "2026-12-23T00:45:10Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 28
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1016,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 15,
+      "new": 75,
+      "discovery": 65
+    }
+  },
+  {
+    "name": "lovisdotio/cloud-lab",
+    "url": "https://github.com/lovisdotio/cloud-lab",
+    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "stars": "986",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": "2026-12-12T17:49:42Z",
+    "updatedAt": "2026-12-22T22:32:20Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 29
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 75,
+      "starGrowthRate": 0.082,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "infrastructure",
+    "scores": {
+      "hot": 1,
+      "new": 37,
+      "discovery": 20
+    }
+  },
+  {
+    "name": "hejingzhouai/geminidock",
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+    "stars": "968",
+    "language": "Python",
+    "topics": [
+      "ai-coding",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini",
+      "geminidock",
+      "macos"
+    ],
+    "createdAt": "2026-12-12T03:51:51Z",
+    "updatedAt": "2026-12-22T22:08:19Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 30
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 57,
+      "starGrowthRate": 0.063,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 1,
+      "new": 42,
+      "discovery": 35
+    }
+  }
+]

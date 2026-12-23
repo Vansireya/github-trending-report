@@ -1,0 +1,437 @@
+{
+  "title": "AI 基础设施与交易工具同台，桌面小工具也在冒头",
+  "opening": "今天榜单里最重的是 DeepSeek 的 3FS，它把 AI 训练和推理需要的共享存储做成了独立系统，值得认真看架构。另一头，Vibe-Trading 把交易回测和 AI 代理绑在一起，热度很高但更像个正在长成的产品。",
+  "score": 68,
+  "projects": [
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": "12,132",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 3
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 5
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 395,
+        "starGrowthRate": 0.034,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 75,
+        "new": 8,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 75,
+      "selectionReasons": [
+        "Daily Trending 第 3 名",
+        "Weekly Trending 第 5 名",
+        "较上次记录增长 395 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "Fire-Flyer File System (3FS) > [!NOTE] > Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner. - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about. - **File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywh",
+      "summary": "面向 AI 训练和推理的分布式文件系统，把大量固态硬盘和网络带宽拼成共享存储层，让多台机器像用本地盘一样读写数据。",
+      "problem": "它用 C++ 写成，靠现代 SSD 和 RDMA 网络（一种让机器间直接高速传数据的网络技术）把几百个存储节点连成一体。文件接口沿用大家熟悉的形态，元数据服务无状态，底层依赖事务型键值库，应用代码不用为分布式存储改太多。",
+      "explanation": "它用 C++ 写成，靠现代 SSD 和 RDMA 网络（一种让机器间直接高速传数据的网络技术）把几百个存储节点连成一体。文件接口沿用大家熟悉的形态，元数据服务无状态，底层依赖事务型键值库，应用代码不用为分布式存储改太多。",
+      "example": "训练大模型时，几十台机器要反复读同一批数据、写检查点，3FS 让它们共享一个存储池，不用各自拷贝一份。",
+      "why": "README 显示 vnext 分支新增了纠删码和专用 KVCache 客户端，说明它在往推理场景的缓存存储上走，不只是训练用的文件系统。",
+      "caveat": "是面向基础设施团队的成品系统，部署需要 SSD、RDMA 网络和 FoundationDB 这类组件，个人开发者很难直接跑起来。"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": "42,420",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 6
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 15
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 560,
+        "starGrowthRate": 0.013,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 62,
+        "new": 7,
+        "discovery": 6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 62,
+      "selectionReasons": [
+        "Daily Trending 第 6 名",
+        "Weekly Trending 第 15 名",
+        "较上次记录增长 560 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 1 Backtesting &nbsp;·&nbsp; 3 Algorithmic Trading &nbsp;·&nbsp; 4 Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything . 📰 News - **2026-12-22** 🧭 **Follow a backtest in chat and jump straight to the results.** Chat highlights each stage as the engine checks your configuration, runs the simulation and collects results. Stage labels are available in all 11 languages. When the answer has at least three headings, open the table of contents to jump straight to a section such as trading costs or drawdown. - ",
+      "summary": "把交易回测和 AI 代理打包在一起，用一条命令给代理装上交易能力，还能在聊天里跟着回测过程一步步看结果。",
+      "problem": "项目用 Python 写成，主题覆盖算法交易、回测、多代理和 MCP（一种让 AI 代理调用外部工具的接口）。README 提到聊天界面会标出配置检查、模拟运行、收集结果等阶段，结果有多个标题时可以跳转查看交易成本和回撤。",
+      "explanation": "项目用 Python 写成，主题覆盖算法交易、回测、多代理和 MCP（一种让 AI 代理调用外部工具的接口）。README 提到聊天界面会标出配置检查、模拟运行、收集结果等阶段，结果有多个标题时可以跳转查看交易成本和回撤。",
+      "example": "想验证一个买卖策略，在对话里描述规则，代理跑完回测后直接给出收益和最大回撤，不用自己搭一套脚本。",
+      "why": "它把回测引擎和对话式代理接在一起，还做了多语言阶段标签，说明交易工具正在往“边聊边跑”的交互形态靠。",
+      "caveat": "是快速迭代中的项目，README 里混着新闻和路线图，回测结果依赖配置，不能当成实盘交易建议。"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": "7,836",
+      "language": "Python",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 4
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 7836,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 57,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 57,
+      "selectionReasons": [
+        "Daily Trending 第 4 名",
+        "近 30 天首次发现",
+        "较上次记录增长 7836 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "Reverse API Engineer > **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) Install The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstr",
+      "summary": "让浏览器或 AI 代理去逛一个网站，把网站实际发出的请求抓下来，再自动写成带类型定义的接口客户端代码。",
+      "problem": "流程是给一个网址和目标，浏览器访问后把网络流量存成 HAR 文件，再由配置好的模型读流量、生成 Python、TypeScript、Go 等十多种语言的客户端。省掉了手动开开发者工具、复制 cURL 再拼代码的步骤。",
+      "explanation": "流程是给一个网址和目标，浏览器访问后把网络流量存成 HAR 文件，再由配置好的模型读流量、生成 Python、TypeScript、Go 等十多种语言的客户端。省掉了手动开开发者工具、复制 cURL 再拼代码的步骤。",
+      "example": "想批量抓某招聘网站的全部职位，说一句目标，它跑完浏览器后直接给出一份能返回职位列表的 Python 代码。",
+      "why": "首次上榜就冲到日榜第 4，说明“让代理读流量写客户端”这个思路正好踩中很多人手动逆向接口的痛点。",
+      "caveat": "是开发工具，依赖你配置的模型和浏览器环境；抓取网站数据要自己注意对方的使用条款，安装还受部分旧平台限制。"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "stars": "1,354",
+      "language": "HTML",
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "createdAt": "2026-12-19T18:23:00Z",
+      "updatedAt": "2026-12-23T00:44:09Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 14
+        }
+      ],
+      "signals": {
+        "ageDays": 4,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 82,
+        "starGrowthRate": 0.064,
+        "qualityScore": 21,
+        "creative": [
+          "隐私与本地运行"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 2,
+        "new": 53,
+        "discovery": 35
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 53,
+      "selectionReasons": [
+        "创建约 4 天",
+        "较上次记录增长 82 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.** The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**. 8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading. One native binary. No signup, no API keys. **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator** OpenTick in numbers | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary | | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily | | Runtime dependencies | **0**: no npm, no CDN, no framework, no database | | Install steps for users of the binary | **1**: copy one file and run it | | Docker image | **`FROM scratch`**: the binary and nothing else | | Rattle source | **about 3,600 lines** in 9 crates and their tests | | Live demo | runs in your browser tab with **no server at all** | Why OpenTick - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market stat",
+      "summary": "一个自托管的行情图表终端，单个可执行文件就能跑，界面只有 130 KB，不用注册也不用申请接口密钥。",
+      "problem": "它用 Anthropic 的 Rattle 写成，整个终端界面和图表引擎编译进一个二进制文件，运行时零依赖。README 列出 8 个时间周期、8 个指标、11 种画线工具，还有价格提醒、逐根回放、盘口深度和模拟交易。",
+      "explanation": "它用 Anthropic 的 Rattle 写成，整个终端界面和图表引擎编译进一个二进制文件，运行时零依赖。README 列出 8 个时间周期、8 个指标、11 种画线工具，还有价格提醒、逐根回放、盘口深度和模拟交易。",
+      "example": "在自己电脑上双击运行，就能看四个市场的实时行情并画线做模拟交易，数据留在本地，不用登录任何账号。",
+      "why": "创建约 4 天就上榜，卖点是把图表终端压到 130 KB、约 8 MB 内存，这种极简自托管路线在交易工具里不常见。",
+      "caveat": "是刚起步的实验性项目，Rattle 语言生态很小，功能深度和长期维护都还要观察。"
+    },
+    {
+      "name": "aliumutidiz/frame-rust",
+      "url": "https://github.com/aliumutidiz/frame-rust",
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "stars": "1,462",
+      "language": "Rust",
+      "topics": [
+        "animated-wallpaper",
+        "cubism",
+        "desktop-app",
+        "desktop-wallpaper",
+        "directx12",
+        "dx12",
+        "live-wallpaper",
+        "live2d"
+      ],
+      "createdAt": "2026-12-13T16:05:35Z",
+      "updatedAt": "2026-12-23T00:43:13Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 10
+        }
+      ],
+      "signals": {
+        "ageDays": 10,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 208,
+        "starGrowthRate": 0.166,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 9,
+        "new": 52,
+        "discovery": 32
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 52,
+      "selectionReasons": [
+        "创建约 10 天",
+        "较上次记录增长 208 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "frame-rust Lightweight, open-source live wallpaper engine for Windows 10 &amp; 11 in Rust — Wallpaper Engine scenes, Live2D, video, web, and apps. - Plays **Wallpaper Engine scenes**, **videos**, **web pages**, **Live2D models**, and **Windows apps** behind your desktop icons (including Windows 11 24H2). - Uses a fraction of the RAM and prefers your integrated GPU so games stay unaffected. - Automatically pauses when a fullscreen/maximized app is active, on battery, or when the screen is locked. - Free, open-source, and self-contained — no extra runtimes or manual DLL setup required. Download & Requirements 1. Download **`frame-rust-*-win64-setup.msi`** (installer) or **`frame-rust-*-win64-portable.zip`** from **GitHub Releases**. 2. Run **`frame-rust.exe`** — hardware-accelerated video (`libmpv-2.dll`, LGPL-2.1) is bundled. | Content Type | Wallpaper Engine / Steam Required? | | **Video, Image, GIF, Web, Live2D (`.model3.json` / `.zip` / `.7z`), App (`.exe`), Free Sources** (Wallhaven, NASA, Wikimedia, MotionBGs, Wallsflow) | **No** — works standalone out of the box | | **YouTube URL Import & Stream** | **Optional external `yt-dlp`** — not bundled; install separately (e.g. `winget",
+      "summary": "Windows上的动态壁纸引擎，能放WallpaperEngine场景、视频、网页和Live2D模型。",
+      "problem": "用 Rust 写成，支持把动态内容放在桌面图标后面，包括 Windows 11 24H2。它会优先用集成显卡，在全屏应用、电池供电或锁屏时自动暂停，安装包自带视频解码库，不用另装运行环境。",
+      "explanation": "用 Rust 写成，支持把动态内容放在桌面图标后面，包括 Windows 11 24H2。它会优先用集成显卡，在全屏应用、电池供电或锁屏时自动暂停，安装包自带视频解码库，不用另装运行环境。",
+      "example": "把一段喜欢的视频或一个会动的卡通角色设成桌面背景，打游戏时它自动停下，不抢显卡。",
+      "why": "创建约 10 天、增长 208 Star，说明“轻量、自带依赖、不折腾”的桌面工具仍然有明确需求。",
+      "caveat": "只支持 Windows 10/11，是较新的项目；导入 YouTube 链接需要另装 yt-dlp，部分内容格式的支持范围要看 README。"
+    },
+    {
+      "name": "11charts/11charts-app",
+      "url": "https://github.com/11charts/11charts-app",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "stars": "1,159",
+      "language": "Unknown",
+      "topics": [
+        "atas",
+        "atas-platform",
+        "atas-pro",
+        "atas-x",
+        "cvd",
+        "delta",
+        "flowsurface",
+        "ninjatrader"
+      ],
+      "createdAt": "2026-12-12T16:47:27Z",
+      "updatedAt": "2026-12-22T22:12:41Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 24
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 145,
+        "starGrowthRate": 0.143,
+        "qualityScore": 17,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": 1,
+        "new": 41,
+        "discovery": 31
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 41,
+      "selectionReasons": [
+        "创建约 11 天",
+        "较上次记录增长 145 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "11Charts **Order flow charts for crypto, on Windows and Mac. Free.** Footprints, delta clusters, CVD, volume profile, TPO, a DOM ladder, big trades and liquidations. The tape is recorded around the clock on 11Charts' servers - every market, whether anyone is watching or not - so any session can be replayed later. We're a team of software engineers. We were paying monthly for this kind of software and didn't think it was worth the money, so we wrote our own and give it away. Install Download from 11charts.xyz/download or from Releases. Both have the same files. | Windows 10 or 11, 64-bit | `11Charts-win64.zip` | | macOS 13 or newer, Apple Silicon | `11Charts-arm64.dmg` | There is no Intel Mac build. You need 8 GB of RAM and a few gigabytes of disk for the app's local cache of the markets you open. Java is bundled, there is nothing else to install. The build is not signed, so expect a warning on both systems: - **Windows:** SmartScreen warns, and some antivirus tools quarantine the file. If the zip vanishes after downloading, check the quarantine. - **macOS:** the app is blocked on first launch. Right-click it and choose Open. Close 11Charts before unpacking a newer zip over it. Then",
+      "summary": "免费的加密货币订单流终端，能看逐笔成交形成的足迹图、买卖力量对比和盘口阶梯，还支持回放历史行情。",
+      "problem": "面向 Windows 和 macOS，功能包括足迹图、delta 簇、CVD、成交量分布、TPO、DOM 阶梯、大单和爆仓标记。行情在项目方服务器上全天录制，所以任何时段都能事后回放；Java 已打包，不用另装。",
+      "explanation": "面向 Windows 和 macOS，功能包括足迹图、delta 簇、CVD、成交量分布、TPO、DOM 阶梯、大单和爆仓标记。行情在项目方服务器上全天录制，所以任何时段都能事后回放；Java 已打包，不用另装。",
+      "example": "想复盘某天比特币突然下跌时的逐笔成交，打开回放就能看到当时的买卖力量变化。",
+      "why": "创建约 11 天，作者说因为嫌同类软件订阅费不值才自己写，这种“自用后开源”的动机让它在交易工具里显得直接。",
+      "caveat": "是成品桌面应用但安装包未签名，Windows 和 macOS 首次运行都会报警告；没有 Intel Mac 版本，需要 8 GB 内存。"
+    },
+    {
+      "name": "DeepCybo-PhysAI/360-JEPA",
+      "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+      "stars": "1,267",
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-11T08:45:47Z",
+      "updatedAt": "2026-12-22T19:55:55Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 20
+        }
+      ],
+      "signals": {
+        "ageDays": 12,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 27,
+        "starGrowthRate": 0.022,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "learning",
+      "scores": {
+        "hot": 1,
+        "new": 34,
+        "discovery": 20
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 20,
+      "selectionReasons": [
+        "较上次记录增长 27 Star"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "Latent Prediction Is All You Need Yao&nbsp;Zhang 1,2,8 &nbsp; Shijie&nbsp;Lian 2,3,8 &nbsp; Bin&nbsp;Yu 2,4,8 &nbsp; Haishan&nbsp;Liu 2,5,8 &nbsp; Changti&nbsp;Wu 2,6,8 &nbsp; Hang&nbsp;Phung 9 &nbsp; Zheng&nbsp;Hu 2 &nbsp; Ruoqi&nbsp;Yang 2,8,10 &nbsp; Tao&nbsp;Luo 8,11 &nbsp; Kai&nbsp;Hu 8 &nbsp; Yichao&nbsp;Du 8 &nbsp; Zhirui&nbsp;Zhang 8 &nbsp; Zhaoyang&nbsp;Zeng 8 &nbsp; Yu&nbsp;Wu 1,† &nbsp; Kai&nbsp;Chen 2,7,8,† 1 Wuhan University &nbsp;&nbsp; 2 Zhongguancun Academy 3 Huazhong University of Science and Technology &nbsp;&nbsp; 4 Harbin Institute of Technology 5 Nanjing University &nbsp;&nbsp; 6 East China Normal University 7 Zhongguancun Institute of Artificial Intelligence &nbsp;&nbsp; 8 DeepCybo 9 SCUT &nbsp;&nbsp; 10 BUAA &nbsp;&nbsp; 11 ZJU † Corresponding authors Contents Overview · Method · Results · 360RepBench · Citation · Code Installation · Checkpoints · Feature Extraction · Training · Evaluation · License 🔥 News **December 18, 2026** - 🚀 **Code release** · Train an encoder or extract dense features with a pretrained model. - 🤗 **Model weights** · Three ViT-L/16 checkpoints are available on Hugging Face, including the MTPano-140k variant. - 🖼️ **PanoEnhance-10K*",
+      "summary": "研究全景图像表示学习的方法和配套评测基准，用预测潜在表示的方式训练模型，并放出预训练权重供人提取特征。",
+      "problem": "项目用 Python 写成，README 说明可以训练编码器或用预训练模型提取稠密特征，Hugging Face 上有三个 ViT-L/16 检查点，包括 MTPano-140k 变体，还配了 360RepBench 评测集。",
+      "explanation": "项目用 Python 写成，README 说明可以训练编码器或用预训练模型提取稠密特征，Hugging Face 上有三个 ViT-L/16 检查点，包括 MTPano-140k 变体，还配了 360RepBench 评测集。",
+      "example": "做全景相机或虚拟现实相关研究的人，可以直接下载权重提取图像特征，不用从零训练。",
+      "why": "全景图像的研究工具和基准都不多，它把代码、权重和评测集一起放出，对做 360 度视觉的人有参考价值。",
+      "caveat": "是研究项目，面向有训练和评测经验的人，需要 GPU 和相应环境，普通开发者上手门槛较高。"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "stars": "986",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-12T17:49:42Z",
+      "updatedAt": "2026-12-22T22:32:20Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 29
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 75,
+        "starGrowthRate": 0.082,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 1,
+        "new": 37,
+        "discovery": 20
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 20,
+      "selectionReasons": [
+        "较上次记录增长 75 Star"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "Cloud Lab A real-time volumetric cloud renderer for WebGL 2. Fly through a seeded formation, move the light across its rim, or take a section through the density field. Open Cloud Lab · Fly through the sunset · Watch the film **Eight cloud families × seven lighting rigs.** The form is independent of the light. Change from a silver backlight to moonlight without losing the seed, camera or phase of the wind. **Clouds move even with a fixed camera.** Pass time in seconds to `renderer.draw` and tune `wind`, `shear`, `lift` and `swirl` to shape the motion. Use the renderer Copy engine into a static site. Serve the directory over HTTP and keep the GLSL and noise volume next to the JavaScript modules. No build step or runtime package dependencies. The renderer owns the canvas context. You own time and the camera. Call `renderer.dispose()` when finished. To use it as a sky in another renderer, pass a separate canvas as a texture. The output includes tone mapping. Explore * Renderer reference covers units, parameters, integration, resource ownership and limitations. * Flight example shows one way to put the camera inside the cloud. From the repository root run `python3 -m http.server 8765 -",
+      "summary": "在浏览器里实时渲染体积云的演示项目，能飞进云层、移动光源、切开云体看内部，还带八种云型和七套光照。",
+      "problem": "基于 WebGL 2，用 JavaScript 写成，没有构建步骤和运行时依赖。云的形状和光照相互独立，换光源不会丢掉随机种子、相机位置和风的相位；把时间传给渲染函数，云就会随风移动。",
+      "explanation": "基于 WebGL 2，用 JavaScript 写成，没有构建步骤和运行时依赖。云的形状和光照相互独立，换光源不会丢掉随机种子、相机位置和风的相位；把时间传给渲染函数，云就会随风移动。",
+      "example": "做网页背景或游戏天空时，把渲染器拷进静态站点，就能得到会流动、能打光的云层。",
+      "why": "创建约 11 天，把体积云做成可直接嵌入的渲染器而不是一次性演示，这种可复用的设计在图形小项目里不多见。",
+      "caveat": "是演示和渲染器组件，不是完整产品；需要浏览器支持 WebGL 2，复杂场景下的帧率取决于设备显卡。"
+    }
+  ],
+  "closing": "今天最值得多看一眼的是 3FS 的存储架构和 reverse-api-engineer 的抓流量写代码思路；交易类项目扎堆，但大多还很新，先当工具试用，别当结论。"
+}
