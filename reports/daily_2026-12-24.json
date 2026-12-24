@@ -1,0 +1,446 @@
+{
+  "title": "AI 工程平台与手机控制工具同台",
+  "opening": "今天榜单里既有 MLflow 这种把 AI 应用调试、评估和成本管理打包在一起的老牌平台，也有 skyphone 这类用一句话就能让电脑通过语音操控安卓手机的新工具。真正让人多看两眼的是 ChipCell：把一台 LTE 基站塞进单颗 ESP32 芯片，只为了让一部手机加载一个网页。",
+  "score": 68,
+  "projects": [
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": "29,635",
+      "language": "Python",
+      "topics": [
+        "agentops",
+        "agents",
+        "ai",
+        "ai-governance",
+        "apache-spark",
+        "evaluation",
+        "langchain",
+        "llm-evaluation"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 1
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 29635,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 60,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 60,
+      "selectionReasons": [
+        "Daily Trending 第 1 名",
+        "近 30 天首次发现",
+        "较上次记录增长 29635 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over **60 million monthly downloads**, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, evaluation, prompt management, prompt optimization and an AI Gateway for managing costs and model access. Learn more at MLflow for LLMs and Agents. Website · Try Demo · Docs · News · Events Get Started in 3 Simple Steps From zero to full-stack LLMOps in minutes. No complex setup or major code changes required. Get Started → > **Fastest start — set up tracing with the MLflow setup wizard** > > > > Run this",
+      "summary": "一个开源的 AI 应用工程平台，帮团队调试、评估和监控模型应用，同时管住成本和模型访问权限。",
+      "problem": "它把追踪、评估、提示词管理和 AI 网关放在同一套平台里，支持自托管，用 Docker 或 Kubernetes 就能跑起来。README 提到月下载量超过 6000 万次，说明它已经是不少团队上线 AI 应用时的默认底座。",
+      "explanation": "它把追踪、评估、提示词管理和 AI 网关放在同一套平台里，支持自托管，用 Docker 或 Kubernetes 就能跑起来。README 提到月下载量超过 6000 万次，说明它已经是不少团队上线 AI 应用时的默认底座。",
+      "example": "团队上线一个客服机器人后，用 MLflow 记录每次对话的调用链，对比不同提示词的效果，并给模型调用设预算上限。",
+      "why": "它把“调试、评估、监控、控成本”收进一个开源平台，而不是让团队自己拼一堆脚本，这对正在把 AI 应用推向生产的人很实用。",
+      "caveat": "是成熟平台而非轻量工具，功能面广意味着上手和自托管都有一定运维成本，小项目可能用不到全部能力。"
+    },
+    {
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "stars": "30,240",
+      "language": "Python",
+      "topics": [
+        "hints",
+        "json-schema",
+        "parsing",
+        "pydantic",
+        "python",
+        "python310",
+        "python311",
+        "python312"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 2
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 30240,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 59,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 59,
+      "selectionReasons": [
+        "Daily Trending 第 2 名",
+        "近 30 天首次发现",
+        "较上次记录增长 30240 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfire :fire: Logfire is an observability and evaluation platform for AI applications and agents. Debug and trace agent execution, evaluate AI outputs, and manage model interactions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some breaking changes compared to Pydantic V1. If you're using Pydantic V1 you may want to look at the pydantic V1.10 Documentation or, `1.10.X-fixes` git branch. Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your code base and projects: `from pydantic import v1 as pydantic_v1`. Help See documentation for more details. Installation Install using `pip install -U pydantic` or `conda install pydantic -c conda-forge`. For more installation options to make Pydantic even faster, see the Install section in the document",
+      "summary": "用 Python 类型提示做数据校验的库，让输入数据在进入业务逻辑前就被检查干净，省掉大量手写判断。",
+      "problem": "你在代码里用纯 Python 写法描述数据应该长什么样，它负责校验和解析，和编辑器、检查工具配合得不错。V2 是重写版本，性能和功能都有提升，也带来一些不兼容改动。",
+      "explanation": "你在代码里用纯 Python 写法描述数据应该长什么样，它负责校验和解析，和编辑器、检查工具配合得不错。V2 是重写版本，性能和功能都有提升，也带来一些不兼容改动。",
+      "example": "接收用户提交的表单或接口数据时，先定义好字段类型和必填项，Pydantic 会自动拦下格式不对的请求并给出明确报错。",
+      "why": "它把“数据该是什么样”直接写进代码，而不是散落在各处 if 判断里，这种设计让它成为 Python 生态里被反复依赖的基础件。",
+      "caveat": "是成熟的基础库，但 V1 到 V2 有破坏性变更，老项目升级需要留出迁移时间。"
+    },
+    {
+      "name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "stars": "34,479",
+      "language": "Java",
+      "topics": [
+        "java",
+        "kafka",
+        "scala",
+        "streaming"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 3
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 34479,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 58,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 58,
+      "selectionReasons": [
+        "Daily Trending 第 3 名",
+        "近 30 天首次发现",
+        "较上次记录增长 34479 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "**Apache Kafka** is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Java installed. We build and test Apache Kafka with Java versions 17 and 25. The `release` parameter in javac is set to `11` for the clients and streams modules, and `17` for the rest, ensuring compatibility with their respective minimum Java versions. Similarly, the `release` parameter in scalac is set to `11` for the streams modules and `17` for the rest. Scala 2.13 is the only supported version in Apache Kafka. Build a JAR and run it Follow instructions in https://kafka.apache.org/quickstart Build source JAR Build aggregated javadoc Build javadoc and scaladoc Run unit/integration tests Force re-running tests without code change Running a particular unit/integration test Running a particular unit/integration test N times Running a particular test method within a unit/integration test Running a particular unit/integration test with log4j output By default, there will be only a small number of logs output while testing. You can adjust it by changing the `",
+      "summary": "一个分布式事件流平台，让大量系统之间持续传递和处理数据，常用于数据管道和实时分析场景。",
+      "problem": "它把消息以流的形式在多个服务间传递，支持高吞吐的数据管道、流式分析和数据集成。README 说明构建和测试需要 Java 17 及以上，客户端模块兼容 Java 11。",
+      "explanation": "它把消息以流的形式在多个服务间传递，支持高吞吐的数据管道、流式分析和数据集成。README 说明构建和测试需要 Java 17 及以上，客户端模块兼容 Java 11。",
+      "example": "电商平台把下单、支付、发货等事件持续写进 Kafka，库存系统和推荐系统各自订阅自己关心的那部分，不用互相直接调用。",
+      "why": "它长期是实时数据管道的标准选项，今天仍在榜单上，说明“系统之间持续传数据”这件事依然是很多架构的刚需。",
+      "caveat": "是成熟的基础设施，但部署和运维门槛不低，小规模场景未必需要引入整套集群。"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "stars": "999",
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "chatgpt",
+        "cli",
+        "computer-use",
+        "desktop-app",
+        "ios"
+      ],
+      "createdAt": "2026-12-20T16:38:28Z",
+      "updatedAt": "2026-12-24T04:17:10Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 25
+        }
+      ],
+      "signals": {
+        "ageDays": 4,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 999,
+        "starGrowthRate": 0,
+        "qualityScore": 21,
+        "creative": [
+          "轻量工具"
+        ]
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 15,
+        "new": 79,
+        "discovery": 65
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 79,
+      "selectionReasons": [
+        "创建约 4 天",
+        "近 30 天首次发现",
+        "较上次记录增长 999 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "**English** · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Français · Русский skyphone **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive** **🤖 One-Sentence Setup for Computers** · **Android download (APK)** · v0.3.1 On Android 13+, the standalone app runs with no computer, USB or ADB required. 🌐 Official Website · 💬 Discussions · One-Sentence Setup · Android App · Desktop App · Downloads · CLI · Quick Start · AI Agents · 📖 Command Reference · FAQ 🤖 One-Sentence Setup with Your AI Agent Send this line to Codex or Claude Code to install, check the connection, and start `skyphone` automatically: > [!IMPORTANT] > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)**; direct MCP device tools (`screenshot`, `tap`, `swipe`, `launch_app`) work without Skydive. > > **Authorized use only:** No confirmation prompts, app allowlists, or rate limits — if ADB can mirror the screen, the model can operate it; run only on devices and accounts you own or are authorized to control, and stop anytime with `Ctrl+C` / `skyphone stop`. Prefer a visual app or manual commands? Get the Desktop App & ",
+      "summary": "一个用 Rust 写的命令行工具，把安卓手机屏幕实时传到 ChatGPT 的电脑操控引擎，再用语音或文字指挥手机。",
+      "problem": "它通过 WebRTC 把手机画面流出去，让模型看到屏幕后执行点击、滑动等操作。README 提到安卓 13 以上有独立 App，不需要电脑、USB 或 ADB；实时操控需要付费的 ChatGPT 订阅。",
+      "explanation": "它通过 WebRTC 把手机画面流出去，让模型看到屏幕后执行点击、滑动等操作。README 提到安卓 13 以上有独立 App，不需要电脑、USB 或 ADB；实时操控需要付费的 ChatGPT 订阅。",
+      "example": "坐在电脑前说一句“帮我在手机上打开设置并连上 Wi-Fi”，工具把画面传给模型，模型再一步步操作手机完成。",
+      "why": "把手机屏幕和语音指令接进电脑操控引擎，思路很直接；单文件命令行加独立 App 的形态，也让“让 AI 操作手机”这件事变得容易试。",
+      "caveat": "是实验性工具，实时操控依赖付费订阅，且没有确认提示和操作白名单，只适合在自己拥有或获授权的设备上使用。"
+    },
+    {
+      "name": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "stars": "1,086",
+      "language": "C",
+      "topics": [],
+      "createdAt": "2026-12-21T10:00:52Z",
+      "updatedAt": "2026-12-24T04:29:51Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 23
+        }
+      ],
+      "signals": {
+        "ageDays": 3,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1086,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "security",
+      "scores": {
+        "hot": 15,
+        "new": 75,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 75,
+      "selectionReasons": [
+        "创建约 3 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1086 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "ChipCell **English** · 简体中文 **How small can an LTE base station be if all you want is for one phone to load one web page?** **We fit it on a single ESP32-S31.** The same chip transmits the LTE signal, authenticates the test SIM and serves the page. > [!WARNING] > **RF transmission · Authorized, shielded labs only** > > Flashing, power-up or reset can start transmission even without a test subscriber. **A responding phone can keep the board transmitting indefinitely.** Close the RF enclosure and isolate the reference feed before connecting USB. Power off before opening it. > > We tested in a controlled, RF-shielded environment. Follow local spectrum regulations, obtain any required authorization and prevent interference with other users. Quick start · Test SIM · Settings · Architecture · Results · Speed Up and Stability · RC filter · Roadmap **Tested on iPhone 16 and vivo S17t · LTE Band 41 · 2500 MHz · 5 MHz TDD** In separate shielded tests with Wi-Fi off, both phones registered with ChipCell over LTE and loaded `http://172.16.0.1/` from the ESP32-S31. The default demo serves only this local page. The iPhone 16 pictured above shows the current 660-byte page with the logo in Safari.",
+      "summary": "用一颗 ESP32 芯片搭出的单芯片 LTE 基站，能让一部手机完成注册并加载它提供的网页，是个极简的通信实验。",
+      "problem": "同一颗芯片负责发射 LTE 信号、验证测试 SIM 卡并提供网页服务。README 说在屏蔽实验室里用 iPhone 16 和 vivo S17t 测试过，默认只提供一个本地页面。",
+      "explanation": "同一颗芯片负责发射 LTE 信号、验证测试 SIM 卡并提供网页服务。README 说在屏蔽实验室里用 iPhone 16 和 vivo S17t 测试过，默认只提供一个本地页面。",
+      "example": "在屏蔽环境里，让一部手机通过这套装置注册到自建网络，然后打开浏览器访问它提供的本地地址，看到那个 660 字节的页面。",
+      "why": "把基站压缩到单颗芯片、只服务一个网页，这种“够用就好”的极端简化很有启发性，也让人直观看到 LTE 接入的最小闭环。",
+      "caveat": "是实验项目，只能在授权的屏蔽实验室里运行，上电就可能开始发射信号，必须遵守频谱法规并防止干扰。"
+    },
+    {
+      "name": "soci-art/3uFPSync-iOS",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "stars": "977",
+      "language": "Swift",
+      "topics": [],
+      "createdAt": "2026-12-19T19:41:53Z",
+      "updatedAt": "2026-12-24T03:31:07Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 28
+        }
+      ],
+      "signals": {
+        "ageDays": 5,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 977,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 15,
+        "new": 72,
+        "discovery": 59
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 72,
+      "selectionReasons": [
+        "创建约 5 天",
+        "近 30 天首次发现",
+        "较上次记录增长 977 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "3uFPSync-iOS 简体中文 | English 这个 App 能做什么 - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。 - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。 - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。 - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。 - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。 - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。 - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。 - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。 哪些 IPA 能装，哪些不能 **能装：** - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。 - **其他账号凭证加密的 App Store 原包**：在「设置 → 源凭证」填入原账号的 32 位十六进制 FairPlay 凭证后，App 会先尝试 c1f2 解密，失败再用源凭证解开 `priv`，然后统一用 c1f",
+      "summary": "一个 iOS 应用，能在手机上无线配对并安装 3uTools 下载的加密安装包，省去电脑和外部辅助工具。",
+      "problem": "它内置回环隧道，不用装 LocalDevVPN 等外部 App 就能连上本机服务；还能自动和 3u 服务器同步授权，把授权写进手机后安装加密 IPA。支持批量选择和从其他 App 直接打开安装包。",
+      "explanation": "它内置回环隧道，不用装 LocalDevVPN 等外部 App 就能连上本机服务；还能自动和 3u 服务器同步授权，把授权写进手机后安装加密 IPA。支持批量选择和从其他 App 直接打开安装包。",
+      "example": "在手机上从 3uTools 下载一个加密安装包，用这个 App 选中后自动完成授权和安装，不用再连电脑折腾。",
+      "why": "把无线配对、内置回环和授权同步收进一个 App，减少了安装加密包时的外部依赖，对经常在手机上装包的人省事。",
+      "caveat": "是移植项目，README 说明上游只实测过 LocalDevVPN 样本，其他加密包未逐个验证，兼容性有不确定性。"
+    },
+    {
+      "name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "stars": "124,551",
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "chrome",
+        "css",
+        "electron",
+        "html",
+        "javascript",
+        "nodejs",
+        "v8"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 10
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 124551,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": [
+          "轻量工具"
+        ]
+      },
+      "family": "frontend",
+      "scores": {
+        "hot": 51,
+        "new": 30,
+        "discovery": 44
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 44,
+      "selectionReasons": [
+        "近 30 天首次发现",
+        "较上次记录增长 124551 Star",
+        "轻量工具"
+      ],
+      "rank": 7,
+      "readmeExcerpt": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and CSS. It is based on Node.js and Chromium and is used by the Visual Studio Code and many other apps. Follow @electronjs on Twitter for important announcements. This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use `npm`. The preferred method is to install Electron as a development dependency in your app: For more installation options and troubleshooting tips, see installation. For info on how to manage Electron versions in your apps, see Electron versioning. Platform support Each Electron release provides binaries for macOS, Windows, and Linux. * macOS (Ventura and up): Electron provides 64-bit Intel and Apple Silicon / ARM binaries for macOS. * Windows (Windows 10 and up): Electron provides `x64` (`amd64`) and `arm64` binaries for Windows. * Linux: Electron provides `x64` (`",
+      "summary": "用网页技术写跨平台桌面应用的框架，让熟悉JavaScript、HTML和CSS的人也能做出Windows、macOS和Linux软。",
+      "problem": "它基于 Node.js 和 Chromium，把网页界面包成桌面程序。README 提到 Visual Studio Code 等应用就是用它做的，各平台都有预编译版本。",
+      "explanation": "它基于 Node.js 和 Chromium，把网页界面包成桌面程序。README 提到 Visual Studio Code 等应用就是用它做的，各平台都有预编译版本。",
+      "example": "一个前端开发者想做个本地笔记软件，用 Electron 把已有的网页界面打包成能双击打开的桌面应用，不用另学一套原生开发。",
+      "why": "它把网页开发经验直接搬到桌面端，降低了做跨平台软件的门槛，今天仍被大量工具类应用采用。",
+      "caveat": "是成熟框架，但打包体积和内存占用通常比原生应用大，对资源敏感的场景需要权衡。"
+    },
+    {
+      "name": "aliumutidiz/frame-rust",
+      "url": "https://github.com/aliumutidiz/frame-rust",
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "stars": "1,636",
+      "language": "Rust",
+      "topics": [
+        "animated-wallpaper",
+        "cubism",
+        "desktop-app",
+        "desktop-wallpaper",
+        "directx12",
+        "dx12",
+        "live-wallpaper",
+        "live2d"
+      ],
+      "createdAt": "2026-12-13T16:05:35Z",
+      "updatedAt": "2026-12-24T04:10:34Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 5
+        }
+      ],
+      "signals": {
+        "ageDays": 11,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 2,
+        "starGrowth": 174,
+        "starGrowthRate": 0.119,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 2,
+        "new": 44,
+        "discovery": 26
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 26,
+      "selectionReasons": [
+        "较上次记录增长 174 Star"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "frame-rust Live wallpapers for Windows and Linux, written in Rust. Your Wallpaper Engine scenes, videos, web pages, Live2D models and apps, running behind your desktop icons. Pick a wallpaper, apply it, and it takes over the desktop. Scenes are drawn by frame-rust itself. Credits The app · Features · Download · Linux · macOS · Performance · Build Why frame-rust - **Light.** Closing the window frees the whole interface; only the wallpaper and a tray icon stay. Wallpapers pause when a fullscreen or maximized app covers them, on battery saver and on the lock screen. - **Plays what you already have.** It reads your Wallpaper Engine subscriptions straight from Steam, and works without Wallpaper Engine for videos, pictures, web pages, Live2D models and apps. - **Stays out of the way.** On laptops with two GPUs, scenes and videos use the integrated one unless you ask otherwise. - **Open and local.** Free, GPL-3.0, no account and no telemetry. The app Library, Discover, Now Playing, displays and settings. The window takes its colour from whatever is playing. Features Wallpapers | Type | What works | | **Scene (2D and 3D)** | Wallpaper Engine `.pkg`, `.tex` and `.mdl` assets: effects, parti",
+      "summary": "一个用 Rust 写的 Windows 和 Linux 动态壁纸引擎，能播放 Wallpaper Engine 场景、视频、网页和 Live2D 模型。",
+      "problem": "它直接读取 Steam 里的 Wallpaper Engine 订阅，也支持视频、图片、网页和 Live2D 模型。窗口关闭后只留壁纸和托盘图标，全屏应用覆盖、省电模式或锁屏时会自动暂停。",
+      "explanation": "它直接读取 Steam 里的 Wallpaper Engine 订阅，也支持视频、图片、网页和 Live2D 模型。窗口关闭后只留壁纸和托盘图标，全屏应用覆盖、省电模式或锁屏时会自动暂停。",
+      "example": "把 Steam 里已订阅的动态壁纸直接套到桌面上，关掉设置窗口后壁纸继续跑，打游戏全屏时自动暂停不抢资源。",
+      "why": "能直接复用已有的 Wallpaper Engine 订阅，又强调低占用和自动暂停，对想换掉官方客户端的人是个务实的替代选择。",
+      "caveat": "是较新的开源项目，README 提到 Linux 和 macOS 支持仍在推进，跨平台体验可能不如 Windows 完整。"
+    }
+  ],
+  "closing": "今天最值得看的是 ChipCell 那种把复杂系统压到极简的尝试，以及 skyphone 把手机交给语音指令的直白思路；MLflow 和 Pydantic 则是稳扎稳打的基础件。"
+}
