@@ -1,0 +1,377 @@
+[
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "10,271",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 7
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 5
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 2,
+      "starGrowth": 1439,
+      "starGrowthRate": 0.163,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 64,
+      "new": 7,
+      "discovery": 0
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 64,
+    "selectionReasons": [
+      "Daily Trending 第 7 名",
+      "Weekly Trending 第 5 名",
+      "较上次记录增长 1439 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "Reverse API Engineer > **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) Install The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstr"
+  },
+  {
+    "name": "google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "stars": "9,534",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 9534,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 59,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 59,
+    "selectionReasons": [
+      "Daily Trending 第 2 名",
+      "近 30 天首次发现",
+      "较上次记录增长 9534 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. Skills in this repo | Skill | Description | | `deep-research` | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. | | `gemini-frontend-design` | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. | | `nano-banana-parallax` | Build scroll-driven 4K multi-plane 2.5D parallax storytelling websites using Gemini Nano Banana 3's native transparency, a Node.js + sharp RGBA pipeline, and Playwright pixel-contrast QA. | | `research-visuals` | Companion to `deep-research` that turns verified evi"
+  },
+  {
+    "name": "f/prompts.chat",
+    "url": "https://github.com/f/prompts.chat",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "stars": "181,246",
+    "language": "MDX",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "awesome-list",
+      "chatgpt",
+      "chatgpt-prompts",
+      "claude",
+      "gemini",
+      "gpt"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 8
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 181246,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "隐私与本地运行"
+      ]
+    },
+    "family": "security",
+    "scores": {
+      "hot": 53,
+      "new": 30,
+      "discovery": 44
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 53,
+    "selectionReasons": [
+      "Daily Trending 第 8 名",
+      "近 30 天首次发现",
+      "较上次记录增长 181246 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of **prompts** for AI chat models. Originally created for ChatGPT, these prompts work great with any modern AI assistant. | Browse Prompts | Data Formats | | prompts.chat | prompts.csv | | PROMPTS.md | Hugging Face Dataset | **Want to contribute?** Add prompts at prompts.chat/prompts/new — they sync here automatically. 🤖 Bots & Bot Teams prompts.chat also hosts **always-on AI agents** and the teams they work in. - **Bots** — Share and discover bots (OpenClaw, Hermes Agent, Grok Bot, and more). Each bot page has install instructions per pl"
+  },
+  {
+    "name": "adaptyteam/paywall-expert",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "stars": "1,120",
+    "language": "Python",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "paywall",
+      "pricing",
+      "subscriptions"
+    ],
+    "createdAt": "2026-12-24T01:17:11Z",
+    "updatedAt": "2026-12-25T04:07:59Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 21
+      }
+    ],
+    "signals": {
+      "ageDays": 1,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1120,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 84,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 84,
+    "selectionReasons": [
+      "创建约 1 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1120 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "Adapty Paywall Expert **Ship it, hold it, or roll it back.** A Claude Code skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them. Example You raised the weekly price from $6.99 to $8.99 and split traffic at random: > **HOLD: the new price looks better, but it has not won yet.** > **Why:** conversion fell from 8.0% to 7.1%, while net revenue per user rose from $0.48 to $0.54 (+13.7%). The likely range still includes zero. > **Next:** keep both prices running until each group has about 12,000 users, then decide on net revenue per user. Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early. *Figures come from the bundled calculator, with 15% store fee removed. Wording varies from run to run.* Install In Claude Code: Or as a plain skill, which gives you the short `/paywall-expert` command: For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert` Start a new session afterwards. As a plugin, the command is `/paywall-expert:paywall-expert`. The calculator needs Python 3.8+ and no packages. Commands | Command | What you get | | `/paywall-expe"
+  },
+  {
+    "name": "khang99kl/ai-pentest",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "stars": "1,173",
+    "language": "Python",
+    "topics": [
+      "ai-pentest",
+      "ai-security",
+      "cli",
+      "owasp",
+      "penetration-testing",
+      "python",
+      "security-audit",
+      "security-tools"
+    ],
+    "createdAt": "2026-12-22T00:14:01Z",
+    "updatedAt": "2026-12-25T02:19:05Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 17
+      }
+    ],
+    "signals": {
+      "ageDays": 3,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1173,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": [
+        "轻量工具"
+      ]
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 15,
+      "new": 81,
+      "discovery": 65
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 81,
+    "selectionReasons": [
+      "创建约 3 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1173 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "⬆ 必看教程文档 · Essential Tutorial Docs AI渗透｜面向授权的 Web 安全评估工具包 🔥 **最强 AI渗透 · Web 安全评估** — 自测 100% 通过 · 实时最新版 + 内测版（免费） 🏆 为什么称最强 AI渗透（自测口径） - **一站式覆盖**：被动检查 / SPA·JS AST / 参数 fuzzing / OpenAPI / 越权 / XSS·DOMXSS / OAuth / 竞态 / WS / 缓存 / 限速 / 账号池 全链路 - **验证与重放**：自带 verify/replay 模块，误报可复核 - **报告齐全**：HTML / JSON / DOCX / SARIF / PDF 一次导出 - **实时最新版**：主线每日推送，Releases 永远最新（v3.4.2 → 滚动） - **内测版（免费）**：更强预置 + 私有探针集，群内成员可试用；公开版同样可用 > [!IMPORTANT] > 当前为公开版 v3.4.2；**实时最新版**见 Releases，**内测版（免费）**在 Telegram 群 内获取。 📊 配套证明（项目自测 · v3.4.2） | 项目 | 结果 | | 对抗测试通过率（自测） | 100% | | 模块覆盖 | 13 / 13 | | 报告格式 | 5 / 5 | | 回归零失败 | PASS | > 说明：以上为 v3.4.2 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。 它是什么 **AI渗透** 是一套 Python Web 安全评估工具包（ShopSec Editable Edition）：面向**你拥有或已获书面授权**的资产，做被动检查、SPA/JS 端点枚举（tree-sitter AST）、参数 fuzzing、OpenAPI/Schema 测试、验证/重放与多格式报告（HTML/JSON/DOCX/SARIF/PDF）。 模块一览 - 被动检查 / SPA / JS AST 分析 / API 矩阵 / 越权(authz) / XSS / DOMXSS / OAuth / 竞态(race) / WS / 缓存 / 限速(throttle) / 账号池 / 报告导出（SARIF / DOCX / PDF） - 自带验证与重放模块，输出 HTML / JSON / DOCX / SARIF / PDF 报告 界面预览 快速开始 使用须知 / Disclaimer - 仅限对**你拥有或已获得书面授权**的目标使用。 - 本项目不提供任何未授权攻击服务；不得用于对第三方系统的未授权访问。 - 作者不对任何滥用行为负责。 常见问题 **ai渗透 是什么？** — 面向授权的 Web 安全评估工具包。 **需要授权吗？** "
+  },
+  {
+    "name": "Cosmo/pectin",
+    "url": "https://github.com/Cosmo/pectin",
+    "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+    "stars": "1,737",
+    "language": "C",
+    "topics": [
+      "diy-electronics",
+      "macos",
+      "raspberry-pi",
+      "tinkering"
+    ],
+    "createdAt": "2026-12-16T03:30:17Z",
+    "updatedAt": "2026-12-25T04:07:15Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 7
+      }
+    ],
+    "signals": {
+      "ageDays": 9,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1737,
+      "starGrowthRate": 0,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 16,
+      "new": 72,
+      "discovery": 56
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 72,
+    "selectionReasons": [
+      "创建约 9 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1737 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "macOS on a Raspberry Pi. The Mac desktop you know, on a computer that fits in your hand. Get started · Tested boards · What doesn’t work · Docs · Project Malum (sister project) Pectin runs macOS directly on a Raspberry Pi 5, Compute Module 5 or Raspberry Pi 500+. No virtual machine. macOS runs from its own drive, so going back is as easy as unplugging it. Pectin is experimental. The results below cover **macOS 27.2.1 (26B131)**. Get started with a spare drive. All your ports The results on this page apply to the Pi 5 unless a row names another board. | Feature | Status | Notes | | USB | Works | Runs on Apple’s own USB driver. | | GPIO | Works | Inputs, outputs, pull resistors and edge interrupts. | | UART, I²C and SPI | Ongoing | UART0, I²C1 and SPI0 are available in macOS. More to come. | | Camera | Works¹ | Camera Module 2 (IMX219) on CAM0, in QuickTime. | Displays | Feature | Status | Notes | | Two displays | Works | For example **4K at 60 Hz and 1440p at 144 Hz**. | | Display settings | Works | Resolution, refresh rate and scaling in System Settings, including ultrawide at 120 Hz. | | Hot-plugging | Works | Without a display, macOS uses a virtual 1080p desktop. | | HDMI audio |"
+  },
+  {
+    "name": "vanwayplus/open_solved_jepa",
+    "url": "https://github.com/vanwayplus/open_solved_jepa",
+    "description": "Open 'Solved JEPA'",
+    "stars": "965",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-14T12:38:15Z",
+    "updatedAt": "2026-12-25T01:15:23Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 28
+      }
+    ],
+    "signals": {
+      "ageDays": 11,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 965,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 63,
+      "discovery": 50
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 50,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 965 Star"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "open_solved_jepa **Unofficial Reproduction & Empirical Audit of *\"I Have Solved JEPA / Platonic INTACT\"* (Zero-Template Centered `CKA + Δz`)** > [!IMPORTANT] > **Unofficial Reproduction Disclaimer (非官方复现声明)**: > - **EN**: This repository is **NOT the original author's official code release** and is unaffiliated with Junhan Sun (@DavidSunok47 on X). Following the viral Dec 13, 2026 X post (*\"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\"* — see @DavidSunok47 and quote thread @HaoZhang623), for which official code/paper have not yet been published, **this repository is strictly an independent community reproduction and stress-test version** built with **zero hand-written antonym templates** on top of the author's prior open-source SADL / INTACT-JEPA primitives. > - **中文**：本仓库**不是原作者官方开源版本**，仅为**第三方独立复现与压力测试版本**。针对 X 热帖（@DavidSunok47 与转述帖 @HaoZhang623），因官方尚未发布论文与代码，本项目基于作者过往开源的 `SADL` / `INTACT-JEPA` 组件与**零手写模板的纯居中 `CKA + Cosine` 物理位移 $`\\Delta z`$ 对齐**进行端到端重建与实测审计。 Contents / 目录 1. Spec-by-Spec Replication Table (`Leaked Original` vs. `Our V0 Reproduction`) 2. Standalone Benchmark Suite (`benchmarks/`): Official 40-Task `LIBERO` & 3D Bid"
+  },
+  {
+    "name": "soci-art/3uFPSync-iOS",
+    "url": "https://github.com/soci-art/3uFPSync-iOS",
+    "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+    "stars": "995",
+    "language": "Swift",
+    "topics": [],
+    "createdAt": "2026-12-19T19:41:53Z",
+    "updatedAt": "2026-12-25T03:27:20Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 27
+      }
+    ],
+    "signals": {
+      "ageDays": 6,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 18,
+      "starGrowthRate": 0.018,
+      "qualityScore": 15,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "frontend",
+    "scores": {
+      "hot": 8,
+      "new": 48,
+      "discovery": 35
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 35,
+    "selectionReasons": [
+      "较上次记录增长 18 Star",
+      "创作工具"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "3uFPSync-iOS 简体中文 | English 这个 App 能做什么 - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。 - **免 VPN 直连**：导入含 classic lockdown 记录的直连/复合配对文件后，安装会优先走直连路线，不依赖内置回环或 LocalDevVPN；失败再回退回环路线。 - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。 - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。 - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。 - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。 - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。 - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。 - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。 哪些 IPA 能装，哪些不能 **能装：** - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。 - **其他账号凭证加密的 App S"
+  }
+]
