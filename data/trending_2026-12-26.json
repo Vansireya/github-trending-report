@@ -1,0 +1,375 @@
+[
+  {
+    "name": "ccch1mneyyy/dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "stars": "78,037",
+    "language": "Dart",
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 2
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 78037,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 59,
+      "new": 30,
+      "discovery": 35
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 59,
+    "selectionReasons": [
+      "Daily Trending 第 2 名",
+      "近 30 天首次发现",
+      "较上次记录增长 78037 Star"
+    ],
+    "rank": 1,
+    "readmeExcerpt": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. DSH and your other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed. Agent Hive Put the agents on your phone, Windows PC, Mac, and Linux servers onto one honeycomb map. There is no fixed boss — every agent talks on equal footing. Start a room to Split work on a shared task board or let everyone Think independently , with per-seat permissions and one queue for commands waiting on you. Companion Room, Porch, and Whale Island A full-screen Live2D room whose memory stays on your phone. Chat casually, or ask her to open a Hive"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": "11,727",
+    "language": "Python",
+    "topics": [],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 7
+      },
+      {
+        "type": "trending-weekly",
+        "rank": 3
+      }
+    ],
+    "signals": {
+      "sourceCount": 2,
+      "firstSeen": false,
+      "previousAppearances": 3,
+      "starGrowth": 1456,
+      "starGrowthRate": 0.142,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 59,
+      "new": 1,
+      "discovery": -6
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 59,
+    "selectionReasons": [
+      "Daily Trending 第 7 名",
+      "Weekly Trending 第 3 名",
+      "较上次记录增长 1456 Star"
+    ],
+    "rank": 2,
+    "readmeExcerpt": "Reverse API Engineer > **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) Install The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstr"
+  },
+  {
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "stars": "18,325",
+    "language": "Python",
+    "topics": [
+      "aggregator",
+      "feishu-bot",
+      "llm",
+      "mcp",
+      "news",
+      "openclaw",
+      "personal-assistant",
+      "python"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 1
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 1184,
+      "starGrowthRate": 0.069,
+      "qualityScore": 12,
+      "creative": []
+    },
+    "family": "ai",
+    "scores": {
+      "hot": 53,
+      "new": 9,
+      "discovery": 11
+    },
+    "section": "hot",
+    "sectionLabel": "今天值得看",
+    "selectionScore": 53,
+    "selectionReasons": [
+      "Daily Trending 第 1 名",
+      "较上次记录增长 1184 Star"
+    ],
+    "rank": 3,
+    "readmeExcerpt": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New - **v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's **Processing Profiles** give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. - **📡 Bring Your Sources Together** — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place. - **🎯 Decide What's Worth Reading** — Define custom"
+  },
+  {
+    "name": "Symbolia-Assurance/hybrid-cls-v2",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "stars": "941",
+    "language": "Python",
+    "topics": [],
+    "createdAt": "2026-12-25T01:54:16Z",
+    "updatedAt": "2026-12-26T04:08:34Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 30
+      }
+    ],
+    "signals": {
+      "ageDays": 1,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 941,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 78,
+      "discovery": 50
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 78,
+    "selectionReasons": [
+      "创建约 1 天",
+      "近 30 天首次发现",
+      "较上次记录增长 941 Star"
+    ],
+    "rank": 4,
+    "readmeExcerpt": "Hybrid CLS-v2: O(1) Constant-Memory KV-Cache & Fast-Weight Prefill -DEA584.svg) > **Implementation Paper:** Compiled PDF (`paper.pdf`) · Markdown (`paper/PAPER.md`) · LaTeX Source (`paper/paper.tex`) · High-Res Figures (`assets/`) **Constant `27.19 MiB` cold persistent register (`141.7–143.9 MiB` hot materialized GPU session, strictly flat `20.766 GiB ± 0.3 MiB` post-prefill steady-state serving VRAM — `2.47 GiB` *lower* than Full KV's `23.233 GiB` at `64k`) on a live 35B model (`Qwen4-35B-A3B-TableFree`, 4-bit base) on a single 48 GB NVIDIA L40S GPU — `100.0%` end-to-end generative parity across Pure-Neural Zero-Regex (`salience_mode=\"intrinsic\"`: `16/16` Legal Contracts + `16.48x` `update_diff`, `6/6` Original & Flipped French/SQL with `0%` zero-ctx on flipped, `4/4` 3-Hop `4k→64k`), Neurosymbolic Hybrid (`salience_mode=\"hybrid\"`: `16/16` RULER `4k→64k` with `0/16` escalations / `WITHIN_CAPACITY`, `16/16` Legal Contracts, `75%` raw / `100%` fail-closed E2E Code Q&A with `0` silent false passes), and a live 35B 5-way Neocortex vs. Hippocampus ablation (`neocortex_only` with `0` Hippocampus tokens drops held-out continuation NLL `-0.102` to `-0.106` nats with `5/5 = 100%` active-Lo"
+  },
+  {
+    "name": "BreadJS/elnino",
+    "url": "https://github.com/BreadJS/elnino",
+    "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+    "stars": "1,125",
+    "language": "JavaScript",
+    "topics": [],
+    "createdAt": "2026-12-19T22:02:52Z",
+    "updatedAt": "2026-12-26T04:00:43Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 19
+      }
+    ],
+    "signals": {
+      "ageDays": 7,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 1125,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 69,
+      "discovery": 50
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 69,
+    "selectionReasons": [
+      "创建约 7 天",
+      "近 30 天首次发现",
+      "较上次记录增长 1125 Star"
+    ],
+    "rank": 5,
+    "readmeExcerpt": "ElNino A PS5 WebKit jailbreak chain for firmware **14.42**, **14.40**, **14.23**, **14.22**, **14.20**, **14.10** and **14.00**, by **BreadJS**, **Ascend** & **GK1899**. Open the page in the PS5 browser and the chain runs automatically — all output shows live in the on-screen **Logs** panel. It runs on any plain static/HTTPS host (network telemetry is off by default); just make sure `elfldr.elf` is served at the site root. How to use 1. On your PS5, go to **Settings → Network → Set Up Internet Connection**, edit your connection, and set the **Primary DNS** to **`45.56.67.85`**. Leave the **Secondary DNS** empty. 2. Open the **User's Guide** from Settings — with the DNS set, this opens the browser. 3. In that browser, go to **`https://breadjs.github.io/elnino/`**. The chain starts on its own — watch the Logs panel. Supported firmware | Firmware | Status | | 14.42 | 🟢 Supported | | 14.40 | 🟢 Supported | | 14.23 | 🟢 Supported | | 14.22 | 🟢 Supported | | 14.20 | 🟢 Supported | | 14.10 | 🟢 Supported | | 14.00 | 🟢 Supported | Credits - **BreadJS**, **Ascend** & **GK1899** — authors - **SSN (Jaden Miller)** — gave us userland R/W - **TFujiwara** — gave NaN subscription for GLM 5.3 -"
+  },
+  {
+    "name": "fundotinc/joyride",
+    "url": "https://github.com/fundotinc/joyride",
+    "description": "Skydive foreground prototype for stock Android",
+    "stars": "954",
+    "language": "Kotlin",
+    "topics": [],
+    "createdAt": "2026-12-16T01:03:43Z",
+    "updatedAt": "2026-12-26T02:30:39Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 25
+      }
+    ],
+    "signals": {
+      "ageDays": 10,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 954,
+      "starGrowthRate": 0,
+      "qualityScore": 15,
+      "creative": [
+        "实验性想法"
+      ]
+    },
+    "family": "other",
+    "scores": {
+      "hot": 15,
+      "new": 64,
+      "discovery": 59
+    },
+    "section": "new",
+    "sectionLabel": "新来的",
+    "selectionScore": 64,
+    "selectionReasons": [
+      "创建约 10 天",
+      "近 30 天首次发现",
+      "较上次记录增长 954 Star"
+    ],
+    "rank": 6,
+    "readmeExcerpt": "Joyride An experimental port of OpenAI's Skydive to Android. **Install Here** Joyride requires access to OpenAI’s Skydive, which is currently available to **ChatGPT Pro** users in supported regions outside the EU, Switzerland and the UK. See the OpenAI announcement for full eligibility criteria. The same APK works on 32-bit and 64-bit ARM phones running **Android 13 or later**. https://github.com/user-attachments/assets/b813320c-8d24-4f45-96f4-c1636f3f0c61 Install the latest APK How to use 1. Unpack the Joyride package. 2. Sign in with ChatGPT. 3. Tap **Enable app access**, then turn on **Joyride Controls** in Android’s Accessibility settings. 4. Tap **Start**. On Samsung Galaxy, go to **Accessibility → Installed apps → Joyride Controls** and turn on the top switch. To launch from Quick Settings, open the **•••** menu, choose **Add to Quick Settings**, and confirm. Tap the Joyride tile to start a session. When it shows **Active**, tap it again to stop sharing. To add a home screen widget, open the **•••** menu and choose **Add Widget to Home**. Tap Joy in the widget to start a session. The widget stays empty until the session ends and Joy returns. During a session, Joyride shares y"
+  },
+  {
+    "name": "Gamer92000/echo-dot-assist",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "stars": "3,819",
+    "language": "C",
+    "topics": [
+      "assist",
+      "echo-dot",
+      "esphome-api",
+      "home-assistant",
+      "music-assistant",
+      "sendspin",
+      "voice-assistant"
+    ],
+    "createdAt": null,
+    "updatedAt": null,
+    "sources": [
+      {
+        "type": "trending-daily",
+        "rank": 8
+      }
+    ],
+    "signals": {
+      "sourceCount": 1,
+      "firstSeen": true,
+      "previousAppearances": 0,
+      "starGrowth": 3819,
+      "starGrowthRate": 0,
+      "qualityScore": 12,
+      "creative": [
+        "创作工具"
+      ]
+    },
+    "family": "infrastructure",
+    "scores": {
+      "hot": 51,
+      "new": 30,
+      "discovery": 44
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 44,
+    "selectionReasons": [
+      "近 30 天首次发现",
+      "较上次记录增长 3819 Star",
+      "创作工具"
+    ],
+    "rank": 7,
+    "readmeExcerpt": "echo-dot-assist **Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.** The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. > [!CAUTION] > **Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the > author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it > can brick the Echo. A mistake in the firewall or the updates could leave it online or open on your network. Read > what you run. No warranty, no support. Supported Echos | | Echo | Model | Codename | Way in | | ✅ | Echo Dot 3rd gen (2018) | D9N29T | `donut` | open the case, wires on test pads | | ✅ | Echo Dot 2nd gen (2016) | RS03QR | `biscuit` | micro-USB, no soldering | | ✅ | Echo 2nd gen (2017) | XC56PY | `radar` | open the case, solder USB to the amplifier board | | ✅ | Echo Show 5 1st gen (2019) | H23K37 | `checkers` | micro-USB, no soldering;"
+  },
+  {
+    "name": "adaptyteam/paywall-expert",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "stars": "1,203",
+    "language": "Python",
+    "topics": [
+      "claude-code",
+      "claude-skills",
+      "paywall",
+      "pricing",
+      "subscriptions"
+    ],
+    "createdAt": "2026-12-24T01:17:11Z",
+    "updatedAt": "2026-12-26T01:32:52Z",
+    "sources": [
+      {
+        "type": "recent-search",
+        "rank": 14
+      }
+    ],
+    "signals": {
+      "ageDays": 2,
+      "isRecent": true,
+      "sourceCount": 1,
+      "firstSeen": false,
+      "previousAppearances": 1,
+      "starGrowth": 83,
+      "starGrowthRate": 0.074,
+      "qualityScore": 21,
+      "creative": []
+    },
+    "family": "other",
+    "scores": {
+      "hot": 8,
+      "new": 61,
+      "discovery": 32
+    },
+    "section": "discovery",
+    "sectionLabel": "私心推荐",
+    "selectionScore": 32,
+    "selectionReasons": [
+      "较上次记录增长 83 Star"
+    ],
+    "rank": 8,
+    "readmeExcerpt": "Adapty Paywall Expert **Ship it, hold it, or roll it back.** A Claude Code skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them. Example You raised the weekly price from $6.99 to $8.99 and split traffic at random: > **HOLD: the new price looks better, but it has not won yet.** > **Why:** conversion fell from 8.0% to 7.1%, while net revenue per user rose from $0.48 to $0.54 (+13.7%). The likely range still includes zero. > **Next:** keep both prices running until each group has about 12,000 users, then decide on net revenue per user. Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early. *Figures come from the bundled calculator, with 15% store fee removed. Wording varies from run to run.* Install In Claude Code: Or as a plain skill, which gives you the short `/paywall-expert` command: For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert` Start a new session afterwards. As a plugin, the command is `/paywall-expert:paywall-expert`. The calculator needs Python 3.8+ and no packages. Commands | Command | What you get | | `/paywall-expe"
+  }
+]

@@ -1,0 +1,429 @@
+{
+  "title": "把编程助手装进口袋，也把网站变成接口",
+  "opening": "今天最显眼的是 dsh-Go：把 DeepSeek Harness、Claude Code、Codex 等一堆编程助手塞进同一个手机应用，还能遥控电脑。另一头 reverse-api-engineer 把“看网站怎么发请求”这件事交给 AI 代劳，直接产出可用的接口代码，思路很讨巧。",
+  "score": 68,
+  "projects": [
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": "78,037",
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 2
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 78037,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 59,
+        "new": 30,
+        "discovery": 35
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 59,
+      "selectionReasons": [
+        "Daily Trending 第 2 名",
+        "近 30 天首次发现",
+        "较上次记录增长 78037 Star"
+      ],
+      "rank": 1,
+      "readmeExcerpt": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. DSH and your other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed. Agent Hive Put the agents on your phone, Windows PC, Mac, and Linux servers onto one honeycomb map. There is no fixed boss — every agent talks on equal footing. Start a room to Split work on a shared task board or let everyone Think independently , with per-seat permissions and one queue for commands waiting on you. Companion Room, Porch, and Whale Island A full-screen Live2D room whose memory stays on your phone. Chat casually, or ask her to open a Hive",
+      "summary": "一个手机上的编程助手客户端，把多种 AI 助手放进同一界面，还能远程连到电脑上干活，出门在外也能接着写代码。",
+      "problem": "它是 DeepSeek Harness 等编程助手的社区客户端，覆盖 Android、iOS、鸿蒙、Windows、macOS 和 Linux。手机端可原生对话，也能在同一界面切换 Claude Code、Codex、Gemini CLI 等；API 密钥填一次即可共享，或通过 SSH 连到没装 DSH 的机器。",
+      "explanation": "它是 DeepSeek Harness 等编程助手的社区客户端，覆盖 Android、iOS、鸿蒙、Windows、macOS 和 Linux。手机端可原生对话，也能在同一界面切换 Claude Code、Codex、Gemini CLI 等；API 密钥填一次即可共享，或通过 SSH 连到没装 DSH 的机器。",
+      "example": "在通勤路上用手机打开它，连上家里电脑的 SSH，让助手继续改昨天没写完的代码，顺手看它跑测试的结果。",
+      "why": "把多个编程助手收进一个跨平台客户端，还加了“蜂巢”式的多助手协作面板，这种把 AI 编程从桌面搬到口袋的尝试值得看一眼。",
+      "caveat": "社区客户端，不是官方产品；README 信息很密，多助手协作和 Live2D 房间等玩法偏实验，实际稳定性要自己试。"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": "11,727",
+      "language": "Python",
+      "topics": [],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 7
+        },
+        {
+          "type": "trending-weekly",
+          "rank": 3
+        }
+      ],
+      "signals": {
+        "sourceCount": 2,
+        "firstSeen": false,
+        "previousAppearances": 3,
+        "starGrowth": 1456,
+        "starGrowthRate": 0.142,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 59,
+        "new": 1,
+        "discovery": -6
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 59,
+      "selectionReasons": [
+        "Daily Trending 第 7 名",
+        "Weekly Trending 第 3 名",
+        "较上次记录增长 1456 Star"
+      ],
+      "rank": 2,
+      "readmeExcerpt": "Reverse API Engineer > **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings. Watch the full-resolution demo (46 seconds, 4.8 MB) Install The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstr",
+      "summary": "给一个网址和目标，它让浏览器去逛一圈，把网站实际发出的请求整理成能直接调用的接口代码，省掉手动抄请求的麻烦。",
+      "problem": "工作方式是浏览器访问网站并抓取网络流量存成 HAR 文件，再让配置好的模型读这些流量，生成 Python、TypeScript、Go 等语言的客户端代码。可以自己浏览，也可以让 AI 代理代劳。",
+      "explanation": "工作方式是浏览器访问网站并抓取网络流量存成 HAR 文件，再让配置好的模型读这些流量，生成 Python、TypeScript、Go 等语言的客户端代码。可以自己浏览，也可以让 AI 代理代劳。",
+      "example": "想批量抓某招聘网站的职位列表，告诉它“抓所有职位”，它跑完就给你一份能返回职位和薪资的 Python 脚本。",
+      "why": "把“打开开发者工具、复制 cURL、拼客户端”这套重复劳动交给模型，而且同时上了日榜和周榜，说明这个痛点确实有人买账。",
+      "caveat": "依赖模型读流量来写代码，结果质量随模型波动；安装说明里还提到旧平台（Intel Mac、32 位 Windows）已不受支持。"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": "18,325",
+      "language": "Python",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 1
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 1184,
+        "starGrowthRate": 0.069,
+        "qualityScore": 12,
+        "creative": []
+      },
+      "family": "ai",
+      "scores": {
+        "hot": 53,
+        "new": 9,
+        "discovery": 11
+      },
+      "section": "hot",
+      "sectionLabel": "今天值得看",
+      "selectionScore": 53,
+      "selectionReasons": [
+        "Daily Trending 第 1 名",
+        "较上次记录增长 1184 Star"
+      ],
+      "rank": 3,
+      "readmeExcerpt": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New - **v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's **Processing Profiles** give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you. - **📡 Bring Your Sources Together** — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place. - **🎯 Decide What's Worth Reading** — Define custom",
+      "summary": "一个自己搭的 AI 新闻雷达，把 RSS、论坛、社交平台的信息收拢、去重、打分，每天生成中英文简报推给你。",
+      "problem": "它从 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源收集内容，过滤去重后按你设定的偏好打分并生成摘要。v2.0 加入“处理配置”，不同内容用不同评分标准和输出结构，还能推到飞书、邮件、微信。",
+      "explanation": "它从 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源收集内容，过滤去重后按你设定的偏好打分并生成摘要。v2.0 加入“处理配置”，不同内容用不同评分标准和输出结构，还能推到飞书、邮件、微信。",
+      "example": "订阅几个技术博客和 Hacker News，每天早上收到一份只挑你关心的几条、附上下文和讨论的中文简报。",
+      "why": "新闻聚合工具不少，但它把“你想要的输出长什么样”做成可配置的评分规则，而不是统一摘要，这个设计比单纯抓取更有意思。",
+      "caveat": "需要自己配置数据源、模型和推送渠道，属于要动手搭的工具；简报质量取决于你写的偏好规则。"
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "stars": "941",
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-25T01:54:16Z",
+      "updatedAt": "2026-12-26T04:08:34Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 30
+        }
+      ],
+      "signals": {
+        "ageDays": 1,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 941,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 78,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 78,
+      "selectionReasons": [
+        "创建约 1 天",
+        "近 30 天首次发现",
+        "较上次记录增长 941 Star"
+      ],
+      "rank": 4,
+      "readmeExcerpt": "Hybrid CLS-v2: O(1) Constant-Memory KV-Cache & Fast-Weight Prefill -DEA584.svg) > **Implementation Paper:** Compiled PDF (`paper.pdf`) · Markdown (`paper/PAPER.md`) · LaTeX Source (`paper/paper.tex`) · High-Res Figures (`assets/`) **Constant `27.19 MiB` cold persistent register (`141.7–143.9 MiB` hot materialized GPU session, strictly flat `20.766 GiB ± 0.3 MiB` post-prefill steady-state serving VRAM — `2.47 GiB` *lower* than Full KV's `23.233 GiB` at `64k`) on a live 35B model (`Qwen4-35B-A3B-TableFree`, 4-bit base) on a single 48 GB NVIDIA L40S GPU — `100.0%` end-to-end generative parity across Pure-Neural Zero-Regex (`salience_mode=\"intrinsic\"`: `16/16` Legal Contracts + `16.48x` `update_diff`, `6/6` Original & Flipped French/SQL with `0%` zero-ctx on flipped, `4/4` 3-Hop `4k→64k`), Neurosymbolic Hybrid (`salience_mode=\"hybrid\"`: `16/16` RULER `4k→64k` with `0/16` escalations / `WITHIN_CAPACITY`, `16/16` Legal Contracts, `75%` raw / `100%` fail-closed E2E Code Q&A with `0` silent false passes), and a live 35B 5-way Neocortex vs. Hippocampus ablation (`neocortex_only` with `0` Hippocampus tokens drops held-out continuation NLL `-0.102` to `-0.106` nats with `5/5 = 100%` active-Lo",
+      "summary": "一个刚发布的研究项目，试图让大模型在长对话中少占显存，号称在单张显卡上跑 35B 模型时显存更省且输出基本不变。",
+      "problem": "它针对大模型处理长文本时的缓存占用问题，提出一种常驻内存几乎恒定的缓存方案，并附带论文、图表和实验数据。README 里给出了在 48GB 显卡上跑 64k 长度时的显存对比和多项测试结果。",
+      "explanation": "它针对大模型处理长文本时的缓存占用问题，提出一种常驻内存几乎恒定的缓存方案，并附带论文、图表和实验数据。README 里给出了在 48GB 显卡上跑 64k 长度时的显存对比和多项测试结果。",
+      "example": "对普通读者来说，可以理解为：以后在消费级显卡上让模型读完整本长文档，可能不用再担心显存爆掉。",
+      "why": "创建仅一天就冲到近千星，且自带论文和可复现实验，属于少见的高信息密度研究型仓库，值得关注其后续验证。",
+      "caveat": "实验性研究项目，结论来自作者自测，尚未经过独立复现；对普通开发者来说门槛很高，先当论文读。"
+    },
+    {
+      "name": "BreadJS/elnino",
+      "url": "https://github.com/BreadJS/elnino",
+      "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+      "stars": "1,125",
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-19T22:02:52Z",
+      "updatedAt": "2026-12-26T04:00:43Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 19
+        }
+      ],
+      "signals": {
+        "ageDays": 7,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 1125,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 69,
+        "discovery": 50
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 69,
+      "selectionReasons": [
+        "创建约 7 天",
+        "近 30 天首次发现",
+        "较上次记录增长 1125 Star"
+      ],
+      "rank": 5,
+      "readmeExcerpt": "ElNino A PS5 WebKit jailbreak chain for firmware **14.42**, **14.40**, **14.23**, **14.22**, **14.20**, **14.10** and **14.00**, by **BreadJS**, **Ascend** & **GK1899**. Open the page in the PS5 browser and the chain runs automatically — all output shows live in the on-screen **Logs** panel. It runs on any plain static/HTTPS host (network telemetry is off by default); just make sure `elfldr.elf` is served at the site root. How to use 1. On your PS5, go to **Settings → Network → Set Up Internet Connection**, edit your connection, and set the **Primary DNS** to **`45.56.67.85`**. Leave the **Secondary DNS** empty. 2. Open the **User's Guide** from Settings — with the DNS set, this opens the browser. 3. In that browser, go to **`https://breadjs.github.io/elnino/`**. The chain starts on its own — watch the Logs panel. Supported firmware | Firmware | Status | | 14.42 | 🟢 Supported | | 14.40 | 🟢 Supported | | 14.23 | 🟢 Supported | | 14.22 | 🟢 Supported | | 14.20 | 🟢 Supported | | 14.10 | 🟢 Supported | | 14.00 | 🟢 Supported | Credits - **BreadJS**, **Ascend** & **GK1899** — authors - **SSN (Jaden Miller)** — gave us userland R/W - **TFujiwara** — gave NaN subscription for GLM 5.3 -",
+      "summary": "一个针对 PS5 多个系统版本的越狱工具，在主机浏览器里打开网页就能自动跑完流程，屏幕上实时显示日志。",
+      "problem": "它利用 PS5 浏览器里的漏洞链，支持 14.00 到 14.42 之间的七个固件版本。使用方式是改 DNS、从用户指南进入浏览器、打开指定网址，流程自动执行，需要站点根目录放好 elfldr.elf。",
+      "explanation": "它利用 PS5 浏览器里的漏洞链，支持 14.00 到 14.42 之间的七个固件版本。使用方式是改 DNS、从用户指南进入浏览器、打开指定网址，流程自动执行，需要站点根目录放好 elfldr.elf。",
+      "example": "手上有台系统版本正好在支持列表里的 PS5，按步骤改完 DNS 打开网页，就能看到越狱流程自己跑起来。",
+      "why": "把越狱流程做成打开网页即自动执行，降低了操作门槛；对关注主机破解的人来说，支持版本列表本身就有参考价值。",
+      "caveat": "只支持列出的七个固件版本，其他版本无效；越狱类工具存在变砖和账号风险，操作前要清楚后果。"
+    },
+    {
+      "name": "fundotinc/joyride",
+      "url": "https://github.com/fundotinc/joyride",
+      "description": "Skydive foreground prototype for stock Android",
+      "stars": "954",
+      "language": "Kotlin",
+      "topics": [],
+      "createdAt": "2026-12-16T01:03:43Z",
+      "updatedAt": "2026-12-26T02:30:39Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 25
+        }
+      ],
+      "signals": {
+        "ageDays": 10,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 954,
+        "starGrowthRate": 0,
+        "qualityScore": 15,
+        "creative": [
+          "实验性想法"
+        ]
+      },
+      "family": "other",
+      "scores": {
+        "hot": 15,
+        "new": 64,
+        "discovery": 59
+      },
+      "section": "new",
+      "sectionLabel": "新来的",
+      "selectionScore": 64,
+      "selectionReasons": [
+        "创建约 10 天",
+        "近 30 天首次发现",
+        "较上次记录增长 954 Star"
+      ],
+      "rank": 6,
+      "readmeExcerpt": "Joyride An experimental port of OpenAI's Skydive to Android. **Install Here** Joyride requires access to OpenAI’s Skydive, which is currently available to **ChatGPT Pro** users in supported regions outside the EU, Switzerland and the UK. See the OpenAI announcement for full eligibility criteria. The same APK works on 32-bit and 64-bit ARM phones running **Android 13 or later**. https://github.com/user-attachments/assets/b813320c-8d24-4f45-96f4-c1636f3f0c61 Install the latest APK How to use 1. Unpack the Joyride package. 2. Sign in with ChatGPT. 3. Tap **Enable app access**, then turn on **Joyride Controls** in Android’s Accessibility settings. 4. Tap **Start**. On Samsung Galaxy, go to **Accessibility → Installed apps → Joyride Controls** and turn on the top switch. To launch from Quick Settings, open the **•••** menu, choose **Add to Quick Settings**, and confirm. Tap the Joyride tile to start a session. When it shows **Active**, tap it again to stop sharing. To add a home screen widget, open the **•••** menu and choose **Add Widget to Home**. Tap Joy in the widget to start a session. The widget stays empty until the session ends and Joy returns. During a session, Joyride shares y",
+      "summary": "一个把 OpenAI 的 Skydive 搬到安卓上的实验性应用，登录后通过无障碍权限让 AI 助手在手机上替你操作。",
+      "problem": "它是 Skydive 的安卓移植版，安装 APK 后用 ChatGPT 账号登录，开启无障碍里的 Joyride Controls 即可开始会话。支持 Android 13 及以上，32 位和 64 位 ARM 手机通用，还能从快捷设置或桌面小组件启动。",
+      "explanation": "它是 Skydive 的安卓移植版，安装 APK 后用 ChatGPT 账号登录，开启无障碍里的 Joyride Controls 即可开始会话。支持 Android 13 及以上，32 位和 64 位 ARM 手机通用，还能从快捷设置或桌面小组件启动。",
+      "example": "在手机上点一下小组件启动会话，让助手帮你完成跨应用的重复操作，比如按步骤填表或切换设置。",
+      "why": "把桌面端的 AI 操作手机能力搬到安卓，且用无障碍权限实现，是当下“AI 代操作设备”方向的一个具体样本。",
+      "caveat": "实验性原型，依赖 OpenAI Skydive，目前仅限 ChatGPT Pro 用户且排除欧盟、瑞士和英国地区；需要授予无障碍权限。"
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "stars": "3,819",
+      "language": "C",
+      "topics": [
+        "assist",
+        "echo-dot",
+        "esphome-api",
+        "home-assistant",
+        "music-assistant",
+        "sendspin",
+        "voice-assistant"
+      ],
+      "createdAt": null,
+      "updatedAt": null,
+      "sources": [
+        {
+          "type": "trending-daily",
+          "rank": 8
+        }
+      ],
+      "signals": {
+        "sourceCount": 1,
+        "firstSeen": true,
+        "previousAppearances": 0,
+        "starGrowth": 3819,
+        "starGrowthRate": 0,
+        "qualityScore": 12,
+        "creative": [
+          "创作工具"
+        ]
+      },
+      "family": "infrastructure",
+      "scores": {
+        "hot": 51,
+        "new": 30,
+        "discovery": 44
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 44,
+      "selectionReasons": [
+        "近 30 天首次发现",
+        "较上次记录增长 3819 Star",
+        "创作工具"
+      ],
+      "rank": 7,
+      "readmeExcerpt": "echo-dot-assist **Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.** The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. > [!CAUTION] > **Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the > author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it > can brick the Echo. A mistake in the firewall or the updates could leave it online or open on your network. Read > what you run. No warranty, no support. Supported Echos | | Echo | Model | Codename | Way in | | ✅ | Echo Dot 3rd gen (2018) | D9N29T | `donut` | open the case, wires on test pads | | ✅ | Echo Dot 2nd gen (2016) | RS03QR | `biscuit` | micro-USB, no soldering | | ✅ | Echo 2nd gen (2017) | XC56PY | `radar` | open the case, solder USB to the amplifier board | | ✅ | Echo Show 5 1st gen (2019) | H23K37 | `checkers` | micro-USB, no soldering;",
+      "summary": "把旧款亚马逊 Echo 音箱改造成本地智能家居语音助手，保留原来的麦克风和唤醒词，只把 Alexa 换掉，全程不连亚马逊云端。",
+      "problem": "它在 Echo 上运行一个叫 hassmic 的小程序，让 Home Assistant 把它识别为 ESPHome 设备，无需写 YAML 或装插件。支持 Echo Dot 2/3 代、Echo 2 代和 Echo Show 5 一代，部分型号需要拆机焊接。",
+      "explanation": "它在 Echo 上运行一个叫 hassmic 的小程序，让 Home Assistant 把它识别为 ESPHome 设备，无需写 YAML 或装插件。支持 Echo Dot 2/3 代、Echo 2 代和 Echo Show 5 一代，部分型号需要拆机焊接。",
+      "example": "家里闲置的 Echo Dot 2 代，插上 micro-USB 刷机后，就能用原来的唤醒词控制 Home Assistant 里的灯和音乐。",
+      "why": "保留亚马逊擅长的麦克风处理和唤醒词、只替换云端助手，这个取舍很聪明；对想摆脱云依赖又不想换硬件的人有吸引力。",
+      "caveat": "作者明说代码由 AI 生成、未经审计，安装要解锁引导程序并改写系统分区，可能变砖或留下网络风险。"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "stars": "1,203",
+      "language": "Python",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "createdAt": "2026-12-24T01:17:11Z",
+      "updatedAt": "2026-12-26T01:32:52Z",
+      "sources": [
+        {
+          "type": "recent-search",
+          "rank": 14
+        }
+      ],
+      "signals": {
+        "ageDays": 2,
+        "isRecent": true,
+        "sourceCount": 1,
+        "firstSeen": false,
+        "previousAppearances": 1,
+        "starGrowth": 83,
+        "starGrowthRate": 0.074,
+        "qualityScore": 21,
+        "creative": []
+      },
+      "family": "other",
+      "scores": {
+        "hot": 8,
+        "new": 61,
+        "discovery": 32
+      },
+      "section": "discovery",
+      "sectionLabel": "私心推荐",
+      "selectionScore": 32,
+      "selectionReasons": [
+        "较上次记录增长 83 Star"
+      ],
+      "rank": 8,
+      "readmeExcerpt": "Adapty Paywall Expert **Ship it, hold it, or roll it back.** A Claude Code skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them. Example You raised the weekly price from $6.99 to $8.99 and split traffic at random: > **HOLD: the new price looks better, but it has not won yet.** > **Why:** conversion fell from 8.0% to 7.1%, while net revenue per user rose from $0.48 to $0.54 (+13.7%). The likely range still includes zero. > **Next:** keep both prices running until each group has about 12,000 users, then decide on net revenue per user. Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early. *Figures come from the bundled calculator, with 15% store fee removed. Wording varies from run to run.* Install In Claude Code: Or as a plain skill, which gives you the short `/paywall-expert` command: For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert` Start a new session afterwards. As a plugin, the command is `/paywall-expert:paywall-expert`. The calculator needs Python 3.8+ and no packages. Commands | Command | What you get | | `/paywall-expe",
+      "summary": "一个给订阅制应用做付费墙和定价决策的 AI 技能，能告诉你该上线、观望还是回滚，并给出背后的收入测算。",
+      "problem": "它以 Claude Code 技能的形式提供，内置计算器，输入价格和转化数据后给出判断。示例中把周价从 6.99 提到 8.99，它指出转化率下降但人均收入上升，建议继续观察而非仓促决定。",
+      "explanation": "它以 Claude Code 技能的形式提供，内置计算器，输入价格和转化数据后给出判断。示例中把周价从 6.99 提到 8.99，它指出转化率下降但人均收入上升，建议继续观察而非仓促决定。",
+      "example": "做订阅 App 时想涨价，把两组用户的价格和转化数据丢给它，它会算清扣掉商店抽成后的收入，告诉你再等等还是直接上。",
+      "why": "把定价决策从“看转化率”拉回到“看人均收入”，还附了可复算的计算器，这种把业务判断做成技能的做法挺实用。",
+      "caveat": "依赖你提供的数据质量，结论措辞每次运行会有差异；属于辅助决策工具，不能替代真实 A/B 测试。"
+    }
+  ],
+  "closing": "今天的主线是“把 AI 塞进你已有的设备”：手机、旧音箱、PS5 都在被改造。真正值得动手试的是 dsh-Go 和 echo-dot-assist，其余多是先收藏观察。"
+}
